@@ -72,7 +72,6 @@ while True:
     print("3. Display Applications")
     print("4. Search Company")
     print("5. Exit")
-
     choice = input("Enter choice: ")
     if choice == "1":
         app_id = input("Application ID: ")
