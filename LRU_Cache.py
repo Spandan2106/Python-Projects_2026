@@ -53,7 +53,6 @@ while True:
 
     elif choice == "3":
         cache.display()
-
     elif choice == "4":
         break
     else:
