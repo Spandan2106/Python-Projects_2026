@@ -39,7 +39,6 @@ class LogAggregator:
             for token in kw_tokens:
                 matching_indices = self.inverted_index.get(token, set())
                 results.intersection_update(matching_indices)
-
         # Filter by log level and time range
         filtered_logs = []
         for idx in sorted(results):
