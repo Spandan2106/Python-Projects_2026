@@ -1,7 +1,6 @@
 class Database:
     def __init__(self):
         self.data = {}
-
     def set(self, key, value):
         self.data[key] = value
         print("Data saved!")
