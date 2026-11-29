@@ -62,7 +62,6 @@ class ApplicationTracker:
 
         if not found:
             print("No application found!")
-
 tracker = ApplicationTracker()
 while True:
     print("\n1. Add Application")
