@@ -17,7 +17,6 @@ class LogAggregator:
             "level": level.upper(),
             "message": message
         }
-        
         idx = len(self.logs)
         self.logs.append(log_entry)
         # Track error rates for metrics
