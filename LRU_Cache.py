@@ -28,7 +28,6 @@ class LRUCache:
     def display(self):
         print("Cache:", dict(self.cache))
 
-
 # Main class
 cache = LRUCache(3)
 while True:
