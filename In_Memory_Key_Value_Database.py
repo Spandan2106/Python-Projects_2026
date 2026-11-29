@@ -31,7 +31,6 @@ while True:
     print("4. Display")
     print("5. Exit")
     choice = input("Enter choice: ")
-
     if choice == "1":
         key = input("Enter key: ")
         value = input("Enter value: ")
