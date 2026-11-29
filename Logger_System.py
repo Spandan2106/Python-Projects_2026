@@ -7,7 +7,6 @@ class Logger:
             cls._instance.logs = []
 
         return cls._instance
-
     def log(self, level, message):
         entry = level + ": " + message
         self.logs.append(entry)
