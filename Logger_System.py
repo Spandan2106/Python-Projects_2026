@@ -28,7 +28,6 @@ class Logger:
 
 
 logger = Logger()
-
 while True:
     print("\n1. INFO")
     print("2. WARNING")
