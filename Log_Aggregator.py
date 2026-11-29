@@ -2,7 +2,6 @@ import time
 import re
 from datetime import datetime, timedelta
 from collections import defaultdict
-
 class LogAggregator:
     def __init__(self):
         self.logs = []
