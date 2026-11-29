@@ -43,7 +43,6 @@ class ApplicationTracker:
     def display_applications(self):
 
         for app_id, app in self.applications.items():
-
             print("\nApplication ID:", app_id)
             print("Company:", app.company)
             print("Role:", app.role)
