@@ -24,7 +24,6 @@ class LRUCache:
 
         if len(self.cache) > self.capacity:
             self.cache.popitem(last=False)
-
     def display(self):
         print("Cache:", dict(self.cache))
 # Main class
