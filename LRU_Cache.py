@@ -46,7 +46,6 @@ while True:
         value = input("Enter value: ")
 
         cache.put(key, value)
-
     elif choice == "2":
         key = input("Enter key: ")
         print("Value:", cache.get(key))
