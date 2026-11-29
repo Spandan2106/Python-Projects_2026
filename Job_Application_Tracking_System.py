@@ -15,7 +15,6 @@ class ApplicationTracker:
         if app_id in self.applications:
             print("Application ID already exists!")
             return
-
         self.applications[app_id] = Application(company, role)
         print("Application added!")
     def update_status(self, app_id, status):
