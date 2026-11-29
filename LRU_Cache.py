@@ -38,7 +38,6 @@ while True:
     print("2. Get")
     print("3. Display")
     print("4. Exit")
-
     choice = input("Enter choice: ")
     if choice == "1":
         key = input("Enter key: ")
