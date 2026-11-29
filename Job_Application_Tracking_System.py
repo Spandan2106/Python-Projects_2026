@@ -6,7 +6,6 @@ class Application:
 
 
 class ApplicationTracker:
-
     def __init__(self):
         self.applications = {}
     def add_application(self, app_id, company, role):
