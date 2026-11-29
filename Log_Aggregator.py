@@ -24,7 +24,6 @@ class LogAggregator:
         # Track error rates for metrics
         if log_entry["level"] in ("ERROR", "FATAL"):
             self.error_counts.append(ts)
-
         # Tokenize message for inverted index
         tokens = re.findall(r'\w+', message.lower())
         for token in tokens:
