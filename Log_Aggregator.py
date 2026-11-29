@@ -64,7 +64,6 @@ class LogAggregator:
 # --- Example Usage ---
 if __name__ == "__main__":
     logger = LogAggregator()
-
     # Ingesting sample logs
     logger.ingest_log("INFO", "User login successful for user_id: 1042")
     logger.ingest_log("WARN", "Database connection pool reached 85% capacity")
