@@ -48,7 +48,6 @@ class ApplicationTracker:
             print("Company:", app.company)
             print("Role:", app.role)
             print("Status:", app.status)
-
     def search_company(self, company):
         found = False
         for app_id, app in self.applications.items():
