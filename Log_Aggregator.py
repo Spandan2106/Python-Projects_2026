@@ -20,7 +20,6 @@ class LogAggregator:
         
         idx = len(self.logs)
         self.logs.append(log_entry)
-
         # Track error rates for metrics
         if log_entry["level"] in ("ERROR", "FATAL"):
             self.error_counts.append(ts)
