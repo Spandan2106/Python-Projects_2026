@@ -32,7 +32,6 @@ class LogAggregator:
 
     def search(self, keyword=None, level=None, start_time=None, end_time=None):
         results = set(range(len(self.logs)))
-
         # Filter by keyword using inverted index
         if keyword:
             kw_tokens = re.findall(r'\w+', keyword.lower())
