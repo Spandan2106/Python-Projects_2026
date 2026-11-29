@@ -53,7 +53,6 @@ class LogAggregator:
             filtered_logs.append(log)
 
         return filtered_logs
-
     def get_error_rate_last_minute(self):
         now = datetime.now()
         cutoff = now - timedelta(minutes=1)
