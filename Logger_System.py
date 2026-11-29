@@ -18,7 +18,6 @@ class Logger:
 
     def warning(self, message):
         self.log("WARNING", message)
-
     def error(self, message):
         self.log("ERROR", message)
     def display_logs(self):
