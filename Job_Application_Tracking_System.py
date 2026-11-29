@@ -1,5 +1,4 @@
 class Application:
-
     def __init__(self, company, role):
         self.company = company
         self.role = role
