@@ -10,7 +10,6 @@ class Database:
             print("Value:", self.data[key])
         else:
             print("Key not found!")
-
     def delete(self, key):
         if key in self.data:
             del self.data[key]
