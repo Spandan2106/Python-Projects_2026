@@ -20,7 +20,6 @@ class ApplicationTracker:
         print("Application added!")
 
     def update_status(self, app_id, status):
-
         if app_id not in self.applications:
             print("Application not found!")
             return
