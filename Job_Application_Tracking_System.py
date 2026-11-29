@@ -90,7 +90,6 @@ while True:
 
     elif choice == "3":
         tracker.display_applications()
-
     elif choice == "4":
         company = input("Company Name: ")
         tracker.search_company(company)
