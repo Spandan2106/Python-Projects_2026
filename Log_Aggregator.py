@@ -60,7 +60,6 @@ class LogAggregator:
         # Clean up old timestamps and count errors within the last 60 seconds
         self.error_counts = [ts for ts in self.error_counts if ts >= cutoff]
         return len(self.error_counts)
-
 # --- Example Usage ---
 if __name__ == "__main__":
     logger = LogAggregator()
