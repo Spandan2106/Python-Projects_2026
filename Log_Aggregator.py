@@ -75,7 +75,6 @@ if __name__ == "__main__":
     results = logger.search(keyword="user_id")
     for log in results:
         print(f"[{log['timestamp'].strftime('%H:%M:%S')}] [{log['level']}] {log['message']}")
-
     print("\n--- Searching for ERROR logs ---")
     error_results = logger.search(level="ERROR")
     for log in error_results:
