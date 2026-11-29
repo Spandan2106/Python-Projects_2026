@@ -87,7 +87,6 @@ while True:
         status = input("New Status: ")
 
         tracker.update_status(app_id, status)
-
     elif choice == "3":
         tracker.display_applications()
     elif choice == "4":
