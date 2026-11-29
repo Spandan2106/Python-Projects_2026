@@ -4,7 +4,6 @@ class Database:
     def set(self, key, value):
         self.data[key] = value
         print("Data saved!")
-
     def get(self, key):
         if key in self.data:
             print("Value:", self.data[key])
