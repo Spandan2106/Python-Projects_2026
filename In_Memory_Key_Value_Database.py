@@ -17,7 +17,6 @@ class Database:
             print("Record deleted!")
         else:
             print("Key not found!")
-
     def display(self):
         print(self.data)
 db = Database()
