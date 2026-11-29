@@ -3,7 +3,6 @@ class Application:
         self.company = company
         self.role = role
         self.status = "Applied"
-
 class ApplicationTracker:
     def __init__(self):
         self.applications = {}
