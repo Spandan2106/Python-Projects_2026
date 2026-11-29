@@ -31,7 +31,6 @@ class LRUCache:
 
 # Main class
 cache = LRUCache(3)
-
 while True:
     print("\n1. Insert")
     print("2. Get")
