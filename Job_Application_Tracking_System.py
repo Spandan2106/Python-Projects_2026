@@ -65,7 +65,6 @@ class ApplicationTracker:
 
 
 tracker = ApplicationTracker()
-
 while True:
     print("\n1. Add Application")
     print("2. Update Status")
