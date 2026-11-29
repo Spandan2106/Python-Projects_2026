@@ -24,7 +24,6 @@ class ApplicationTracker:
         if app_id not in self.applications:
             print("Application not found!")
             return
-
         allowed = [
             "Applied",
             "OA",
