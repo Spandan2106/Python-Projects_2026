@@ -32,7 +32,6 @@ class ApplicationTracker:
             "Offer",
             "Rejected"
         ]
-
         if status not in allowed:
             print("Invalid status!")
             return
