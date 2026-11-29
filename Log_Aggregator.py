@@ -51,7 +51,6 @@ class LogAggregator:
             if end_time and log["timestamp"] > end_time:
                 continue
             filtered_logs.append(log)
-
         return filtered_logs
     def get_error_rate_last_minute(self):
         now = datetime.now()
