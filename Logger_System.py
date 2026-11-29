@@ -35,7 +35,6 @@ while True:
     print("3. ERROR")
     print("4. Display Logs")
     print("5. Exit")
-
     choice = input("Enter choice: ")
     if choice in ["1", "2", "3"]:
         message = input("Enter message: ")
