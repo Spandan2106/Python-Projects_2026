@@ -50,7 +50,6 @@ class ApplicationTracker:
             print("Status:", app.status)
 
     def search_company(self, company):
-
         found = False
         for app_id, app in self.applications.items():
             if app.company.lower() == company.lower():
