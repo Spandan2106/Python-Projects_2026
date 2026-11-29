@@ -36,7 +36,6 @@ class ApplicationTracker:
         if status not in allowed:
             print("Invalid status!")
             return
-
         self.applications[app_id].status = status
         print("Status updated!")
     def display_applications(self):
