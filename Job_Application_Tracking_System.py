@@ -39,7 +39,6 @@ class ApplicationTracker:
 
         self.applications[app_id].status = status
         print("Status updated!")
-
     def display_applications(self):
         for app_id, app in self.applications.items():
             print("\nApplication ID:", app_id)
