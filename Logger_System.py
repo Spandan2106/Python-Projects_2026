@@ -25,7 +25,6 @@ class Logger:
     def display_logs(self):
         for entry in self.logs:
             print(entry)
-
 logger = Logger()
 while True:
     print("\n1. INFO")
