@@ -29,7 +29,6 @@ class LogAggregator:
         tokens = re.findall(r'\w+', message.lower())
         for token in tokens:
             self.inverted_index[token].add(idx)
-
     def search(self, keyword=None, level=None, start_time=None, end_time=None):
         results = set(range(len(self.logs)))
         # Filter by keyword using inverted index
