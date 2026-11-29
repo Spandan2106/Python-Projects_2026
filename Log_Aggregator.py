@@ -9,7 +9,6 @@ class LogAggregator:
         self.inverted_index = defaultdict(set)
         # Sliding-window metrics tracking
         self.error_counts = []
-
     def ingest_log(self, level, message, timestamp=None):
         ts = timestamp or datetime.now()
         log_entry = {
