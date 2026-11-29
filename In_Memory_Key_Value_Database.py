@@ -21,7 +21,6 @@ class Database:
     def display(self):
         print(self.data)
 
-
 db = Database()
 while True:
     print("\n1. Insert")
