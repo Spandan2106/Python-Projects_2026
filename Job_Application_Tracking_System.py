@@ -54,7 +54,6 @@ class ApplicationTracker:
         found = False
 
         for app_id, app in self.applications.items():
-
             if app.company.lower() == company.lower():
                 print(app_id, app.company,
                       app.role, app.status)
