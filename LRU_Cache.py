@@ -6,7 +6,6 @@ class LRUCache:
         self.cache = OrderedDict()
 
     def get(self, key):
-
         if key not in self.cache:
             return -1
         self.cache.move_to_end(key)
