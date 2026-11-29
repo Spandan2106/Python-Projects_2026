@@ -70,7 +70,6 @@ if __name__ == "__main__":
     logger.ingest_log("WARN", "Database connection pool reached 85% capacity")
     logger.ingest_log("ERROR", "Failed to process payment transaction for user_id: 1042")
     logger.ingest_log("INFO", "Cache refreshed successfully")
-
     print("--- Searching for keyword 'user_id' ---")
     results = logger.search(keyword="user_id")
     for log in results:
