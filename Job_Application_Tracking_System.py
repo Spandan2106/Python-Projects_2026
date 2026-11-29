@@ -59,7 +59,6 @@ class ApplicationTracker:
                 print(app_id, app.company,
                       app.role, app.status)
                 found = True
-
         if not found:
             print("No application found!")
 tracker = ApplicationTracker()
