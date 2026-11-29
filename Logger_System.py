@@ -40,7 +40,6 @@ while True:
 
     if choice in ["1", "2", "3"]:
         message = input("Enter message: ")
-
         if choice == "1":
             logger.info(message)
         elif choice == "2":
