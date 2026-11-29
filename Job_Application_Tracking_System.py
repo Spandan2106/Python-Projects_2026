@@ -81,7 +81,6 @@ while True:
         role = input("Job Role: ")
 
         tracker.add_application(app_id, company, role)
-
     elif choice == "2":
         app_id = input("Application ID: ")
         status = input("New Status: ")
