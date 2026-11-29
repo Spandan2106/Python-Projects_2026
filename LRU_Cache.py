@@ -50,7 +50,6 @@ while True:
     elif choice == "2":
         key = input("Enter key: ")
         print("Value:", cache.get(key))
-
     elif choice == "3":
         cache.display()
     elif choice == "4":
