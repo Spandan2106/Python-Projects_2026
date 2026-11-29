@@ -15,7 +15,6 @@ class Logger:
 
     def info(self, message):
         self.log("INFO", message)
-
     def warning(self, message):
         self.log("WARNING", message)
     def error(self, message):
