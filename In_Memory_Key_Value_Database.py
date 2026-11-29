@@ -23,7 +23,6 @@ class Database:
 
 
 db = Database()
-
 while True:
     print("\n1. Insert")
     print("2. Retrieve")
