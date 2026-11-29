@@ -11,7 +11,6 @@ class ApplicationTracker:
         self.applications = {}
 
     def add_application(self, app_id, company, role):
-
         if app_id in self.applications:
             print("Application ID already exists!")
             return
