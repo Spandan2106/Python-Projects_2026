@@ -14,7 +14,6 @@ class LRUCache:
         self.cache.move_to_end(key)
 
         return self.cache[key]
-
     def put(self, key, value):
         if key in self.cache:
             self.cache.move_to_end(key)
