@@ -94,6 +94,5 @@ while True:
     elif choice == "4":
         company = input("Company Name: ")
         tracker.search_company(company)
-
     elif choice == "5":
         break
