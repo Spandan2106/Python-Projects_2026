@@ -80,5 +80,4 @@ if __name__ == "__main__":
     error_results = logger.search(level="ERROR")
     for log in error_results:
         print(f"[{log['timestamp'].strftime('%H:%M:%S')}] [{log['level']}] {log['message']}")
-
     print(f"\nErrors in the last minute: {logger.get_error_rate_last_minute()}")
