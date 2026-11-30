@@ -23,7 +23,6 @@ class FileSystem:
             if folder not in current["children"]:
                 print("Parent folder not found!")
                 return
-
             current = current["children"][folder]
             if current["type"] != "folder":
                 print("Parent is not a folder!")
