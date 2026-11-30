@@ -71,7 +71,6 @@ class RideSharingSystem:
             )
 
 system = RideSharingSystem()
-
 while True:
     print("\n1. Register Driver")
     print("2. Request Ride")
