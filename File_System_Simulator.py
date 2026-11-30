@@ -93,7 +93,6 @@ while True:
     print("3. Delete Item")
     print("4. Display File System")
     print("5. Exit")
-
     choice = input("Enter choice: ")
     if choice == "1":
         fs.create_folder(input("Enter path: "))
