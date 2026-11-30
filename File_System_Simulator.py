@@ -77,7 +77,6 @@ class FileSystem:
             node = self.root
 
         for name, item in node["children"].items():
-
             print("  " * level + name,
                   "[" + item["type"] + "]")
             if item["type"] == "folder":
