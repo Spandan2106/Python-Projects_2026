@@ -75,7 +75,6 @@ class FileSystem:
 
         if node is None:
             node = self.root
-
         for name, item in node["children"].items():
             print("  " * level + name,
                   "[" + item["type"] + "]")
