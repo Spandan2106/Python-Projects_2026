@@ -79,7 +79,6 @@ while True:
     print("4. Display Rides")
     print("5. Exit")
     choice = input("Enter choice: ")
-
     if choice == "1":
         driver_id = input("Driver ID: ")
         name = input("Driver Name: ")
