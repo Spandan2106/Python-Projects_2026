@@ -1,6 +1,5 @@
 import time
 from collections import defaultdict, deque
-
 class SlidingWindowRateLimiter:
     def __init__(self, limit=5, window_size_seconds=60):
         self.limit = limit
