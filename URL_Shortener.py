@@ -9,7 +9,6 @@ class URLShortener:
     def generate_code(self, length=6):
         characters = string.ascii_letters + string.digits
         return ''.join(random.choices(characters, k=length))
-
     def shorten_url(self, url):
         code = self.generate_code()
         while code in self.url_database:
