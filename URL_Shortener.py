@@ -2,7 +2,6 @@ import string
 import random
 
 class URLShortener:
-
     def __init__(self):
         self.url_database = {}
     def generate_code(self, length=6):
