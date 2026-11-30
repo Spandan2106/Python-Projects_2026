@@ -15,7 +15,6 @@ class MessageQueue:
 
         self.counter += 1
         self.messages.append(data)
-
         print("Message added!")
     def dequeue(self):
         if not self.messages:
