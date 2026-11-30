@@ -37,7 +37,6 @@ class Worker:
 
     def process(self):
         message = self.queue.dequeue()
-
         if message is None:
             return
         print(self.name, "processed:", message)
