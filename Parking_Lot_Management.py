@@ -42,7 +42,6 @@ class ParkingLot:
 
         print("Available Spaces:",
               self.capacity - len(self.parked_vehicles))
-
 # Main class
 parking = ParkingLot(3)
 while True:
