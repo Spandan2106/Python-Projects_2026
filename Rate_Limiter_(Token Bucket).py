@@ -21,7 +21,6 @@ class RateLimiter:
             self.tokens -= 1
             return True
         return False
-
 limiter = RateLimiter(5, 1)
 while True:
     input("\nPress Enter to send a request...")
