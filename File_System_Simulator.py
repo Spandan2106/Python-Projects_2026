@@ -29,7 +29,6 @@ class FileSystem:
             if current["type"] != "folder":
                 print("Parent is not a folder!")
                 return
-
         name = parts[-1]
         if name in current["children"]:
             print("Item already exists!")
