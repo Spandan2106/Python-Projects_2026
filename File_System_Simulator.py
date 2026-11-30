@@ -16,7 +16,6 @@ class FileSystem:
         if not parts:
             print("Invalid path!")
             return
-
         current = self.root
         for folder in parts[:-1]:
             if folder not in current["children"]:
