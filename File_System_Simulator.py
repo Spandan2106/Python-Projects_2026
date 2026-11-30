@@ -67,7 +67,6 @@ class FileSystem:
         if parts[-1] not in current["children"]:
             print("Item not found!")
             return
-
         del current["children"][parts[-1]]
         print("Item deleted!")
     def display(self, node=None, level=0):
