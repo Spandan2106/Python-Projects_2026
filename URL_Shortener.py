@@ -28,7 +28,6 @@ class URLShortener:
 
 # Main class
 shortener = URLShortener()
-
 while True:
     print("\n1. Shorten URL")
     print("2. Get Original URL")
