@@ -57,7 +57,6 @@ while True:
 
     if choice == "1":
         queue.enqueue(input("Enter message: "))
-
     elif choice == "2":
         worker.process()
     elif choice == "3":
