@@ -17,7 +17,6 @@ class URLShortener:
             code = self.generate_code()
 
         self.url_database[code] = url
-
         return "short.ly/" + code
     def get_original_url(self, short_url):
         code = short_url.split("/")[-1]
