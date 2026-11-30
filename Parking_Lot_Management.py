@@ -36,7 +36,6 @@ class ParkingLot:
     def display(self):
 
         print("\nParked Vehicles:")
-
         for number, vehicle in self.parked_vehicles.items():
             print(number, "-", vehicle.vehicle_type)
         print("Available Spaces:",
