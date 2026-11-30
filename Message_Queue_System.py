@@ -28,7 +28,6 @@ class MessageQueue:
     def size(self):
         return len(self.messages)
 
-
 class Worker:
     def __init__(self, name, queue):
         self.name = name
