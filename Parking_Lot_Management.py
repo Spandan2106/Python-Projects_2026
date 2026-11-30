@@ -60,7 +60,6 @@ while True:
 
         number = input("Vehicle Number: ")
         vehicle_type = input("Vehicle Type: ")
-
         vehicle = Vehicle(number, vehicle_type)
         parking.park_vehicle(vehicle)
     elif choice == "2":
