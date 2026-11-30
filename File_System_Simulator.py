@@ -72,7 +72,6 @@ class FileSystem:
         print("Item deleted!")
 
     def display(self, node=None, level=0):
-
         if node is None:
             node = self.root
         for name, item in node["children"].items():
