@@ -34,7 +34,6 @@ while True:
     print("\n1. Shorten URL")
     print("2. Get Original URL")
     print("3. Exit")
-
     choice = input("Enter choice: ")
     if choice == "1":
         url = input("Enter original URL: ")
