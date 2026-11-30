@@ -24,7 +24,6 @@ class URLShortener:
         code = short_url.split("/")[-1]
 
         return self.url_database.get(code, "URL not found")
-
 # Main class
 shortener = URLShortener()
 while True:
