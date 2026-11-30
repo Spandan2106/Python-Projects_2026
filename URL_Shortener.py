@@ -5,7 +5,6 @@ class URLShortener:
 
     def __init__(self):
         self.url_database = {}
-
     def generate_code(self, length=6):
         characters = string.ascii_letters + string.digits
         return ''.join(random.choices(characters, k=length))
