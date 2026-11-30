@@ -46,7 +46,6 @@ class Worker:
 
 queue = MessageQueue()
 worker = Worker("Worker-1", queue)
-
 while True:
     print("\n1. Add Message")
     print("2. Process Message")
