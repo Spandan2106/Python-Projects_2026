@@ -1,6 +1,5 @@
 from collections import deque
 
-
 class MessageQueue:
 
     def __init__(self):
