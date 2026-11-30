@@ -12,7 +12,6 @@ class URLShortener:
 
     def shorten_url(self, url):
         code = self.generate_code()
-
         while code in self.url_database:
             code = self.generate_code()
         self.url_database[code] = url
