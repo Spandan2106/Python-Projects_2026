@@ -40,7 +40,6 @@ class FileSystem:
             "type": item_type,
             "children": {} if item_type == "folder" else None
         }
-
         print(item_type.capitalize(), "created!")
     def delete_item(self, path):
         parts = [p for p in path.split("/") if p]
