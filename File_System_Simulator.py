@@ -31,7 +31,6 @@ class FileSystem:
                 return
 
         name = parts[-1]
-
         if name in current["children"]:
             print("Item already exists!")
             return
