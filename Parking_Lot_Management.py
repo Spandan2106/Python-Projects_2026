@@ -24,7 +24,6 @@ class ParkingLot:
         self.parked_vehicles[vehicle.number] = vehicle
 
         print("Vehicle Parked Successfully!")
-
     def remove_vehicle(self, number):
         if number in self.parked_vehicles:
             del self.parked_vehicles[number]
