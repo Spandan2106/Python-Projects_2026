@@ -42,7 +42,6 @@ class Worker:
             return
 
         print(self.name, "processed:", message)
-
 queue = MessageQueue()
 worker = Worker("Worker-1", queue)
 while True:
