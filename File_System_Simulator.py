@@ -98,7 +98,6 @@ while True:
 
     if choice == "1":
         fs.create_folder(input("Enter path: "))
-
     elif choice == "2":
         fs.create_file(input("Enter path: "))
     elif choice == "3":
