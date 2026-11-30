@@ -10,7 +10,6 @@ class FileSystem:
         self.create_item(path, "file")
 
     def create_item(self, path, item_type):
-
         parts = [p for p in path.split("/") if p]
         if not parts:
             print("Invalid path!")
