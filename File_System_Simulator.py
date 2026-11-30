@@ -25,7 +25,6 @@ class FileSystem:
                 return
 
             current = current["children"][folder]
-
             if current["type"] != "folder":
                 print("Parent is not a folder!")
                 return
