@@ -24,7 +24,6 @@ class MessageQueue:
             return None
 
         return self.messages.popleft()
-
     def size(self):
         return len(self.messages)
 class Worker:
