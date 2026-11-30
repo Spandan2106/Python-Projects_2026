@@ -11,7 +11,6 @@ class MessageQueue:
             "id": self.counter,
             "message": message
         }
-
         self.counter += 1
         self.messages.append(data)
         print("Message added!")
