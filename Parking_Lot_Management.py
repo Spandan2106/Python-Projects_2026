@@ -9,7 +9,6 @@ class ParkingLot:
     def __init__(self, capacity):
         self.capacity = capacity
         self.parked_vehicles = {}
-
     def park_vehicle(self, vehicle):
         if len(self.parked_vehicles) >= self.capacity:
             print("Parking Lot Full!")
