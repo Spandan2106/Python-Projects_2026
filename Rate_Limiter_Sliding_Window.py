@@ -18,7 +18,6 @@ class SlidingWindowRateLimiter:
             return True, f"Request allowed. Current usage: {len(client_history)}/{self.limit}"
         else:
             return False, f"Rate limit exceeded. Try again later."
-
 if __name__ == "__main__":
     limiter = SlidingWindowRateLimiter(limit=3, window_size_seconds=5)
     client = "user_abc"
