@@ -17,7 +17,6 @@ class MessageQueue:
         self.messages.append(data)
 
         print("Message added!")
-
     def dequeue(self):
         if not self.messages:
             print("Queue is empty!")
