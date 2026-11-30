@@ -63,7 +63,6 @@ class FileSystem:
             if current["type"] != "folder":
                 print("Invalid path!")
                 return
-
         if parts[-1] not in current["children"]:
             print("Item not found!")
             return
