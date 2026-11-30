@@ -32,7 +32,6 @@ class ParkingLot:
             print("Vehicle Removed!")
         else:
             print("Vehicle Not Found!")
-
     def display(self):
         print("\nParked Vehicles:")
         for number, vehicle in self.parked_vehicles.items():
