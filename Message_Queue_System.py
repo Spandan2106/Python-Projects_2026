@@ -5,7 +5,6 @@ class MessageQueue:
     def __init__(self):
         self.messages = deque()
         self.counter = 1
-
     def enqueue(self, message):
         data = {
             "id": self.counter,
