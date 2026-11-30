@@ -84,7 +84,6 @@ class FileSystem:
             if item["type"] == "folder":
                 self.display(item, level + 1)
 
-
 fs = FileSystem()
 while True:
     print("\n1. Create Folder")
