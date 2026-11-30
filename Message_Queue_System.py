@@ -40,7 +40,6 @@ class Worker:
 
         if message is None:
             return
-
         print(self.name, "processed:", message)
 queue = MessageQueue()
 worker = Worker("Worker-1", queue)
