@@ -101,7 +101,6 @@ while True:
 
     elif choice == "2":
         fs.create_file(input("Enter path: "))
-
     elif choice == "3":
         fs.delete_item(input("Enter path: "))
     elif choice == "4":
