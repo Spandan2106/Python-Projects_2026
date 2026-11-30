@@ -71,7 +71,6 @@ while True:
 
     elif choice == "3":
         parking.display()
-
     elif choice == "4":
         break
     else:
