@@ -65,7 +65,6 @@ while True:
         parking.park_vehicle(vehicle)
 
     elif choice == "2":
-
         number = input("Vehicle Number: ")
         parking.remove_vehicle(number)
     elif choice == "3":
