@@ -44,7 +44,6 @@ while True:
     elif choice == "2":
         url = input("Enter short URL: ")
         print("Original URL:", shortener.get_original_url(url))
-
     elif choice == "3":
         break
     else:
