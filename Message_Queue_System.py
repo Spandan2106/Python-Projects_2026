@@ -60,7 +60,6 @@ while True:
 
     elif choice == "2":
         worker.process()
-
     elif choice == "3":
         print("Pending Messages:", queue.size())
     elif choice == "4":
