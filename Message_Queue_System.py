@@ -34,7 +34,6 @@ class Worker:
     def __init__(self, name, queue):
         self.name = name
         self.queue = queue
-
     def process(self):
         message = self.queue.dequeue()
         if message is None:
