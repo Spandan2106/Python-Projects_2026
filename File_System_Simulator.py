@@ -42,7 +42,6 @@ class FileSystem:
         }
 
         print(item_type.capitalize(), "created!")
-
     def delete_item(self, path):
         parts = [p for p in path.split("/") if p]
         if not parts:
