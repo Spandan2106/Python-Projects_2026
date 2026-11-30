@@ -39,7 +39,6 @@ class ParkingLot:
 
         for number, vehicle in self.parked_vehicles.items():
             print(number, "-", vehicle.vehicle_type)
-
         print("Available Spaces:",
               self.capacity - len(self.parked_vehicles))
 # Main class
