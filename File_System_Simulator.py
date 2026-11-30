@@ -46,7 +46,6 @@ class FileSystem:
     def delete_item(self, path):
 
         parts = [p for p in path.split("/") if p]
-
         if not parts:
             print("Cannot delete root!")
             return
