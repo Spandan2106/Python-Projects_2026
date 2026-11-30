@@ -35,7 +35,6 @@ class FileSystem:
         if name in current["children"]:
             print("Item already exists!")
             return
-
         current["children"][name] = {
             "type": item_type,
             "children": {} if item_type == "folder" else None
