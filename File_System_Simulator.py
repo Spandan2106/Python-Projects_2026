@@ -70,7 +70,6 @@ class FileSystem:
 
         del current["children"][parts[-1]]
         print("Item deleted!")
-
     def display(self, node=None, level=0):
         if node is None:
             node = self.root
