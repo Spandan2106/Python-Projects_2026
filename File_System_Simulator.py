@@ -107,6 +107,5 @@ while True:
 
     elif choice == "4":
         fs.display()
-
     elif choice == "5":
         break
