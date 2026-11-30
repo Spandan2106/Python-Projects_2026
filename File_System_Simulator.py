@@ -86,7 +86,6 @@ class FileSystem:
 
 
 fs = FileSystem()
-
 while True:
     print("\n1. Create Folder")
     print("2. Create File")
