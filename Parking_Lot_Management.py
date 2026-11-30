@@ -48,7 +48,6 @@ class ParkingLot:
 parking = ParkingLot(3)
 
 while True:
-
     print("\n1. Park Vehicle")
     print("2. Remove Vehicle")
     print("3. Display Parking")
