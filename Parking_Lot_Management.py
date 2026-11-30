@@ -53,7 +53,6 @@ while True:
     print("2. Remove Vehicle")
     print("3. Display Parking")
     print("4. Exit")
-
     choice = input("Enter choice: ")
     if choice == "1":
         number = input("Vehicle Number: ")
