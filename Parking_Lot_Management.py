@@ -3,7 +3,6 @@ class Vehicle:
         self.number = number
         self.vehicle_type = vehicle_type
 class ParkingLot:
-
     def __init__(self, capacity):
         self.capacity = capacity
         self.parked_vehicles = {}
