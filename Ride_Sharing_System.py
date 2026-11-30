@@ -13,7 +13,6 @@ class Ride:
         self.passenger = passenger
         self.driver = driver
         self.status = "Assigned"
-
 class RideSharingSystem:
     def __init__(self):
         self.drivers = {}
