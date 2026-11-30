@@ -8,7 +8,6 @@ class FileSystem:
 
     def create_file(self, path):
         self.create_item(path, "file")
-
     def create_item(self, path, item_type):
         parts = [p for p in path.split("/") if p]
         if not parts:
