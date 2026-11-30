@@ -16,7 +16,6 @@ class ParkingLot:
         if len(self.parked_vehicles) >= self.capacity:
             print("Parking Lot Full!")
             return
-
         if vehicle.number in self.parked_vehicles:
             print("Vehicle already parked!")
             return
