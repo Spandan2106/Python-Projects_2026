@@ -54,7 +54,6 @@ while True:
     print("4. Exit")
 
     choice = input("Choice: ")
-
     if choice == "1":
         queue.enqueue(input("Enter message: "))
     elif choice == "2":
