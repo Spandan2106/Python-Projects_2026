@@ -5,7 +5,6 @@ class FileSystem:
 
     def create_folder(self, path):
         self.create_item(path, "folder")
-
     def create_file(self, path):
         self.create_item(path, "file")
     def create_item(self, path, item_type):
