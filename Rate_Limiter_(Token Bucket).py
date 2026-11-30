@@ -1,5 +1,4 @@
 import time
-
 class RateLimiter:
     def __init__(self, capacity, refill_rate):
         self.capacity = capacity
