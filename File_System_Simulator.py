@@ -80,7 +80,6 @@ class FileSystem:
 
             print("  " * level + name,
                   "[" + item["type"] + "]")
-
             if item["type"] == "folder":
                 self.display(item, level + 1)
 fs = FileSystem()
