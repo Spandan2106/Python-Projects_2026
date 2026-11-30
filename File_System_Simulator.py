@@ -59,7 +59,6 @@ class FileSystem:
                 return
 
             current = current["children"][folder]
-
             if current["type"] != "folder":
                 print("Invalid path!")
                 return
