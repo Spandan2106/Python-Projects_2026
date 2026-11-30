@@ -104,7 +104,6 @@ while True:
 
     elif choice == "3":
         fs.delete_item(input("Enter path: "))
-
     elif choice == "4":
         fs.display()
     elif choice == "5":
