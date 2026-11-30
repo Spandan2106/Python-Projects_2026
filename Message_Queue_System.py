@@ -22,7 +22,6 @@ class MessageQueue:
         if not self.messages:
             print("Queue is empty!")
             return None
-
         return self.messages.popleft()
     def size(self):
         return len(self.messages)
