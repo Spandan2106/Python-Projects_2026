@@ -60,7 +60,6 @@ class RideSharingSystem:
         ride.status = "Completed"
         ride.driver.available = True
         print("Ride completed!")
-
     def display_rides(self):
         for ride in self.rides.values():
             print(
