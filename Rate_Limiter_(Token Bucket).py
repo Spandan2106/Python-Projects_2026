@@ -7,7 +7,6 @@ class RateLimiter:
         self.tokens = capacity
         self.refill_rate = refill_rate
         self.last_refill = time.time()
-
     def allow_request(self):
         current_time = time.time()
         elapsed = current_time - self.last_refill
