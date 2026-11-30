@@ -57,7 +57,6 @@ while True:
     choice = input("Enter choice: ")
 
     if choice == "1":
-
         number = input("Vehicle Number: ")
         vehicle_type = input("Vehicle Type: ")
         vehicle = Vehicle(number, vehicle_type)
