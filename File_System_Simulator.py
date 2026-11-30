@@ -57,7 +57,6 @@ class FileSystem:
             if folder not in current["children"]:
                 print("Path not found!")
                 return
-
             current = current["children"][folder]
             if current["type"] != "folder":
                 print("Invalid path!")
