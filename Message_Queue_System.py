@@ -30,7 +30,6 @@ class MessageQueue:
 
 
 class Worker:
-
     def __init__(self, name, queue):
         self.name = name
         self.queue = queue
