@@ -52,7 +52,6 @@ while True:
     print("2. Process Message")
     print("3. Queue Size")
     print("4. Exit")
-
     choice = input("Choice: ")
     if choice == "1":
         queue.enqueue(input("Enter message: "))
