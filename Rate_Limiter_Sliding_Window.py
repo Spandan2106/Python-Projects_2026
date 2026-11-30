@@ -6,7 +6,6 @@ class SlidingWindowRateLimiter:
         self.limit = limit
         self.window_size = window_size_seconds
         self.requests = defaultdict(deque)
-
     def allow_request(self, client_id):
         current_time = time.time()
         window_start = current_time - self.window_size
