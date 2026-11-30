@@ -69,7 +69,6 @@ class RideSharingSystem:
                 ride.driver.name,
                 ride.status
             )
-
 system = RideSharingSystem()
 while True:
     print("\n1. Register Driver")
