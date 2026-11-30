@@ -2,7 +2,6 @@ class FileSystem:
 
     def __init__(self):
         self.root = {"type": "folder", "children": {}}
-
     def create_folder(self, path):
         self.create_item(path, "folder")
     def create_file(self, path):
