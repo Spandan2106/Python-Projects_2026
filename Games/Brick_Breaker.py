@@ -402,7 +402,6 @@ while running:
         text = font.render(
             "PAUSED", True, YELLOW
         )
-
         instruction = small_font.render(
             "Press SPACE to resume", True, WHITE
         )
