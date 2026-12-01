@@ -49,7 +49,6 @@ def get_clock_html(now: datetime) -> str:
         </div>
     </div>
     """
-
 def main():
     st.title("Analog Clock")
     # Create a placeholder for the clock
