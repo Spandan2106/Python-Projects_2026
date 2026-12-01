@@ -442,7 +442,6 @@ while running:
         )
 
     elif game_state == "won":
-
         text = font.render(
             "YOU WIN!", True, GREEN
         )
