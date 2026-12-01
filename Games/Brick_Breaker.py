@@ -245,7 +245,6 @@ while running:
 
         # Keep paddle inside screen
         paddle.clamp_ip(screen.get_rect())
-
         # Ball movement
         ball.x += round(ball_dx)
         ball.y += round(ball_dy)
