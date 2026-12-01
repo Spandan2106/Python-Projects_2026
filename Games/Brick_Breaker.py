@@ -131,7 +131,6 @@ def create_bricks():
 
 # Get ball speed based on score
 def get_ball_speed():
-
     speed = BASE_SPEED + (score // 50) * 0.5
     return min(speed, MAX_SPEED)
 # Update ball speed
