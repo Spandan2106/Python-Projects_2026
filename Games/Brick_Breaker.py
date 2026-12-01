@@ -281,7 +281,6 @@ while running:
             ball_dy = -math.sqrt(
                 max(1, speed ** 2 - ball_dx ** 2)
             )
-
         # Brick collision
         for brick in bricks[:]:
             if ball.colliderect(brick["rect"]):
