@@ -339,7 +339,6 @@ while running:
 
     # Draw bricks
     for brick in bricks:
-
         pygame.draw.rect(
             screen,
             brick["color"],
