@@ -309,7 +309,6 @@ while running:
             lives -= 1
 
             reset_ball()
-
             if lives <= 0:
                 game_state = "game_over"
             else:
