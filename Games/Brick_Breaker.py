@@ -117,7 +117,6 @@ def create_bricks():
             brick = pygame.Rect(
                 x, y, BRICK_WIDTH, BRICK_HEIGHT
             )
-
             color, points = BRICK_TYPES[
                 row % len(BRICK_TYPES)
             ]
