@@ -386,7 +386,6 @@ while running:
 
         else:
             message = f"Level {level}! Press SPACE to continue"
-
         text = small_font.render(
             message, True, YELLOW
         )
