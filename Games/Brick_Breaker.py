@@ -352,7 +352,6 @@ while running:
             brick["rect"],
             1
         )
-
     # Display score
     score_text = font.render(
         f"Score: {score}", True, WHITE
