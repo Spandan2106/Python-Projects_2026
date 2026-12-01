@@ -2,7 +2,6 @@
 import streamlit as st
 import time
 from datetime import datetime
-
 def get_clock_html(now: datetime) -> str:
     """Generates the HTML/SVG string for the analog clock, date, and time."""
     # Calculate angles for hands
