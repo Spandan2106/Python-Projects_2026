@@ -79,7 +79,6 @@ def create_bricks():
     else:
         rows = 5
         cols = 10
-
     for row in range(rows):
         for col in range(cols):
             # Level 1: Full rectangular arrangement
