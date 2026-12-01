@@ -357,7 +357,6 @@ while running:
     score_text = font.render(
         f"Score: {score}", True, WHITE
     )
-
     high_text = small_font.render(
         f"High Score: {high_score}", True, YELLOW
     )
