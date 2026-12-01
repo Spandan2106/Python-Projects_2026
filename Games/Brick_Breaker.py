@@ -152,7 +152,6 @@ def update_ball_speed():
 
         ball_dx = ball_dx / current_speed * target_speed
         ball_dy = ball_dy / current_speed * target_speed
-
 # Reset ball position
 def reset_ball():
     global ball_dx, ball_dy
