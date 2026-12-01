@@ -302,7 +302,6 @@ while running:
                 ball_dy *= -1
 
                 break
-
         # Ball falls below screen
         if ball.top > HEIGHT:
             lives -= 1
