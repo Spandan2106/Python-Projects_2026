@@ -21,7 +21,6 @@ ORANGE = (255, 150, 40)
 # Fonts
 font = pygame.font.SysFont("Arial", 28)
 small_font = pygame.font.SysFont("Arial", 22)
-
 # Paddle settings
 PADDLE_WIDTH = 110
 PADDLE_HEIGHT = 15
