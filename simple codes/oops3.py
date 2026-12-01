@@ -10,7 +10,6 @@ class BankAccount:
             print(f"Deposited {amount}. New balance: {self.balance}")
         else:
             print("Deposit amount must be positive.")
-
     def withdraw(self, amount):
         if amount > 0:
             if self.balance >= amount:
