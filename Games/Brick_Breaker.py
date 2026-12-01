@@ -380,7 +380,6 @@ while running:
 
         if level == 1 and score == 0 and lives == 3:
             message = "Press SPACE to start"
-
         elif lives < 3:
             message = "Life lost! Press SPACE to continue"
         else:
