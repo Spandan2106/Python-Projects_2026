@@ -262,7 +262,6 @@ while running:
         if ball.top <= 0:
             ball.top = 0
             ball_dy = abs(ball_dy)
-
         # Paddle collision
         if ball.colliderect(paddle) and ball_dy > 0:
             ball.bottom = paddle.top
