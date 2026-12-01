@@ -3,7 +3,6 @@ import pygame
 import random
 import math
 pygame.init()
-
 # Screen settings
 WIDTH = 800
 HEIGHT = 600
