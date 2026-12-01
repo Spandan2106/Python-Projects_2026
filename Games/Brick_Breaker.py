@@ -35,7 +35,6 @@ paddle = pygame.Rect(
 BALL_SIZE = 15
 BASE_SPEED = 5
 MAX_SPEED = 10
-
 ball = pygame.Rect(
     WIDTH // 2,
     HEIGHT // 2,
