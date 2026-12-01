@@ -233,7 +233,6 @@ while running:
 
     # Keyboard input
     keys = pygame.key.get_pressed()
-
     if game_state == "playing":
         # Paddle movement
         if keys[pygame.K_LEFT]:
