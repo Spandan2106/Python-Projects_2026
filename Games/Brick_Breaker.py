@@ -265,7 +265,6 @@ while running:
 
         # Paddle collision
         if ball.colliderect(paddle) and ball_dy > 0:
-
             ball.bottom = paddle.top
             speed = get_ball_speed()
             offset = (
