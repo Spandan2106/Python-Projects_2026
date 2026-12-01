@@ -305,7 +305,6 @@ while running:
 
         # Ball falls below screen
         if ball.top > HEIGHT:
-
             lives -= 1
             reset_ball()
             if lives <= 0:
