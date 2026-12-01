@@ -189,7 +189,6 @@ def restart_game():
 # Initialize bricks
 create_bricks()
 
-
 # Main game loop
 running = True
 while running:
