@@ -177,7 +177,6 @@ def restart_game():
     score = 0
     lives = 3
     level = 1
-
     create_bricks()
     reset_ball()
     game_state = "ready"
