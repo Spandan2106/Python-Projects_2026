@@ -167,7 +167,6 @@ def reset_ball():
     ball_dy = -speed * 0.8
 
     paddle.centerx = WIDTH // 2
-
 # Restart complete game
 def restart_game():
     global score, lives, level, game_state
