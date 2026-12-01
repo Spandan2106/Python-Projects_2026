@@ -369,7 +369,6 @@ while running:
     level_text = font.render(
         f"Level: {level}", True, GREEN
     )
-
     screen.blit(score_text, (20, 15))
     screen.blit(high_text, (20, 48))
     screen.blit(lives_text, (WIDTH - 140, 15))
