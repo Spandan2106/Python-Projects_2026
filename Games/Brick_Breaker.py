@@ -136,7 +136,6 @@ def get_ball_speed():
 
     return min(speed, MAX_SPEED)
 
-
 # Update ball speed
 def update_ball_speed():
     global ball_dx, ball_dy
