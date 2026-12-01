@@ -128,7 +128,6 @@ def create_bricks():
                 "points": points
             })
 
-
 # Get ball speed based on score
 def get_ball_speed():
     speed = BASE_SPEED + (score // 50) * 0.5
