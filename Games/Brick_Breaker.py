@@ -315,7 +315,6 @@ while running:
 
             else:
                 game_state = "ready"
-
         # Level progression
         if len(bricks) == 0:
             if level < 3:
