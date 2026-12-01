@@ -194,7 +194,6 @@ create_bricks()
 running = True
 
 while running:
-
     screen.fill(BLACK)
     # Event handling
     for event in pygame.event.get():
