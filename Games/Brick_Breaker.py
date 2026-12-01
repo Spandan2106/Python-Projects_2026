@@ -56,7 +56,6 @@ BRICK_TYPES = [
     (PURPLE, 50)
 ]
 bricks = []
-
 # Game variables
 score = 0
 high_score = 0
