@@ -43,7 +43,6 @@ ball = pygame.Rect(
 )
 ball_dx = 3
 ball_dy = -4
-
 # Brick settings
 BRICK_WIDTH = 70
 BRICK_HEIGHT = 25
