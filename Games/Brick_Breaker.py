@@ -230,7 +230,6 @@ while running:
 
                 elif game_state in ("game_over", "won"):
                     restart_game()
-
     # Keyboard input
     keys = pygame.key.get_pressed()
     if game_state == "playing":
