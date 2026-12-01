@@ -75,7 +75,6 @@ def create_bricks():
     elif level == 2:
         rows = 4
         cols = 8
-
     else:
         rows = 5
         cols = 10
