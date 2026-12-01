@@ -325,7 +325,6 @@ while running:
 
                 create_bricks()
                 reset_ball()
-
                 game_state = "ready"
             else:
                 game_state = "won"
