@@ -41,7 +41,6 @@ ball = pygame.Rect(
     BALL_SIZE,
     BALL_SIZE
 )
-
 ball_dx = 3
 ball_dy = -4
 
