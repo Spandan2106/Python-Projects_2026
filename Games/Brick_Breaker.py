@@ -320,7 +320,6 @@ while running:
         if len(bricks) == 0:
 
             if level < 3:
-
                 level += 1
                 create_bricks()
                 reset_ball()
