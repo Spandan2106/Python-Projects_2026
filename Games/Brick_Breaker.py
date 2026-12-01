@@ -61,7 +61,6 @@ score = 0
 high_score = 0
 lives = 3
 level = 1
-
 game_state = "ready"
 
 
