@@ -456,7 +456,6 @@ while running:
             (WIDTH // 2 - text.get_width() // 2,
              HEIGHT // 2)
         )
-
         screen.blit(
             instruction,
             (WIDTH // 2 - instruction.get_width() // 2,
