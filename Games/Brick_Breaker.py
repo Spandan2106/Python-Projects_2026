@@ -269,7 +269,6 @@ while running:
             ball.bottom = paddle.top
 
             speed = get_ball_speed()
-
             offset = (
                 ball.centerx - paddle.centerx
             ) / (PADDLE_WIDTH / 2)
