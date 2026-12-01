@@ -374,7 +374,6 @@ while running:
     screen.blit(high_text, (20, 48))
     screen.blit(lives_text, (WIDTH - 140, 15))
     screen.blit(level_text, (WIDTH // 2 - 50, 15))
-
     # Game messages
     if game_state == "ready":
         if level == 1 and score == 0 and lives == 3:
