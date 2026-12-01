@@ -420,7 +420,6 @@ while running:
         )
 
     elif game_state == "game_over":
-
         text = font.render(
             "GAME OVER", True, RED
         )
