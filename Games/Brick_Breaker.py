@@ -192,7 +192,6 @@ create_bricks()
 
 # Main game loop
 running = True
-
 while running:
     screen.fill(BLACK)
     # Event handling
