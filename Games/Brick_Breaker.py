@@ -318,7 +318,6 @@ while running:
 
         # Level progression
         if len(bricks) == 0:
-
             if level < 3:
                 level += 1
                 create_bricks()
