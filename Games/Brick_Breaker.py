@@ -327,7 +327,6 @@ while running:
                 reset_ball()
 
                 game_state = "ready"
-
             else:
                 game_state = "won"
     # Draw paddle
