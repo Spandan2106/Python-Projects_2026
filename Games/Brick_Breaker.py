@@ -47,7 +47,6 @@ ball_dy = -4
 BRICK_WIDTH = 70
 BRICK_HEIGHT = 25
 BRICK_GAP = 8
-
 # Brick colors and points
 BRICK_TYPES = [
     (RED, 10),
