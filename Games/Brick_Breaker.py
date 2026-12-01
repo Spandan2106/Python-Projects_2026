@@ -428,7 +428,6 @@ while running:
         instruction = small_font.render(
             "Press SPACE to restart", True, WHITE
         )
-
         screen.blit(
             text,
             (WIDTH // 2 - text.get_width() // 2,
