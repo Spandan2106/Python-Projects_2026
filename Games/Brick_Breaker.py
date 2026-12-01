@@ -383,7 +383,6 @@ while running:
 
         elif lives < 3:
             message = "Life lost! Press SPACE to continue"
-
         else:
             message = f"Level {level}! Press SPACE to continue"
         text = small_font.render(
