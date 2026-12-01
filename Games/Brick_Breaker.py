@@ -312,7 +312,6 @@ while running:
 
             if lives <= 0:
                 game_state = "game_over"
-
             else:
                 game_state = "ready"
         # Level progression
