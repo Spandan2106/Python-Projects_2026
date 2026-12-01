@@ -333,7 +333,6 @@ while running:
 
     # Draw paddle
     pygame.draw.rect(screen, BLUE, paddle)
-
     # Draw ball
     pygame.draw.ellipse(screen, WHITE, ball)
     # Draw bricks
