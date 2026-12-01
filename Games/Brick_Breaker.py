@@ -249,7 +249,6 @@ while running:
         # Ball movement
         ball.x += round(ball_dx)
         ball.y += round(ball_dy)
-
         # Wall collision
         if ball.left <= 0:
             ball.left = 0
