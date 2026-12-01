@@ -297,7 +297,6 @@ while running:
 
                 # Increase ball speed
                 update_ball_speed()
-
                 # Bounce ball
                 ball_dy *= -1
                 break
