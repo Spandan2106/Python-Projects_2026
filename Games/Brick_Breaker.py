@@ -307,7 +307,6 @@ while running:
         if ball.top > HEIGHT:
 
             lives -= 1
-
             reset_ball()
             if lives <= 0:
                 game_state = "game_over"
