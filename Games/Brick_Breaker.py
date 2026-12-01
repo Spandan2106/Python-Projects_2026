@@ -242,7 +242,6 @@ while running:
 
         if keys[pygame.K_RIGHT]:
             paddle.x += PADDLE_SPEED
-
         # Keep paddle inside screen
         paddle.clamp_ip(screen.get_rect())
         # Ball movement
