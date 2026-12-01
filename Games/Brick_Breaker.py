@@ -218,7 +218,6 @@ while running:
 
             # SPACE controls start, pause, resume and restart
             if event.key == pygame.K_SPACE:
-
                 if game_state == "ready":
                     game_state = "playing"
                 elif game_state == "playing":
