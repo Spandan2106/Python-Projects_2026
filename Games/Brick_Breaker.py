@@ -184,7 +184,6 @@ def restart_game():
     game_state = "ready"
 
     # high_score is intentionally not reset
-
 # Initialize bricks
 create_bricks()
 # Main game loop
