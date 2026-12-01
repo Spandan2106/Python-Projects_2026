@@ -330,7 +330,6 @@ while running:
 
             else:
                 game_state = "won"
-
     # Draw paddle
     pygame.draw.rect(screen, BLUE, paddle)
     # Draw ball
