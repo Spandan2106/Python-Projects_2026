@@ -55,7 +55,6 @@ def main():
 
     # Create a placeholder for the clock
     clock_placeholder = st.empty()
-
     # Run the clock loop
     while True:
         html_code = get_clock_html(datetime.now())
