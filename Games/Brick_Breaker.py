@@ -258,7 +258,6 @@ while running:
         if ball.right >= WIDTH:
             ball.right = WIDTH
             ball_dx = -abs(ball_dx)
-
         if ball.top <= 0:
             ball.top = 0
             ball_dy = abs(ball_dy)
