@@ -185,7 +185,6 @@ def restart_game():
 
     # high_score is intentionally not reset
 
-
 # Initialize bricks
 create_bricks()
 # Main game loop
