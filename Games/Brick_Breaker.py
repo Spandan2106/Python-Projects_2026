@@ -171,7 +171,6 @@ def reset_ball():
 
 # Restart complete game
 def restart_game():
-
     global score, lives, level, game_state
     score = 0
     lives = 3
