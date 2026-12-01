@@ -165,7 +165,6 @@ def reset_ball():
 
     ball_dx = random.choice([-1, 1]) * speed * 0.6
     ball_dy = -speed * 0.8
-
     paddle.centerx = WIDTH // 2
 # Restart complete game
 def restart_game():
