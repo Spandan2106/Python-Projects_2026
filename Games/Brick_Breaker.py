@@ -160,7 +160,6 @@ def reset_ball():
     global ball_dx, ball_dy
 
     ball.center = (WIDTH // 2, HEIGHT // 2)
-
     speed = get_ball_speed()
     ball_dx = random.choice([-1, 1]) * speed * 0.6
     ball_dy = -speed * 0.8
