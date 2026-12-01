@@ -17,7 +17,6 @@ def get_clock_html(now: datetime) -> str:
     hour_hand_color = "#E74C3C" # Red
     minute_hand_color = "#3498DB" # Blue
     second_hand_color = "#F1C40F" # Yellow
-    
     # Date and Time strings
     time_str = now.strftime("%H:%M:%S")
     date_str = now.strftime("%A, %B %d, %Y")
