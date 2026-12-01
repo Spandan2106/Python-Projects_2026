@@ -113,7 +113,6 @@ def create_bricks():
 
             x = start_x + col * (BRICK_WIDTH + BRICK_GAP)
             y = 80 + row * (BRICK_HEIGHT + BRICK_GAP)
-
             brick = pygame.Rect(
                 x, y, BRICK_WIDTH, BRICK_HEIGHT
             )
