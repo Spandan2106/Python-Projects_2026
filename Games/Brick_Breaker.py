@@ -18,7 +18,6 @@ GREEN = (50, 220, 100)
 YELLOW = (255, 220, 50)
 PURPLE = (170, 80, 220)
 ORANGE = (255, 150, 40)
-
 # Fonts
 font = pygame.font.SysFont("Arial", 28)
 small_font = pygame.font.SysFont("Arial", 22)
