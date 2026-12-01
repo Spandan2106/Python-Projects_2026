@@ -396,7 +396,6 @@ while running:
             (WIDTH // 2 - text.get_width() // 2,
              HEIGHT // 2 + 80)
         )
-
     elif game_state == "paused":
         text = font.render(
             "PAUSED", True, YELLOW
