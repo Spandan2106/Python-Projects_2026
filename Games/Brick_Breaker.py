@@ -92,7 +92,6 @@ def create_bricks():
             elif level == 2:
                 if (row + col) % 2 != 0:
                     continue
-
             # Level 3: Diamond-like arrangement
             elif level == 3:
                 if abs(col - 4.5) > row + 1:
