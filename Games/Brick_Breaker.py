@@ -62,7 +62,6 @@ high_score = 0
 lives = 3
 level = 1
 game_state = "ready"
-
 # Create bricks according to level
 def create_bricks():
     bricks.clear()
