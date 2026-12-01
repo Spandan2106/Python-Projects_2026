@@ -227,7 +227,6 @@ while running:
 
                 elif game_state == "paused":
                     game_state = "playing"
-
                 elif game_state in ("game_over", "won"):
                     restart_game()
     # Keyboard input
