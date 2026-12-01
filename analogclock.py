@@ -61,7 +61,6 @@ def main():
         html_code = get_clock_html(datetime.now())
         # Render the SVG in the placeholder
         clock_placeholder.markdown(html_code, unsafe_allow_html=True)
-
         # Update every second
         time.sleep(1)
 if __name__ == '__main__':
