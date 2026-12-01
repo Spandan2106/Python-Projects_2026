@@ -87,7 +87,6 @@ def create_bricks():
             # Level 1: Full rectangular arrangement
             if level == 1:
                 pass
-
             # Level 2: Staggered arrangement
             elif level == 2:
                 if (row + col) % 2 != 0:
