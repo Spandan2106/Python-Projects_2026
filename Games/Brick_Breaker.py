@@ -418,7 +418,6 @@ while running:
             (WIDTH // 2 - instruction.get_width() // 2,
              HEIGHT // 2 + 45)
         )
-
     elif game_state == "game_over":
         text = font.render(
             "GAME OVER", True, RED
