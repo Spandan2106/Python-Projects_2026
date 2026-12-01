@@ -33,7 +33,6 @@ def get_clock_html(now: datetime) -> str:
 
             <!-- Hour Hand -->
             <line x1="0" y1="0" x2="0" y2="-100" transform="rotate({hour_angle})" stroke="{hour_hand_color}" stroke-width="8" stroke-linecap="round" />
-
             <!-- Minute Hand -->
             <line x1="0" y1="0" x2="0" y2="-150" transform="rotate({minute_angle})" stroke="{minute_hand_color}" stroke-width="6" stroke-linecap="round" />
             <!-- Second Hand -->
