@@ -361,7 +361,6 @@ while running:
     high_text = small_font.render(
         f"High Score: {high_score}", True, YELLOW
     )
-
     lives_text = font.render(
         f"Lives: {lives}", True, WHITE
     )
