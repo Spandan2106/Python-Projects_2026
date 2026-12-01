@@ -446,7 +446,6 @@ while running:
         text = font.render(
             "YOU WIN!", True, GREEN
         )
-
         instruction = small_font.render(
             "Press SPACE to play again", True, WHITE
         )
