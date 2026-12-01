@@ -55,7 +55,6 @@ BRICK_TYPES = [
     (GREEN, 40),
     (PURPLE, 50)
 ]
-
 bricks = []
 
 # Game variables
