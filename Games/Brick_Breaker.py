@@ -290,7 +290,6 @@ while running:
                 bricks.remove(brick)
 
                 score += brick["points"]
-
                 # Update high score
                 if score > high_score:
                     high_score = score
