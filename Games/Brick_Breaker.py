@@ -83,7 +83,6 @@ def create_bricks():
     for row in range(rows):
 
         for col in range(cols):
-
             # Level 1: Full rectangular arrangement
             if level == 1:
                 pass
