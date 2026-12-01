@@ -273,7 +273,6 @@ while running:
             offset = (
                 ball.centerx - paddle.centerx
             ) / (PADDLE_WIDTH / 2)
-
             offset = max(-1, min(1, offset))
             ball_dx = offset * speed * 0.9
             ball_dy = -math.sqrt(
