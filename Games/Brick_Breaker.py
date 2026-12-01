@@ -25,7 +25,6 @@ small_font = pygame.font.SysFont("Arial", 22)
 PADDLE_WIDTH = 110
 PADDLE_HEIGHT = 15
 PADDLE_SPEED = 7
-
 paddle = pygame.Rect(
     WIDTH // 2 - PADDLE_WIDTH // 2,
     HEIGHT - 50,
