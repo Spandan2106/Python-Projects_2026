@@ -64,6 +64,5 @@ def main():
 
         # Update every second
         time.sleep(1)
-
 if __name__ == '__main__':
     main()
