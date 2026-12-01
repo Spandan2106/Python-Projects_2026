@@ -462,7 +462,6 @@ while running:
             (WIDTH // 2 - instruction.get_width() // 2,
              HEIGHT // 2 + 50)
         )
-
     pygame.display.update()
     clock.tick(60)
 pygame.quit()
