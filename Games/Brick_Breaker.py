@@ -424,7 +424,6 @@ while running:
         text = font.render(
             "GAME OVER", True, RED
         )
-
         instruction = small_font.render(
             "Press SPACE to restart", True, WHITE
         )
