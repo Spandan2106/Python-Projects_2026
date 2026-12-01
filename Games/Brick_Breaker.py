@@ -182,7 +182,6 @@ def restart_game():
     reset_ball()
 
     game_state = "ready"
-
     # high_score is intentionally not reset
 # Initialize bricks
 create_bricks()
