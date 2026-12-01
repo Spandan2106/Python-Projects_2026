@@ -121,7 +121,6 @@ def create_bricks():
             color, points = BRICK_TYPES[
                 row % len(BRICK_TYPES)
             ]
-
             bricks.append({
                 "rect": brick,
                 "color": color,
