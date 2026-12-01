@@ -147,7 +147,6 @@ def update_ball_speed():
     )
 
     target_speed = get_ball_speed()
-
     if current_speed > 0:
         ball_dx = ball_dx / current_speed * target_speed
         ball_dy = ball_dy / current_speed * target_speed
