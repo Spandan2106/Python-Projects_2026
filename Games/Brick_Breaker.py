@@ -390,7 +390,6 @@ while running:
         text = small_font.render(
             message, True, YELLOW
         )
-
         screen.blit(
             text,
             (WIDTH // 2 - text.get_width() // 2,
