@@ -286,7 +286,6 @@ while running:
         for brick in bricks[:]:
 
             if ball.colliderect(brick["rect"]):
-
                 bricks.remove(brick)
                 score += brick["points"]
                 # Update high score
