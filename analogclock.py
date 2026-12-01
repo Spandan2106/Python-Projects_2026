@@ -30,7 +30,6 @@ def get_clock_html(now: datetime) -> str:
 
             <!-- Hour Marks -->
             {''.join([f'<line x1="0" y1="-160" x2="0" y2="-190" transform="rotate({i * 30})" stroke="{hour_mark_color}" stroke-width="4"/>' for i in range(12)])}
-
             <!-- Hour Hand -->
             <line x1="0" y1="0" x2="0" y2="-100" transform="rotate({hour_angle})" stroke="{hour_hand_color}" stroke-width="8" stroke-linecap="round" />
             <!-- Minute Hand -->
