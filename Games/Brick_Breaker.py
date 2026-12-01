@@ -106,7 +106,6 @@ def create_bricks():
             elif level == 3:
                 if abs(col - 4.5) > row + 1:
                     continue
-
             total_width = cols * (BRICK_WIDTH + BRICK_GAP) - BRICK_GAP
             start_x = (WIDTH - total_width) // 2
             x = start_x + col * (BRICK_WIDTH + BRICK_GAP)
