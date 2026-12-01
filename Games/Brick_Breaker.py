@@ -65,7 +65,6 @@ game_state = "ready"
 
 # Create bricks according to level
 def create_bricks():
-
     bricks.clear()
     if level == 1:
         rows = 3
