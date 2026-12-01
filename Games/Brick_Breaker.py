@@ -294,7 +294,6 @@ while running:
                 # Update high score
                 if score > high_score:
                     high_score = score
-
                 # Increase ball speed
                 update_ball_speed()
                 # Bounce ball
