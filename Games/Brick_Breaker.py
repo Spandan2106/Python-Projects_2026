@@ -365,7 +365,6 @@ while running:
     lives_text = font.render(
         f"Lives: {lives}", True, WHITE
     )
-
     level_text = font.render(
         f"Level: {level}", True, GREEN
     )
