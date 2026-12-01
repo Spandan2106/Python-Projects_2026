@@ -9,7 +9,6 @@ HEIGHT = 600
 screen = pygame.display.set_mode((WIDTH, HEIGHT))
 pygame.display.set_caption("Brick Breaker")
 clock = pygame.time.Clock()
-
 # Colors
 BLACK = (20, 20, 30)
 WHITE = (255, 255, 255)
