@@ -139,7 +139,6 @@ def get_ball_speed():
 
 # Update ball speed
 def update_ball_speed():
-
     global ball_dx, ball_dy
     current_speed = math.sqrt(
         ball_dx ** 2 + ball_dy ** 2
