@@ -336,7 +336,6 @@ while running:
 
     # Draw ball
     pygame.draw.ellipse(screen, WHITE, ball)
-
     # Draw bricks
     for brick in bricks:
         pygame.draw.rect(
