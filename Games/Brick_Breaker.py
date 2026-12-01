@@ -345,7 +345,6 @@ while running:
             brick["color"],
             brick["rect"]
         )
-
         pygame.draw.rect(
             screen,
             WHITE,
