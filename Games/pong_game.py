@@ -241,7 +241,6 @@ def draw_game():
         elapsed = pygame.time.get_ticks() - countdown_start
 
         remaining = 3 - elapsed // 1000
-
         if remaining > 0:
             draw_text(
                 str(remaining),
