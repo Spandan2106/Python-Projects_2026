@@ -302,7 +302,6 @@ def draw_game():
 
 # Main game loop
 running = True
-
 while running:
     # Event handling
     for event in pygame.event.get():
