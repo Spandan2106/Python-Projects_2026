@@ -92,7 +92,6 @@ def reset_ball():
 def start_countdown():
 
     global game_state, countdown_start
-
     reset_ball()
     countdown_start = pygame.time.get_ticks()
     game_state = "countdown"
