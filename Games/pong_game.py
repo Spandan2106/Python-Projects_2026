@@ -193,7 +193,6 @@ def draw_game():
     # Draw paddles
     pygame.draw.rect(screen, BLUE, left_paddle)
     pygame.draw.rect(screen, RED, right_paddle)
-
     # Draw ball
     pygame.draw.ellipse(screen, WHITE, ball)
     # Draw scores
