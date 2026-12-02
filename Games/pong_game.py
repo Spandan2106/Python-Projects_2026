@@ -131,7 +131,6 @@ def move_paddles(keys):
     # Keep paddles inside window
     left_paddle.top = max(0, left_paddle.top)
     left_paddle.bottom = min(HEIGHT, left_paddle.bottom)
-
     right_paddle.top = max(0, right_paddle.top)
     right_paddle.bottom = min(HEIGHT, right_paddle.bottom)
 def check_paddle_collision():
