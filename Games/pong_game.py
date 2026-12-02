@@ -61,7 +61,6 @@ right_paddle = pygame.Rect(
     PADDLE_WIDTH,
     PADDLE_HEIGHT
 )
-
 # Create ball
 ball = pygame.Rect(
     WIDTH // 2 - BALL_SIZE // 2,
