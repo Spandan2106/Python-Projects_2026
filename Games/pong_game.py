@@ -398,5 +398,4 @@ while running:
 
     # Control FPS
     clock.tick(60)
-
 pygame.quit()
