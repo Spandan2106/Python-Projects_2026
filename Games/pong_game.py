@@ -151,7 +151,6 @@ def check_paddle_collision():
 
         # Increase horizontal speed
         ball_dx = min(abs(ball_dx) + 0.5, MAX_BALL_SPEED)
-
         # Send ball towards right
         ball.left = left_paddle.right
     # Right paddle collision
