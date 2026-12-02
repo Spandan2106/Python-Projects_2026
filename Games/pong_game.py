@@ -378,7 +378,6 @@ while running:
 
         # Ball goes outside left side
         if ball.right < 0:
-
             right_score += 1
             start_countdown()
         # Ball goes outside right side
