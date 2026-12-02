@@ -163,7 +163,6 @@ def check_paddle_collision():
         ball_dy = offset * MAX_BALL_ANGLE
 
         ball_dx = -min(abs(ball_dx) + 0.5, MAX_BALL_SPEED)
-
         # Send ball towards left
         ball.right = right_paddle.left
 def draw_text(text, selected_font, color, y):
