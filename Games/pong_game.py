@@ -6,7 +6,6 @@ pygame.init()
 # Window settings
 WIDTH = 800
 HEIGHT = 500
-
 screen = pygame.display.set_mode((WIDTH, HEIGHT))
 pygame.display.set_caption("Advanced Pong Game")
 clock = pygame.time.Clock()
