@@ -36,7 +36,6 @@ BALL_SIZE = 15
 BALL_SPEED = 5
 MAX_BALL_SPEED = 12
 MAX_BALL_ANGLE = 7
-
 # Winning score
 WINNING_SCORE = 5
 # Game states
