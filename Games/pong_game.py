@@ -134,7 +134,6 @@ def move_paddles(keys):
 
     right_paddle.top = max(0, right_paddle.top)
     right_paddle.bottom = min(HEIGHT, right_paddle.bottom)
-
 def check_paddle_collision():
     global ball_dx, ball_dy
     # Left paddle collision
