@@ -296,7 +296,6 @@ def draw_game():
             WHITE,
             HEIGHT // 2 + 20
         )
-
     pygame.display.update()
 # Main game loop
 running = True
