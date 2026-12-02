@@ -234,7 +234,6 @@ def draw_game():
             WHITE,
             340
         )
-
     # Countdown screen
     elif game_state == "countdown":
         elapsed = pygame.time.get_ticks() - countdown_start
