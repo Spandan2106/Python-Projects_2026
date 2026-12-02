@@ -46,7 +46,6 @@ game_state = "ready"
 # Countdown settings
 countdown_start = 0
 COUNTDOWN_DURATION = 3000
-
 # Create paddles
 left_paddle = pygame.Rect(
     30,
