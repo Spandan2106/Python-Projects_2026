@@ -315,7 +315,6 @@ while running:
 
             if event.key == pygame.K_ESCAPE:
                 running = False
-
             # Select winning score on starting screen
             if game_state == "ready":
                 if event.key == pygame.K_1:
