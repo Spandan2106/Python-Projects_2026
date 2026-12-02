@@ -227,7 +227,6 @@ def draw_game():
             YELLOW,
             270
         )
-
         draw_text(
             "Press SPACE to Start",
             small_font,
