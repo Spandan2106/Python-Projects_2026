@@ -69,7 +69,6 @@ ball = pygame.Rect(
     BALL_SIZE,
     BALL_SIZE
 )
-
 # Ball velocity
 ball_dx = BALL_SPEED
 ball_dy = BALL_SPEED
