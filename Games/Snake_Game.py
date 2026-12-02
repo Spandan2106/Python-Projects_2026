@@ -12,7 +12,6 @@ pygame.display.set_caption("Snake Game")
 
 clock = pygame.time.Clock()
 font = pygame.font.SysFont("Arial", 25)
-
 snake = [(300, 200), (280, 200), (260, 200)]
 direction = (CELL, 0)
 food = (
