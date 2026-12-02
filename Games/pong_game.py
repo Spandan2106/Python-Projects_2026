@@ -356,7 +356,6 @@ while running:
 
     # Playing logic
     if game_state == "playing":
-
         # Move paddles
         move_paddles(keys)
         # Move ball
