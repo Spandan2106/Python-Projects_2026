@@ -139,7 +139,6 @@ while running:
             snake[0][0] + direction[0],
             snake[0][1] + direction[1]
         )
-
         snake.insert(0, head)
         # Check food collision
         if head == food:
