@@ -145,7 +145,6 @@ def check_paddle_collision():
 
         # Calculate where the ball hits the paddle
         offset = (ball.centery - left_paddle.centery) / (PADDLE_HEIGHT / 2)
-
         # Convert impact position into vertical velocity
         ball_dy = offset * MAX_BALL_ANGLE
         # Increase horizontal speed
