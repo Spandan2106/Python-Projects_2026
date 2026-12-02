@@ -20,7 +20,6 @@ BLUE = (40, 130, 255)
 RED = (255, 70, 70)
 YELLOW = (255, 220, 50)
 GRAY = (120, 120, 120)
-
 # Fonts
 font = pygame.font.SysFont("Arial", 35)
 small_font = pygame.font.SysFont("Arial", 22)
