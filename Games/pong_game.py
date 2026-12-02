@@ -30,7 +30,6 @@ big_font = pygame.font.SysFont("Arial", 65)
 PADDLE_WIDTH = 15
 PADDLE_HEIGHT = 100
 PADDLE_SPEED = 7
-
 # Ball settings
 BALL_SIZE = 15
 BALL_SPEED = 5
