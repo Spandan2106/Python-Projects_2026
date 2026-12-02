@@ -348,7 +348,6 @@ while running:
 
     # Countdown logic
     if game_state == "countdown":
-
         elapsed = pygame.time.get_ticks() - countdown_start
         if elapsed >= COUNTDOWN_DURATION:
             game_state = "playing"
