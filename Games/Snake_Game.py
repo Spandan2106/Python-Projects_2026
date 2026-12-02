@@ -107,7 +107,6 @@ while running:
             if game_over and event.key == pygame.K_r:
                 snake = [(300, 200), (280, 200), (260, 200)]
                 direction = (CELL, 0)
-
                 score = 0
                 speed = 10
                 food = create_food()
