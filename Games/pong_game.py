@@ -318,7 +318,6 @@ while running:
 
             # Select winning score on starting screen
             if game_state == "ready":
-
                 if event.key == pygame.K_1:
                     WINNING_SCORE = 5
                 elif event.key == pygame.K_2:
