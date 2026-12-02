@@ -73,7 +73,6 @@ ball = pygame.Rect(
 # Ball velocity
 ball_dx = BALL_SPEED
 ball_dy = BALL_SPEED
-
 # Scores
 left_score = 0
 right_score = 0
