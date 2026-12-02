@@ -249,7 +249,6 @@ def draw_game():
                 YELLOW,
                 HEIGHT // 2 - 50
             )
-
         else:
             draw_text(
                 "GO!",
