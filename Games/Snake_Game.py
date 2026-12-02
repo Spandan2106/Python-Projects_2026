@@ -32,7 +32,6 @@ paused = False
 
 def draw_game():
     screen.fill((20, 20, 20))
-
     # Draw snake
     for part in snake:
         pygame.draw.rect(
