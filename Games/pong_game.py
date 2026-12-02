@@ -336,7 +336,6 @@ while running:
 
                 if game_state == "playing":
                     game_state = "paused"
-
                 elif game_state == "paused":
                     game_state = "playing"
                 elif game_state == "game_over":
