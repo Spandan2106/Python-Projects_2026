@@ -110,7 +110,6 @@ def reset_game():
     right_paddle.centery = HEIGHT // 2
 
     start_countdown()
-
 def move_paddles(keys):
     # Player 1
     if keys[pygame.K_w]:
