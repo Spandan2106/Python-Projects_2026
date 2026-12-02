@@ -220,7 +220,6 @@ def draw_game():
             WHITE,
             230
         )
-
         draw_text(
             "1 = 5     2 = 10     3 = 15",
             font,
