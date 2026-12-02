@@ -137,7 +137,6 @@ def move_paddles(keys):
 
 
 def check_paddle_collision():
-
     global ball_dx, ball_dy
     # Left paddle collision
     if ball.colliderect(left_paddle) and ball_dx < 0:
