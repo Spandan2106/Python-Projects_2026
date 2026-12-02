@@ -324,7 +324,6 @@ while running:
 
                 elif event.key == pygame.K_2:
                     WINNING_SCORE = 10
-
                 elif event.key == pygame.K_3:
                     WINNING_SCORE = 15
                 elif event.key == pygame.K_SPACE:
