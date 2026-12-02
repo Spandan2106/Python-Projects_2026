@@ -124,7 +124,6 @@ def move_paddles(keys):
     # Player 2
     if keys[pygame.K_UP]:
         right_paddle.y -= PADDLE_SPEED
-
     if keys[pygame.K_DOWN]:
         right_paddle.y += PADDLE_SPEED
     # Keep paddles inside window
