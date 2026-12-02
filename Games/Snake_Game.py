@@ -102,7 +102,6 @@ while running:
             # Pause and resume
             if event.key == pygame.K_SPACE and not game_over:
                 paused = not paused
-
             # Restart game
             if game_over and event.key == pygame.K_r:
                 snake = [(300, 200), (280, 200), (260, 200)]
