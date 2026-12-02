@@ -395,7 +395,6 @@ while running:
 
     # Draw everything
     draw_game()
-
     # Control FPS
     clock.tick(60)
 pygame.quit()
