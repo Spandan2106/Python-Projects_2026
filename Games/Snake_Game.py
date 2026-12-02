@@ -71,7 +71,6 @@ def draw_game():
         screen.blit(message, (150, 180))
 
     pygame.display.update()
-
 def create_food():
     while True:
         position = (
