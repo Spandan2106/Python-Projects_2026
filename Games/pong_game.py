@@ -282,7 +282,6 @@ def draw_game():
             winner = "PLAYER 1 WINS!"
         else:
             winner = "PLAYER 2 WINS!"
-
         draw_text(
             winner,
             big_font,
