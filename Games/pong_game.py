@@ -176,7 +176,6 @@ def draw_text(text, selected_font, color, y):
         image,
         (WIDTH // 2 - image.get_width() // 2, y)
     )
-
 def draw_game():
     screen.fill(BLACK)
     # Draw center line
