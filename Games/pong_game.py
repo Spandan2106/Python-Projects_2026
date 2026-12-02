@@ -80,7 +80,6 @@ right_score = 0
 
 
 def reset_ball():
-
     global ball_dx, ball_dy
     ball.center = (WIDTH // 2, HEIGHT // 2)
     ball_dx = random.choice([-1, 1]) * BALL_SPEED
