@@ -339,7 +339,6 @@ while running:
 
                 elif game_state == "paused":
                     game_state = "playing"
-
                 elif game_state == "game_over":
                     reset_game()
     # Read keyboard state
