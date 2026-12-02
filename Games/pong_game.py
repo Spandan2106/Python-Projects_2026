@@ -213,7 +213,6 @@ def draw_game():
             YELLOW,
             130
         )
-
         draw_text(
             "Select Winning Score",
             small_font,
