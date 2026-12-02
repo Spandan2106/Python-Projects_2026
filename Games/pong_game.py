@@ -333,7 +333,6 @@ while running:
 
             # Pause and resume
             elif event.key == pygame.K_SPACE:
-
                 if game_state == "playing":
                     game_state = "paused"
                 elif game_state == "paused":
