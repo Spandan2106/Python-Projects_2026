@@ -375,7 +375,6 @@ while running:
 
         # Paddle collision
         check_paddle_collision()
-
         # Ball goes outside left side
         if ball.right < 0:
             right_score += 1
