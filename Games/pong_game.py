@@ -390,7 +390,6 @@ while running:
 
         # Check winner
         if left_score >= WINNING_SCORE or right_score >= WINNING_SCORE:
-
             game_state = "game_over"
 
     # Draw everything
