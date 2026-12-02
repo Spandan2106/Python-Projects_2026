@@ -257,7 +257,6 @@ def draw_game():
                 YELLOW,
                 HEIGHT // 2 - 50
             )
-
     # Pause screen
     elif game_state == "paused":
         draw_text(
