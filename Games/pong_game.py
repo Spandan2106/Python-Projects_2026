@@ -267,7 +267,6 @@ def draw_game():
             YELLOW,
             HEIGHT // 2 - 60
         )
-
         draw_text(
             "Press SPACE to Resume",
             small_font,
