@@ -330,7 +330,6 @@ while running:
 
                 elif event.key == pygame.K_SPACE:
                     start_countdown()
-
             # Pause and resume
             elif event.key == pygame.K_SPACE:
                 if game_state == "playing":
