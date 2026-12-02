@@ -39,7 +39,6 @@ def draw_game():
             screen, (0, 100, 255),
             (part[0], part[1], CELL, CELL)
         )
-
     # Draw food
     pygame.draw.rect(
         screen, (255, 0, 0),
