@@ -342,7 +342,6 @@ while running:
 
                 elif game_state == "game_over":
                     reset_game()
-
     # Read keyboard state
     keys = pygame.key.get_pressed()
     # Countdown logic
