@@ -98,7 +98,6 @@ def start_countdown():
     countdown_start = pygame.time.get_ticks()
     game_state = "countdown"
 
-
 def reset_game():
     global left_score, right_score, game_state
     left_score = 0
