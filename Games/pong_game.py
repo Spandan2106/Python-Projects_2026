@@ -1,6 +1,5 @@
 import pygame
 import random
-
 pygame.init()
 # Window settings
 WIDTH = 800
