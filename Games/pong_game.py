@@ -206,7 +206,6 @@ def draw_game():
 
     # Starting screen
     if game_state == "ready":
-
         draw_text(
             "PONG GAME",
             big_font,
