@@ -327,7 +327,6 @@ while running:
 
                 elif event.key == pygame.K_3:
                     WINNING_SCORE = 15
-
                 elif event.key == pygame.K_SPACE:
                     start_countdown()
             # Pause and resume
