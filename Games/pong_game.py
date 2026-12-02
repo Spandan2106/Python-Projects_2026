@@ -88,7 +88,6 @@ def reset_ball():
     ball_dx = random.choice([-1, 1]) * BALL_SPEED
     ball_dy = random.choice([-1, 1]) * BALL_SPEED
 
-
 def start_countdown():
     global game_state, countdown_start
     reset_ball()
