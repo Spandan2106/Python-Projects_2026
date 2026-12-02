@@ -2,7 +2,6 @@ import pygame
 import random
 
 pygame.init()
-
 WIDTH = 600
 HEIGHT = 400
 CELL = 20
