@@ -117,7 +117,6 @@ def move_paddles(keys):
     # Player 1
     if keys[pygame.K_w]:
         left_paddle.y -= PADDLE_SPEED
-
     if keys[pygame.K_s]:
         left_paddle.y += PADDLE_SPEED
     # Player 2
