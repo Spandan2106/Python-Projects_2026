@@ -72,7 +72,6 @@ def draw_game():
 
     pygame.display.update()
 
-
 def create_food():
     while True:
         position = (
