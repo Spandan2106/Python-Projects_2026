@@ -179,7 +179,6 @@ def draw_text(text, selected_font, color, y):
 
 
 def draw_game():
-
     screen.fill(BLACK)
     # Draw center line
     for y in range(0, HEIGHT, 30):
