@@ -157,7 +157,6 @@ def check_paddle_collision():
 
     # Right paddle collision
     elif ball.colliderect(right_paddle) and ball_dx > 0:
-
         offset = (ball.centery - right_paddle.centery) / (PADDLE_HEIGHT / 2)
         ball_dy = offset * MAX_BALL_ANGLE
         ball_dx = -min(abs(ball_dx) + 0.5, MAX_BALL_SPEED)
