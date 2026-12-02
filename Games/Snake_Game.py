@@ -28,7 +28,6 @@ speed = 10
 
 game_over = False
 paused = False
-
 def draw_game():
     screen.fill((20, 20, 20))
     # Draw snake
