@@ -289,7 +289,6 @@ def draw_game():
             YELLOW,
             HEIGHT // 2 - 70
         )
-
         draw_text(
             "Press SPACE to Restart",
             small_font,
