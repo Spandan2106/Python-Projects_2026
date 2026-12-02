@@ -274,7 +274,6 @@ def draw_game():
             WHITE,
             HEIGHT // 2 + 20
         )
-
     # Game over screen
     elif game_state == "game_over":
         if left_score >= WINNING_SCORE:
