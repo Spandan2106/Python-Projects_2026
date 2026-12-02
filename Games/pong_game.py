@@ -260,7 +260,6 @@ def draw_game():
 
     # Pause screen
     elif game_state == "paused":
-
         draw_text(
             "PAUSED",
             big_font,
