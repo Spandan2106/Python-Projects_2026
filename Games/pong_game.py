@@ -108,7 +108,6 @@ def reset_game():
 
     left_paddle.centery = HEIGHT // 2
     right_paddle.centery = HEIGHT // 2
-
     start_countdown()
 def move_paddles(keys):
     # Player 1
