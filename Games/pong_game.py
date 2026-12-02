@@ -105,7 +105,6 @@ def reset_game():
 
     left_score = 0
     right_score = 0
-
     left_paddle.centery = HEIGHT // 2
     right_paddle.centery = HEIGHT // 2
     start_countdown()
