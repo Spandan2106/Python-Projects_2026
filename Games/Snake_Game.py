@@ -49,7 +49,6 @@ def draw_game():
     # Display score
     text = font.render(f"Score: {score}", True, (255, 255, 255))
     screen.blit(text, (10, 10))
-
     # Display high score
     high_text = font.render(
         f"High Score: {high_score}", True, (255, 255, 255)
