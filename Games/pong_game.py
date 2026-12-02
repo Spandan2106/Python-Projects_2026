@@ -2,7 +2,6 @@ import pygame
 import random
 
 pygame.init()
-
 # Window settings
 WIDTH = 800
 HEIGHT = 500
