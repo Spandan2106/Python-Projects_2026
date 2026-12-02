@@ -363,7 +363,6 @@ while running:
         # Move ball
         ball.x += ball_dx
         ball.y += ball_dy
-
         # Top and bottom wall collision
         if ball.top <= 0:
             ball.top = 0
