@@ -100,7 +100,6 @@ def start_countdown():
 
 
 def reset_game():
-
     global left_score, right_score, game_state
     left_score = 0
     right_score = 0
