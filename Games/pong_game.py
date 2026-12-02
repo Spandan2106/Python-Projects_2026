@@ -161,7 +161,6 @@ def check_paddle_collision():
         offset = (ball.centery - right_paddle.centery) / (PADDLE_HEIGHT / 2)
 
         ball_dy = offset * MAX_BALL_ANGLE
-
         ball_dx = -min(abs(ball_dx) + 0.5, MAX_BALL_SPEED)
         # Send ball towards left
         ball.right = right_paddle.left
