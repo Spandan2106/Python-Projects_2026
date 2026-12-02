@@ -368,7 +368,6 @@ while running:
         if ball.top <= 0:
             ball.top = 0
             ball_dy = abs(ball_dy)
-
         elif ball.bottom >= HEIGHT:
             ball.bottom = HEIGHT
             ball_dy = -abs(ball_dy)
