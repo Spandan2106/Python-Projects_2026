@@ -372,7 +372,6 @@ while running:
         elif ball.bottom >= HEIGHT:
             ball.bottom = HEIGHT
             ball_dy = -abs(ball_dy)
-
         # Paddle collision
         check_paddle_collision()
         # Ball goes outside left side
