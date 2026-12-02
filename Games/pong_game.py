@@ -384,7 +384,6 @@ while running:
 
         # Ball goes outside right side
         elif ball.left > WIDTH:
-
             left_score += 1
             start_countdown()
         # Check winner
