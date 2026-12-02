@@ -142,7 +142,6 @@ def check_paddle_collision():
 
     # Left paddle collision
     if ball.colliderect(left_paddle) and ball_dx < 0:
-
         # Calculate where the ball hits the paddle
         offset = (ball.centery - left_paddle.centery) / (PADDLE_HEIGHT / 2)
         # Convert impact position into vertical velocity
