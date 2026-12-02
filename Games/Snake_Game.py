@@ -154,7 +154,6 @@ while running:
 
         else:
             snake.pop()
-
         # Check wall and self collision
         if (
             head[0] < 0 or head[0] >= WIDTH
