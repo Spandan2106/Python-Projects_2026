@@ -127,7 +127,6 @@ def move_paddles(keys):
 
     if keys[pygame.K_DOWN]:
         right_paddle.y += PADDLE_SPEED
-
     # Keep paddles inside window
     left_paddle.top = max(0, left_paddle.top)
     left_paddle.bottom = min(HEIGHT, left_paddle.bottom)
