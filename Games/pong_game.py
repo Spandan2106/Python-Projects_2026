@@ -169,7 +169,6 @@ def check_paddle_collision():
 
 
 def draw_text(text, selected_font, color, y):
-
     image = selected_font.render(text, True, color)
     screen.blit(
         image,
