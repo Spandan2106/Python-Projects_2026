@@ -25,7 +25,6 @@ GRAY = (120, 120, 120)
 font = pygame.font.SysFont("Arial", 35)
 small_font = pygame.font.SysFont("Arial", 22)
 big_font = pygame.font.SysFont("Arial", 65)
-
 # Paddle settings
 PADDLE_WIDTH = 15
 PADDLE_HEIGHT = 100
