@@ -203,7 +203,6 @@ def draw_game():
 
     screen.blit(left_text, (WIDTH // 4, 25))
     screen.blit(right_text, (3 * WIDTH // 4, 25))
-
     # Starting screen
     if game_state == "ready":
         draw_text(
