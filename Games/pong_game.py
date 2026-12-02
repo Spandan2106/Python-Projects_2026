@@ -42,7 +42,6 @@ WINNING_SCORE = 5
 
 # Game states
 game_state = "ready"
-
 # Countdown settings
 countdown_start = 0
 COUNTDOWN_DURATION = 3000
