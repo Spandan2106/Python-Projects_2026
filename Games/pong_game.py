@@ -298,7 +298,6 @@ def draw_game():
         )
 
     pygame.display.update()
-
 # Main game loop
 running = True
 while running:
