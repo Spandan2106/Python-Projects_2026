@@ -345,7 +345,6 @@ while running:
 
     # Read keyboard state
     keys = pygame.key.get_pressed()
-
     # Countdown logic
     if game_state == "countdown":
         elapsed = pygame.time.get_ticks() - countdown_start
