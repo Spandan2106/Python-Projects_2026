@@ -151,7 +151,6 @@ while running:
                 speed += 2
 
             food = create_food()
-
         else:
             snake.pop()
         # Check wall and self collision
