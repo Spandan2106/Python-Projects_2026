@@ -196,7 +196,6 @@ def draw_game():
 
     # Draw ball
     pygame.draw.ellipse(screen, WHITE, ball)
-
     # Draw scores
     left_text = font.render(str(left_score), True, BLUE)
     right_text = font.render(str(right_score), True, RED)
