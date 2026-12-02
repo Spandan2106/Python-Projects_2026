@@ -9,7 +9,6 @@ HEIGHT = 500
 
 screen = pygame.display.set_mode((WIDTH, HEIGHT))
 pygame.display.set_caption("Advanced Pong Game")
-
 clock = pygame.time.Clock()
 # Colors
 BLACK = (15, 15, 20)
