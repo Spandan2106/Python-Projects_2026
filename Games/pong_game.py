@@ -200,7 +200,6 @@ def draw_game():
     # Draw scores
     left_text = font.render(str(left_score), True, BLUE)
     right_text = font.render(str(right_score), True, RED)
-
     screen.blit(left_text, (WIDTH // 4, 25))
     screen.blit(right_text, (3 * WIDTH // 4, 25))
     # Starting screen
