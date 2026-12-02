@@ -148,7 +148,6 @@ def check_paddle_collision():
 
         # Convert impact position into vertical velocity
         ball_dy = offset * MAX_BALL_ANGLE
-
         # Increase horizontal speed
         ball_dx = min(abs(ball_dx) + 0.5, MAX_BALL_SPEED)
         # Send ball towards right
