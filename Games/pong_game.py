@@ -353,7 +353,6 @@ while running:
 
         if elapsed >= COUNTDOWN_DURATION:
             game_state = "playing"
-
     # Playing logic
     if game_state == "playing":
         # Move paddles
