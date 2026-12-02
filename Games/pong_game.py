@@ -189,7 +189,6 @@ def draw_game():
             GRAY,
             (WIDTH // 2 - 2, y, 4, 15)
         )
-
     # Draw paddles
     pygame.draw.rect(screen, BLUE, left_paddle)
     pygame.draw.rect(screen, RED, right_paddle)
