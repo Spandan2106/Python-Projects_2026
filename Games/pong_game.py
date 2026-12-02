@@ -359,7 +359,6 @@ while running:
 
         # Move paddles
         move_paddles(keys)
-
         # Move ball
         ball.x += ball_dx
         ball.y += ball_dy
