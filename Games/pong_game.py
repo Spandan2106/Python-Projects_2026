@@ -113,7 +113,6 @@ def reset_game():
 
 
 def move_paddles(keys):
-
     # Player 1
     if keys[pygame.K_w]:
         left_paddle.y -= PADDLE_SPEED
