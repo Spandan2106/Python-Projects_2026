@@ -54,7 +54,6 @@ left_paddle = pygame.Rect(
     PADDLE_WIDTH,
     PADDLE_HEIGHT
 )
-
 right_paddle = pygame.Rect(
     WIDTH - 30 - PADDLE_WIDTH,
     HEIGHT // 2 - PADDLE_HEIGHT // 2,
