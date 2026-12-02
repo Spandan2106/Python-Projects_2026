@@ -39,7 +39,6 @@ MAX_BALL_ANGLE = 7
 
 # Winning score
 WINNING_SCORE = 5
-
 # Game states
 game_state = "ready"
 # Countdown settings
