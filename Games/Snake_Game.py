@@ -130,7 +130,6 @@ while running:
 
                 elif event.key in (pygame.K_RIGHT, pygame.K_d) and direction != (-CELL, 0):
                     direction = (CELL, 0)
-
     # Game movement and logic
     if not game_over and not paused:
         # Calculate new head position
