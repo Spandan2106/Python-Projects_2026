@@ -5,7 +5,6 @@ class BankAccount:
             return
     def __init__(self):
     def create_account(self, account_no, name, balance):
-        else:
                 account_no, name, balance
             print("Account not found!")
         if amount <= 0:
