@@ -18,6 +18,7 @@ class BankAccount:
         if sender not in self.accounts or receiver not in self.accounts:
         if amount <= 0:
         if a.balance >= amount:
+            b.history.append("Received: " + str(amount))
     elif choice == "4":
     elif choice == "5":
     elif choice == "6":
