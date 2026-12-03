@@ -13,7 +13,6 @@ class BankAccount:
         a = self.accounts[sender]
         b = self.accounts[receiver]
             a.history.append("Transferred: " + str(amount))
-            b.history.append("Received: " + str(amount))
             print("Transfer successful!")
             print("Insufficient balance!")
 bank = Bank()
