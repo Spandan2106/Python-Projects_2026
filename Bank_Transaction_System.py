@@ -2,7 +2,6 @@ class BankAccount:
         self.account_no = account_no
         self.name = name
         self.balance = balance
-        if amount <= 0:
             return
     def __init__(self):
     def create_account(self, account_no, name, balance):
