@@ -88,6 +88,5 @@ while True:
         amount = float(input("Amount: "))
         bank.transfer(sender, receiver, amount)
     elif choice == "5":
-        acc = input("Account number: ")
     elif choice == "6":
             print("Account not found!")
