@@ -34,6 +34,7 @@ class BankAccount:
         if sender not in self.accounts or receiver not in self.accounts:
         if amount <= 0:
         if a.balance >= amount:
+            a.balance -= amount
             b.balance += amount
             a.history.append("Transferred: " + str(amount))
             b.history.append("Received: " + str(amount))
