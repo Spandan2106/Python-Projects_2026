@@ -11,7 +11,6 @@ class BankAccount:
             print("Account not found!")
         if amount <= 0:
         a = self.accounts[sender]
-        b = self.accounts[receiver]
             a.history.append("Transferred: " + str(amount))
             print("Transfer successful!")
             print("Insufficient balance!")
