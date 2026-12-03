@@ -36,6 +36,8 @@ class BankAccount:
         if a.balance >= amount:
             b.balance += amount
             b.history.append("Received: " + str(amount))
+            print("Transfer successful!")
+        else:
             print("Insufficient balance!")
 bank = Bank()
 while True:
