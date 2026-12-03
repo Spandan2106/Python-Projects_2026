@@ -5,7 +5,6 @@
             a.history.append("Transferred: " + str(amount))
     print("4. Transfer")
     print("6. Transaction History")
-    choice = input("Enter choice: ")
         if acc not in bank.accounts:
             continue
         sender = input("Sender account: ")
