@@ -48,6 +48,8 @@ class BankAccount:
         amount = float(input("Amount: "))
     elif choice == "5":
             bank.accounts[acc].display()
+        else:
+            print("Account not found!")
     elif choice == "6":
         acc = input("Account number: ")
         if acc in bank.accounts:
