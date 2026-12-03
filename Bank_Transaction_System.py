@@ -1,3 +1,4 @@
+    def __init__(self, account_no, name, balance):
         self.name = name
     def deposit(self, amount):
         print("Deposit successful!")
