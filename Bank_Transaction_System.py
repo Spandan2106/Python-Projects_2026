@@ -17,6 +17,7 @@ class BankAccount:
         elif amount > self.balance:
             print("Insufficient balance!")
         else:
+            print("Withdrawal successful!")
         print("Account:", self.account_no)
             print(transaction)
     def create_account(self, account_no, name, balance):
