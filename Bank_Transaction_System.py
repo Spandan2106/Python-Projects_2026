@@ -36,6 +36,8 @@ class Bank:
         elif balance < 0:
             print("Invalid balance!")
         else:
+            self.accounts[account_no] = BankAccount(
+                account_no, name, balance
             )
             print("Account created!")
     def transfer(self, sender, receiver, amount):
