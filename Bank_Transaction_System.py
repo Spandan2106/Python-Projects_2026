@@ -24,6 +24,7 @@ class BankAccount:
     print("\n1. Create Account")
     print("4. Transfer")
     print("7. Exit")
+        acc = input("Account number: ")
         amount = float(input("Amount: "))
     elif choice == "4":
         amount = float(input("Amount: "))
