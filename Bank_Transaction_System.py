@@ -13,7 +13,6 @@ class BankAccount:
         a = self.accounts[sender]
             a.history.append("Transferred: " + str(amount))
             print("Transfer successful!")
-            print("Insufficient balance!")
 bank = Bank()
     print("\n1. Create Account")
     print("2. Deposit")
