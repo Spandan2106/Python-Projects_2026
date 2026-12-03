@@ -1,4 +1,5 @@
         print("Account:", self.account_no)
+        elif balance < 0:
     elif choice == "5":
     elif choice == "6":
             bank.accounts[acc].show_history()
