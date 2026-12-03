@@ -8,7 +8,6 @@
     print("6. Transaction History")
     choice = input("Enter choice: ")
         if acc not in bank.accounts:
-            print("Account not found!")
             continue
         sender = input("Sender account: ")
         receiver = input("Receiver account: ")
