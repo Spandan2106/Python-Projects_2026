@@ -2,4 +2,3 @@
     print("4. Transfer")
     print("6. Transaction History")
         if acc not in bank.accounts:
-            continue
