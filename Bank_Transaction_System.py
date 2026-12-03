@@ -10,7 +10,6 @@ class BankAccount:
             print("Invalid balance!")
         else:
                 account_no, name, balance
-            print("Account created!")
         if sender not in self.accounts or receiver not in self.accounts:
             print("Account not found!")
             return
