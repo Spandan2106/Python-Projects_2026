@@ -11,7 +11,6 @@ class BankAccount:
         if acc not in bank.accounts:
             print("Account not found!")
             continue
-        amount = float(input("Amount: "))
         sender = input("Sender account: ")
         receiver = input("Receiver account: ")
         amount = float(input("Amount: "))
