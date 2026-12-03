@@ -3,7 +3,6 @@ class BankAccount:
         self.name = name
         self.balance = balance
         self.history = []
-    def deposit(self, amount):
         if amount <= 0:
             return
         self.balance += amount
