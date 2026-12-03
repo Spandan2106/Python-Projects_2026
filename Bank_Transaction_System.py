@@ -11,7 +11,6 @@ class BankAccount:
             print("Withdrawal successful!")
         print("Balance:", self.balance)
         for transaction in self.history:
-            print(transaction)
     def __init__(self):
         self.accounts = {}
     def create_account(self, account_no, name, balance):
