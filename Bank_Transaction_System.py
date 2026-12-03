@@ -14,6 +14,7 @@ class BankAccount:
     def create_account(self, account_no, name, balance):
         elif balance < 0:
             )
+        if sender not in self.accounts or receiver not in self.accounts:
         if amount <= 0:
     elif choice == "4":
     elif choice == "5":
