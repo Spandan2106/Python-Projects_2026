@@ -8,7 +8,6 @@ class BankAccount:
         if amount <= 0:
             self.history.append("Withdrawn: " + str(amount))
             print("Withdrawal successful!")
-        print("Balance:", self.balance)
         for transaction in self.history:
     def __init__(self):
     def create_account(self, account_no, name, balance):
