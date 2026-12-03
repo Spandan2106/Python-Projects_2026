@@ -33,6 +33,10 @@ class BankAccount:
             )
         if sender not in self.accounts or receiver not in self.accounts:
         if amount <= 0:
+            print("Invalid amount!")
+            return
+        a = self.accounts[sender]
+        b = self.accounts[receiver]
         if a.balance >= amount:
             a.balance -= amount
             b.balance += amount
