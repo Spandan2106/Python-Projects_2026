@@ -5,4 +5,3 @@
             continue
         sender = input("Sender account: ")
         receiver = input("Receiver account: ")
-        amount = float(input("Amount: "))
