@@ -14,7 +14,6 @@ class BankAccount:
     choice = input("Enter choice: ")
         acc = input("Account number: ")
         name = input("Name: ")
-        amount = float(input("Initial balance: "))
         bank.create_account(acc, name, amount)
     elif choice in ["2", "3"]:
         acc = input("Account number: ")
