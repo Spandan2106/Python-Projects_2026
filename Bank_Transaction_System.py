@@ -4,7 +4,6 @@ class BankAccount:
         self.balance = balance
             return
     def __init__(self):
-            print("Account not found!")
             a.history.append("Transferred: " + str(amount))
     print("3. Withdraw")
     print("4. Transfer")
