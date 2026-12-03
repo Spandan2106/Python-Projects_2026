@@ -1,4 +1,3 @@
-class BankAccount:
         self.account_no = account_no
         self.balance = balance
             return
