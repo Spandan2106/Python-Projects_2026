@@ -44,6 +44,10 @@ class BankAccount:
         name = input("Name: ")
         acc = input("Account number: ")
         amount = float(input("Amount: "))
+        if choice == "2":
+            bank.accounts[acc].deposit(amount)
+        else:
+            bank.accounts[acc].withdraw(amount)
     elif choice == "4":
         sender = input("Sender account: ")
         receiver = input("Receiver account: ")
