@@ -13,6 +13,7 @@ class BankAccount:
             print(transaction)
     def create_account(self, account_no, name, balance):
         elif balance < 0:
+        else:
             )
         if sender not in self.accounts or receiver not in self.accounts:
         if amount <= 0:
