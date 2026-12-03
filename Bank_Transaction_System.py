@@ -5,6 +5,8 @@ class BankAccount:
         self.balance = balance
         self.history = []
     def deposit(self, amount):
+        if amount <= 0:
+            print("Invalid amount!")
             return
         self.balance += amount
         print("Deposit successful!")
