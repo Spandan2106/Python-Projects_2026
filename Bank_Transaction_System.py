@@ -45,6 +45,8 @@ class BankAccount:
         acc = input("Account number: ")
         amount = float(input("Amount: "))
     elif choice == "4":
+        sender = input("Sender account: ")
+        receiver = input("Receiver account: ")
         amount = float(input("Amount: "))
         bank.transfer(sender, receiver, amount)
     elif choice == "5":
