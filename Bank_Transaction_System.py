@@ -49,6 +49,8 @@ class BankAccount:
     elif choice == "5":
             bank.accounts[acc].display()
     elif choice == "6":
+        acc = input("Account number: ")
+        if acc in bank.accounts:
             bank.accounts[acc].show_history()
         else:
             print("Account not found!")
