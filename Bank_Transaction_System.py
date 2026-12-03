@@ -31,6 +31,8 @@ class BankAccount:
         elif balance < 0:
         else:
             )
+            print("Account created!")
+    def transfer(self, sender, receiver, amount):
         if sender not in self.accounts or receiver not in self.accounts:
             print("Account not found!")
             return
