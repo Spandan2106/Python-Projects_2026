@@ -4,4 +4,3 @@
         if acc not in bank.accounts:
             continue
         sender = input("Sender account: ")
-        receiver = input("Receiver account: ")
