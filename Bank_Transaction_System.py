@@ -94,5 +94,4 @@ while True:
         else:
             print("Account not found!")
     elif choice == "6":
-        else:
             print("Account not found!")
