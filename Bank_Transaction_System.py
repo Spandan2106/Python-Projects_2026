@@ -22,6 +22,7 @@ class BankAccount:
             b.history.append("Received: " + str(amount))
             print("Insufficient balance!")
     print("\n1. Create Account")
+    print("7. Exit")
     elif choice == "4":
     elif choice == "5":
     elif choice == "6":
