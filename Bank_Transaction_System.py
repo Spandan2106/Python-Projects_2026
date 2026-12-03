@@ -11,7 +11,6 @@ class BankAccount:
     print("6. Transaction History")
     choice = input("Enter choice: ")
     elif choice in ["2", "3"]:
-        acc = input("Account number: ")
         if acc not in bank.accounts:
             print("Account not found!")
             continue
