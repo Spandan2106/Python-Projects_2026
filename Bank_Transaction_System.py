@@ -11,7 +11,6 @@ class BankAccount:
         print("Deposit successful!")
     def withdraw(self, amount):
         if amount <= 0:
-            print("Invalid amount!")
         elif amount > self.balance:
             print("Insufficient balance!")
         else:
