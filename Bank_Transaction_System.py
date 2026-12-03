@@ -5,7 +5,6 @@ class BankAccount:
             return
     def __init__(self):
     def create_account(self, account_no, name, balance):
-        if account_no in self.accounts:
             print("Invalid balance!")
         else:
                 account_no, name, balance
