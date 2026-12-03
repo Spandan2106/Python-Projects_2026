@@ -50,5 +50,7 @@ class BankAccount:
             bank.accounts[acc].display()
     elif choice == "6":
             bank.accounts[acc].show_history()
+        else:
+            print("Account not found!")
     elif choice == "7":
         break
