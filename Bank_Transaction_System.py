@@ -21,7 +21,6 @@ class BankAccount:
             print("Account not found!")
             continue
         amount = float(input("Amount: "))
-        if choice == "2":
         else:
         sender = input("Sender account: ")
         receiver = input("Receiver account: ")
