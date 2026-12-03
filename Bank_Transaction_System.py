@@ -22,7 +22,6 @@ class BankAccount:
             continue
         amount = float(input("Amount: "))
         if choice == "2":
-            bank.accounts[acc].deposit(amount)
         else:
     elif choice == "4":
         sender = input("Sender account: ")
