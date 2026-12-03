@@ -5,7 +5,6 @@ class BankAccount:
         if amount <= 0:
             return
         self.history.append("Deposited: " + str(amount))
-        if amount <= 0:
             print("Withdrawal successful!")
         for transaction in self.history:
     def __init__(self):
