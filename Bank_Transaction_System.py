@@ -14,7 +14,6 @@ class BankAccount:
     choice = input("Enter choice: ")
         acc = input("Account number: ")
         name = input("Name: ")
-        bank.create_account(acc, name, amount)
     elif choice in ["2", "3"]:
         acc = input("Account number: ")
         if acc not in bank.accounts:
