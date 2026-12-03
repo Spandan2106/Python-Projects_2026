@@ -10,7 +10,6 @@ class BankAccount:
             self.balance -= amount
             self.history.append("Withdrawn: " + str(amount))
             print("Withdrawal successful!")
-    def display(self):
         print("Balance:", self.balance)
         for transaction in self.history:
             print(transaction)
