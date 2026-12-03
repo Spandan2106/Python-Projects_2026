@@ -12,7 +12,6 @@ class BankAccount:
         if amount <= 0:
         a = self.accounts[sender]
         b = self.accounts[receiver]
-            b.balance += amount
             a.history.append("Transferred: " + str(amount))
             b.history.append("Received: " + str(amount))
             print("Transfer successful!")
