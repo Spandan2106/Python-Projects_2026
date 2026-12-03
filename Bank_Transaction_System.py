@@ -27,6 +27,7 @@ class BankAccount:
     elif choice == "4":
         amount = float(input("Amount: "))
     elif choice == "5":
+            bank.accounts[acc].display()
     elif choice == "6":
             bank.accounts[acc].show_history()
     elif choice == "7":
