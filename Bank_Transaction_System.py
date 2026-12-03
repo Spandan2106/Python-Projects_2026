@@ -7,7 +7,6 @@ class BankAccount:
     def create_account(self, account_no, name, balance):
             print("Account not found!")
         if amount <= 0:
-        a = self.accounts[sender]
             a.history.append("Transferred: " + str(amount))
             print("Transfer successful!")
     print("3. Withdraw")
