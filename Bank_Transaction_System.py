@@ -91,6 +91,5 @@ while True:
         acc = input("Account number: ")
         if acc in bank.accounts:
             bank.accounts[acc].display()
-        else:
     elif choice == "6":
             print("Account not found!")
