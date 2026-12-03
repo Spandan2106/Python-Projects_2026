@@ -14,7 +14,6 @@ class BankAccount:
             print("Invalid amount!")
         a = self.accounts[sender]
         b = self.accounts[receiver]
-            a.balance -= amount
             b.balance += amount
             a.history.append("Transferred: " + str(amount))
             b.history.append("Received: " + str(amount))
