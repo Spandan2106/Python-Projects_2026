@@ -42,6 +42,9 @@ class BankAccount:
     print("7. Exit")
         acc = input("Account number: ")
         name = input("Name: ")
+        amount = float(input("Initial balance: "))
+        bank.create_account(acc, name, amount)
+    elif choice in ["2", "3"]:
         acc = input("Account number: ")
         if acc not in bank.accounts:
             print("Account not found!")
