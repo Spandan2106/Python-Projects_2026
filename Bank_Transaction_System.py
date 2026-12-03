@@ -38,6 +38,8 @@ class BankAccount:
             b.history.append("Received: " + str(amount))
             print("Insufficient balance!")
     print("\n1. Create Account")
+    print("2. Deposit")
+    print("3. Withdraw")
     print("4. Transfer")
     print("5. Check Balance")
     print("6. Transaction History")
