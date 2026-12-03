@@ -86,5 +86,4 @@ while True:
         sender = input("Sender account: ")
         receiver = input("Receiver account: ")
         amount = float(input("Amount: "))
-    elif choice == "6":
             print("Account not found!")
