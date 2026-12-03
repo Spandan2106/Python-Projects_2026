@@ -20,6 +20,7 @@ class BankAccount:
         if a.balance >= amount:
             b.balance += amount
             b.history.append("Received: " + str(amount))
+            print("Insufficient balance!")
     print("\n1. Create Account")
     elif choice == "4":
     elif choice == "5":
