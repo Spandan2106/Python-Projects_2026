@@ -3,4 +3,3 @@
     print("6. Transaction History")
         if acc not in bank.accounts:
             continue
-        sender = input("Sender account: ")
