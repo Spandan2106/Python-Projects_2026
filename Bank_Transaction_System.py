@@ -7,7 +7,6 @@ class BankAccount:
     def create_account(self, account_no, name, balance):
         else:
                 account_no, name, balance
-        if sender not in self.accounts or receiver not in self.accounts:
             print("Account not found!")
         if amount <= 0:
         a = self.accounts[sender]
