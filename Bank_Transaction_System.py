@@ -15,7 +15,6 @@ class BankAccount:
             print("Transfer successful!")
 bank = Bank()
     print("\n1. Create Account")
-    print("2. Deposit")
     print("3. Withdraw")
     print("4. Transfer")
     print("5. Check Balance")
