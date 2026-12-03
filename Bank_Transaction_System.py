@@ -1,6 +1,5 @@
 class BankAccount:
         self.account_no = account_no
-        self.name = name
         self.balance = balance
             return
     def __init__(self):
