@@ -8,7 +8,6 @@ class BankAccount:
             print("Account not found!")
         if amount <= 0:
             a.history.append("Transferred: " + str(amount))
-            print("Transfer successful!")
     print("3. Withdraw")
     print("4. Transfer")
     print("6. Transaction History")
