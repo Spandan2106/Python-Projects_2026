@@ -1,6 +1,8 @@
     def __init__(self, account_no, name, balance):
         self.name = name
     def deposit(self, amount):
+            return
+        self.balance += amount
         print("Deposit successful!")
         else:
         print("Account:", self.account_no)
