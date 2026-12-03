@@ -89,6 +89,5 @@ while True:
         bank.transfer(sender, receiver, amount)
     elif choice == "5":
         acc = input("Account number: ")
-        if acc in bank.accounts:
     elif choice == "6":
             print("Account not found!")
