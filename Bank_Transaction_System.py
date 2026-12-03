@@ -1,6 +1,7 @@
         self.name = name
     def deposit(self, amount):
         print("Deposit successful!")
+        else:
         print("Account:", self.account_no)
             print(transaction)
     def create_account(self, account_no, name, balance):
