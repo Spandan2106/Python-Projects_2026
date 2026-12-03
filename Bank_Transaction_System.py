@@ -12,7 +12,6 @@ class BankAccount:
     print("4. Transfer")
     print("6. Transaction History")
     choice = input("Enter choice: ")
-    if choice == "1":
         acc = input("Account number: ")
         name = input("Name: ")
         amount = float(input("Initial balance: "))
