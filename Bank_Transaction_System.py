@@ -4,6 +4,7 @@
             return
         self.balance += amount
         print("Deposit successful!")
+    def withdraw(self, amount):
         if amount <= 0:
             print("Invalid amount!")
         else:
