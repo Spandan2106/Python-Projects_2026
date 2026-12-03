@@ -23,7 +23,6 @@ class BankAccount:
         amount = float(input("Amount: "))
         if choice == "2":
         else:
-    elif choice == "4":
         sender = input("Sender account: ")
         receiver = input("Receiver account: ")
         amount = float(input("Amount: "))
