@@ -10,7 +10,6 @@ class BankAccount:
         print("Deposit successful!")
     def withdraw(self, amount):
         if amount <= 0:
-        elif amount > self.balance:
             print("Insufficient balance!")
         else:
             self.balance -= amount
