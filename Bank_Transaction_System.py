@@ -13,7 +13,6 @@ class BankAccount:
         print("Balance:", self.balance)
         for transaction in self.history:
             print(transaction)
-class Bank:
     def __init__(self):
         self.accounts = {}
     def create_account(self, account_no, name, balance):
