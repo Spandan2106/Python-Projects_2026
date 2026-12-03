@@ -14,7 +14,6 @@ class BankAccount:
             print("Transfer successful!")
     print("3. Withdraw")
     print("4. Transfer")
-    print("5. Check Balance")
     print("6. Transaction History")
     print("7. Exit")
     choice = input("Enter choice: ")
