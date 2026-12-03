@@ -12,7 +12,6 @@ class BankAccount:
         if account_no in self.accounts:
             print("Invalid balance!")
         else:
-            self.accounts[account_no] = BankAccount(
                 account_no, name, balance
             )
             print("Account created!")
