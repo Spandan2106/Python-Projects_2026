@@ -43,6 +43,9 @@ class BankAccount:
         acc = input("Account number: ")
         name = input("Name: ")
         acc = input("Account number: ")
+        if acc not in bank.accounts:
+            print("Account not found!")
+            continue
         amount = float(input("Amount: "))
         if choice == "2":
             bank.accounts[acc].deposit(amount)
