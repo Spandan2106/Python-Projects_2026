@@ -1,4 +1,5 @@
         self.name = name
+    def deposit(self, amount):
         print("Deposit successful!")
         print("Account:", self.account_no)
             print(transaction)
