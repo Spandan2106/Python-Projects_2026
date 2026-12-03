@@ -4,6 +4,7 @@
             return
         self.balance += amount
         print("Deposit successful!")
+        if amount <= 0:
             print("Invalid amount!")
         else:
         print("Account:", self.account_no)
