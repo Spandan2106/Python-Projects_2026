@@ -3,7 +3,6 @@
             return
     def __init__(self):
             a.history.append("Transferred: " + str(amount))
-    print("3. Withdraw")
     print("4. Transfer")
     print("6. Transaction History")
     choice = input("Enter choice: ")
