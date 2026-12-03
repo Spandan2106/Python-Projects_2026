@@ -13,7 +13,6 @@ class BankAccount:
             print("Withdrawal successful!")
     def display(self):
         print("Balance:", self.balance)
-    def show_history(self):
         for transaction in self.history:
             print(transaction)
 class Bank:
