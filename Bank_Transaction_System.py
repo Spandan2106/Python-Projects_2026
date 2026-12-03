@@ -1,4 +1,3 @@
-        self.account_no = account_no
             return
     def __init__(self):
             a.history.append("Transferred: " + str(amount))
