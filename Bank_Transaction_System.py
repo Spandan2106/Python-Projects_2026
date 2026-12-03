@@ -6,7 +6,6 @@ class BankAccount:
             return
         self.balance += amount
         self.history.append("Deposited: " + str(amount))
-    def withdraw(self, amount):
         if amount <= 0:
             self.balance -= amount
             self.history.append("Withdrawn: " + str(amount))
