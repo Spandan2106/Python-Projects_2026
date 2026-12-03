@@ -4,7 +4,6 @@ class BankAccount:
         self.balance = balance
         if amount <= 0:
             return
-        self.history.append("Deposited: " + str(amount))
     def __init__(self):
     def create_account(self, account_no, name, balance):
         if account_no in self.accounts:
