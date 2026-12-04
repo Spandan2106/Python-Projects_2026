@@ -8,6 +8,7 @@ print("1. addition \n 2. subtraction \n 3. multiplication \n 4. division")
 a = input("Enter first number: ")
 b = input("Enter second number: ")
 c = input("Enter operation: ")
+elif c == "2":
     print("The product of", a, "and", b, "is", float(a) * float(b))
         print("The division of", a, "by", b, "is", float(a) / float(b))
     else:
