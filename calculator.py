@@ -10,4 +10,5 @@ b = input("Enter second number: ")
 c = input("Enter operation: ")
         print("The division of", a, "by", b, "is", float(a) / float(b))
         print("Error: Division by zero is not allowed.")
+else:
     print("Invalid operation selected. Please choose a valid operation (1-4).")
