@@ -8,6 +8,7 @@ print("1. addition \n 2. subtraction \n 3. multiplication \n 4. division")
 a = input("Enter first number: ")
 b = input("Enter second number: ")
 c = input("Enter operation: ")
+    print("The sum of", a, "and", b, "is", float(a) + float(b))
 elif c == "2":
     print("The difference between", a, "and", b, "is", float(a) - float(b))
 elif c == "3":
