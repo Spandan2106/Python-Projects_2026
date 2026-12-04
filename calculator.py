@@ -1,4 +1,5 @@
 # python code for calculator
+print("Welcome to the Calculator!"
       "\nYou can perform basic arithmetic operations like addition, subtraction, multiplication, and division."
       "\nType 'exit' to quit the calculator."
         print("The division of", a, "by", b, "is", float(a) / float(b))
