@@ -16,7 +16,5 @@ elif c == "3":
     print("The product of", a, "and", b, "is", float(a) * float(b))
 elif c == "4":
     if float(b) != 0:
-        print("The division of", a, "by", b, "is", float(a) / float(b))
     else:
-        print("Error: Division by zero is not allowed.")
 else:
