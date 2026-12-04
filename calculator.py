@@ -1,5 +1,4 @@
 # python code for calculator
-print("Welcome to the Calculator!"
 print("1. addition \n 2. subtraction \n 3. multiplication \n 4. division")
 b = input("Enter second number: ")
 c = input("Enter operation: ")
