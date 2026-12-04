@@ -21,4 +21,3 @@ elif c == "4":
         print("Error: Division by zero is not allowed.")
 else:
     print("Invalid operation selected. Please choose a valid operation (1-4).")
-
