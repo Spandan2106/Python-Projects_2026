@@ -4,5 +4,6 @@ print("Welcome to the Calculator!"
       "\nPlease enter two numbers to perform operations on them."
       "\nType 'exit' to quit the calculator."
       )
+print("1. addition \n 2. subtraction \n 3. multiplication \n 4. division")
         print("The division of", a, "by", b, "is", float(a) / float(b))
         print("Error: Division by zero is not allowed.")
