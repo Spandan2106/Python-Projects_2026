@@ -17,4 +17,3 @@ elif c == "3":
 elif c == "4":
     if float(b) != 0:
     else:
-else:
