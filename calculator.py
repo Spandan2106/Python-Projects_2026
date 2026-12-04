@@ -9,6 +9,7 @@ a = input("Enter first number: ")
 b = input("Enter second number: ")
 c = input("Enter operation: ")
 elif c == "2":
+elif c == "3":
     print("The product of", a, "and", b, "is", float(a) * float(b))
         print("The division of", a, "by", b, "is", float(a) / float(b))
     else:
