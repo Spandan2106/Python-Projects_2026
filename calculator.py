@@ -1,7 +1,6 @@
 # python code for calculator
 print("Welcome to the Calculator!"
       "\nYou can perform basic arithmetic operations like addition, subtraction, multiplication, and division."
-      "\nPlease enter two numbers to perform operations on them."
 print("1. addition \n 2. subtraction \n 3. multiplication \n 4. division")
 a = input("Enter first number: ")
 b = input("Enter second number: ")
