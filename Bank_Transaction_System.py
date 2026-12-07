@@ -16,7 +16,6 @@ class BankAccount:
             print("Account already exists!")
         elif balance < 0:
             print("Invalid balance!")
-        else:
             self.accounts[account_no] = BankAccount(
                 account_no, name, balance
             )
