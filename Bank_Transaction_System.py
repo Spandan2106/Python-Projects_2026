@@ -10,7 +10,6 @@ class BankAccount:
         self.history.append("Deposited: " + str(amount))
     def withdraw(self, amount):
         if amount <= 0:
-            print("Invalid amount!")
         else:
             self.history.append("Withdrawn: " + str(amount))
     def display(self):
