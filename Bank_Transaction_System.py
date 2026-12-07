@@ -30,7 +30,6 @@ class BankAccount:
             a.balance -= amount
             b.balance += amount
             a.history.append("Transferred: " + str(amount))
-            b.history.append("Received: " + str(amount))
             print("Transfer successful!")
     print("4. Transfer")
             bank.accounts[acc].show_history()
