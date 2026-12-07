@@ -22,7 +22,5 @@ class BankAccount:
         if amount <= 0:
             print("Invalid amount!")
         b = self.accounts[receiver]
-    print("4. Transfer")
-            bank.accounts[acc].show_history()
     elif choice == "7":
         break
