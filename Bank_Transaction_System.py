@@ -20,6 +20,7 @@ class BankAccount:
         b = self.accounts[receiver]
     elif choice == "6":
         if acc in bank.accounts:
+            bank.accounts[acc].show_history()
         else:
     elif choice == "7":
         break
