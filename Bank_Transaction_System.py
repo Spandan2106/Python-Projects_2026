@@ -33,7 +33,6 @@ class BankAccount:
             b.history.append("Received: " + str(amount))
             print("Transfer successful!")
         else:
-            print("Insufficient balance!")
 bank = Bank()
 while True:
     print("\n1. Create Account")
