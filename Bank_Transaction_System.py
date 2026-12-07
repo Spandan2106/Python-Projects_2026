@@ -43,7 +43,6 @@ while True:
     choice = input("Enter choice: ")
     if choice == "1":
         receiver = input("Receiver account: ")
-    elif choice == "5":
         acc = input("Account number: ")
         if acc in bank.accounts:
             bank.accounts[acc].display()
