@@ -35,8 +35,6 @@ class BankAccount:
         else:
 bank = Bank()
 while True:
-    print("\n1. Create Account")
-    print("2. Deposit")
     print("4. Transfer")
             bank.accounts[acc].show_history()
     elif choice == "7":
