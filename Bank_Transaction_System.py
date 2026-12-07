@@ -14,7 +14,6 @@ class BankAccount:
         if amount <= 0:
             print("Invalid amount!")
         elif amount > self.balance:
-            print("Insufficient balance!")
         else:
             self.balance -= amount
             self.history.append("Withdrawn: " + str(amount))
