@@ -40,7 +40,6 @@ while True:
     print("3. Withdraw")
     print("4. Transfer")
     print("6. Transaction History")
-    choice = input("Enter choice: ")
     if choice == "1":
         receiver = input("Receiver account: ")
         acc = input("Account number: ")
