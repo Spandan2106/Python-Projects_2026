@@ -16,9 +16,7 @@ class BankAccount:
             print("Account already exists!")
         elif balance < 0:
             print("Invalid balance!")
-            )
         if amount <= 0:
-            print("Invalid amount!")
         b = self.accounts[receiver]
     elif choice == "7":
         break
