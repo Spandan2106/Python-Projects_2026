@@ -14,6 +14,7 @@ class BankAccount:
             self.history.append("Withdrawn: " + str(amount))
         print("Account:", self.account_no)
     def show_history(self):
+            print(transaction)
     def __init__(self):
             print("Account already exists!")
         elif balance < 0:
