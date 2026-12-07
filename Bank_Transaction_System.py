@@ -32,6 +32,7 @@ class Bank:
             print("Account already exists!")
         elif balance < 0:
             print("Invalid balance!")
+        if sender not in self.accounts or receiver not in self.accounts:
         if amount <= 0:
         b = self.accounts[receiver]
             b.balance += amount
