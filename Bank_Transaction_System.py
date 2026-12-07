@@ -42,7 +42,6 @@ while True:
     print("6. Transaction History")
     if choice == "1":
         receiver = input("Receiver account: ")
-        acc = input("Account number: ")
         if acc in bank.accounts:
         else:
             print("Account not found!")
