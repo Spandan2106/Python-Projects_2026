@@ -14,6 +14,7 @@ class BankAccount:
         else:
             self.history.append("Withdrawn: " + str(amount))
         print("Account:", self.account_no)
+        print("Name:", self.name)
     def show_history(self):
         for transaction in self.history:
             print(transaction)
