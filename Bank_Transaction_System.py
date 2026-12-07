@@ -19,5 +19,6 @@ class BankAccount:
         if amount <= 0:
         b = self.accounts[receiver]
         if acc in bank.accounts:
+        else:
     elif choice == "7":
         break
