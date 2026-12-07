@@ -44,7 +44,6 @@ while True:
         receiver = input("Receiver account: ")
         if acc in bank.accounts:
         else:
-            print("Account not found!")
     elif choice == "6":
         acc = input("Account number: ")
             bank.accounts[acc].show_history()
