@@ -55,7 +55,6 @@ while True:
             bank.accounts[acc].deposit(amount)
     elif choice == "4":
         receiver = input("Receiver account: ")
-        amount = float(input("Amount: "))
         bank.transfer(sender, receiver, amount)
     elif choice == "5":
         acc = input("Account number: ")
