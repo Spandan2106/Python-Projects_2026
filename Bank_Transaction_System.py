@@ -44,7 +44,6 @@ while True:
         receiver = input("Receiver account: ")
         acc = input("Account number: ")
         if acc in bank.accounts:
-            bank.accounts[acc].display()
         else:
             print("Account not found!")
     elif choice == "6":
