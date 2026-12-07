@@ -13,7 +13,6 @@ class BankAccount:
             print("Invalid amount!")
         else:
             self.history.append("Withdrawn: " + str(amount))
-            print("Withdrawal successful!")
     def display(self):
     def __init__(self):
         if account_no in self.accounts:
