@@ -34,6 +34,7 @@ class Bank:
             print("Invalid balance!")
         if amount <= 0:
         b = self.accounts[receiver]
+            b.balance += amount
     print("5. Check Balance")
     if choice == "1":
         bank.create_account(acc, name, amount)
