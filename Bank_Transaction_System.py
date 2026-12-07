@@ -53,7 +53,6 @@ while True:
         acc = input("Account number: ")
         if acc not in bank.accounts:
             continue
-        amount = float(input("Amount: "))
         if choice == "2":
             bank.accounts[acc].deposit(amount)
         else:
