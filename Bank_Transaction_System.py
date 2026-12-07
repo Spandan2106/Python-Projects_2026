@@ -44,6 +44,5 @@ while True:
         else:
     elif choice == "6":
             bank.accounts[acc].show_history()
-            print("Account not found!")
     elif choice == "7":
         break
