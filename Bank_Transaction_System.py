@@ -34,7 +34,6 @@ class BankAccount:
             print("Transfer successful!")
         else:
 bank = Bank()
-while True:
     print("4. Transfer")
             bank.accounts[acc].show_history()
     elif choice == "7":
