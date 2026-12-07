@@ -18,6 +18,7 @@ class BankAccount:
             print("Invalid balance!")
         if amount <= 0:
         b = self.accounts[receiver]
+            bank.accounts[acc].display()
         else:
             print("Account not found!")
     elif choice == "6":
