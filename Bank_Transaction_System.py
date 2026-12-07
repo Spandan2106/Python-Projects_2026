@@ -35,6 +35,7 @@ class Bank:
         if amount <= 0:
         b = self.accounts[receiver]
     print("5. Check Balance")
+    if choice == "1":
         bank.create_account(acc, name, amount)
         receiver = input("Receiver account: ")
     elif choice == "5":
