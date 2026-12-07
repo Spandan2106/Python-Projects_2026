@@ -43,7 +43,6 @@ while True:
     print("6. Transaction History")
     choice = input("Enter choice: ")
     if choice == "1":
-        acc = input("Account number: ")
         name = input("Name: ")
         bank.create_account(acc, name, amount)
     elif choice in ["2", "3"]:
