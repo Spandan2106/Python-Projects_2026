@@ -37,7 +37,6 @@ bank = Bank()
 while True:
     print("\n1. Create Account")
     print("2. Deposit")
-    print("3. Withdraw")
     print("4. Transfer")
     print("6. Transaction History")
     elif choice == "6":
