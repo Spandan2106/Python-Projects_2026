@@ -42,7 +42,6 @@ while True:
     print("6. Transaction History")
     choice = input("Enter choice: ")
     if choice == "1":
-        if choice == "2":
         receiver = input("Receiver account: ")
     elif choice == "5":
         acc = input("Account number: ")
