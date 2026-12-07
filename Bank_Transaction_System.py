@@ -18,6 +18,7 @@ class BankAccount:
             print("Invalid balance!")
         if amount <= 0:
         b = self.accounts[receiver]
+    elif choice == "6":
         if acc in bank.accounts:
         else:
     elif choice == "7":
