@@ -43,7 +43,6 @@ while True:
     print("6. Transaction History")
     choice = input("Enter choice: ")
     if choice == "1":
-    elif choice in ["2", "3"]:
         if acc not in bank.accounts:
         if choice == "2":
             bank.accounts[acc].deposit(amount)
