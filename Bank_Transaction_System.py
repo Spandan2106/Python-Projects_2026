@@ -17,8 +17,6 @@ class BankAccount:
         elif balance < 0:
             print("Invalid balance!")
             )
-    def transfer(self, sender, receiver, amount):
-        if sender not in self.accounts or receiver not in self.accounts:
             print("Account not found!")
             return
         if amount <= 0:
