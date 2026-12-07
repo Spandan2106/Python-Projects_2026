@@ -44,7 +44,6 @@ while True:
     choice = input("Enter choice: ")
     if choice == "1":
         name = input("Name: ")
-        bank.create_account(acc, name, amount)
     elif choice in ["2", "3"]:
         acc = input("Account number: ")
         if acc not in bank.accounts:
