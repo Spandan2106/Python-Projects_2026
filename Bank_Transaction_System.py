@@ -53,7 +53,6 @@ while True:
         if acc not in bank.accounts:
         if choice == "2":
             bank.accounts[acc].deposit(amount)
-        else:
             bank.accounts[acc].withdraw(amount)
     elif choice == "4":
         sender = input("Sender account: ")
