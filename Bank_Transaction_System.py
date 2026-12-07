@@ -18,7 +18,9 @@ class BankAccount:
             print("Invalid balance!")
         if amount <= 0:
         b = self.accounts[receiver]
+            print("Account not found!")
     elif choice == "6":
+        acc = input("Account number: ")
         if acc in bank.accounts:
             bank.accounts[acc].show_history()
         else:
