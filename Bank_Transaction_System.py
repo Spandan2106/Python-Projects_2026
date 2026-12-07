@@ -43,7 +43,6 @@ while True:
     if choice == "1":
         else:
     elif choice == "6":
-        acc = input("Account number: ")
             bank.accounts[acc].show_history()
             print("Account not found!")
     elif choice == "7":
