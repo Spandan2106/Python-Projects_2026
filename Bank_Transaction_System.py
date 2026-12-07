@@ -18,6 +18,7 @@ class BankAccount:
             print(transaction)
 class Bank:
     def __init__(self):
+        self.accounts = {}
     def create_account(self, account_no, name, balance):
             print("Account already exists!")
         elif balance < 0:
