@@ -28,7 +28,6 @@ class BankAccount:
         b = self.accounts[receiver]
         if a.balance >= amount:
             a.balance -= amount
-            b.balance += amount
             a.history.append("Transferred: " + str(amount))
             print("Transfer successful!")
     print("4. Transfer")
