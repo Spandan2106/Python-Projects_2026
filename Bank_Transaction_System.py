@@ -16,7 +16,6 @@ class BankAccount:
             print("Account already exists!")
         elif balance < 0:
             print("Invalid balance!")
-            self.accounts[account_no] = BankAccount(
             )
             print("Account created!")
     def transfer(self, sender, receiver, amount):
