@@ -39,7 +39,6 @@ while True:
     print("2. Deposit")
     print("3. Withdraw")
     print("4. Transfer")
-    print("5. Check Balance")
     print("6. Transaction History")
     choice = input("Enter choice: ")
     if choice == "1":
