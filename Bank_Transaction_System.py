@@ -34,6 +34,7 @@ class Bank:
             print("Invalid balance!")
         if sender not in self.accounts or receiver not in self.accounts:
         if amount <= 0:
+            return
         b = self.accounts[receiver]
             b.balance += amount
     print("5. Check Balance")
