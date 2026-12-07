@@ -52,7 +52,6 @@ while True:
     elif choice in ["2", "3"]:
         acc = input("Account number: ")
         if acc not in bank.accounts:
-            continue
         if choice == "2":
             bank.accounts[acc].deposit(amount)
         else:
