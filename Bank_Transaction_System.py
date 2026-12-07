@@ -34,6 +34,7 @@ class Bank:
             print("Invalid balance!")
         if amount <= 0:
         b = self.accounts[receiver]
+    print("5. Check Balance")
         receiver = input("Receiver account: ")
     elif choice == "5":
         acc = input("Account number: ")
