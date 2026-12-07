@@ -38,8 +38,6 @@ while True:
     print("\n1. Create Account")
     print("2. Deposit")
     print("4. Transfer")
-    print("6. Transaction History")
-    elif choice == "6":
             bank.accounts[acc].show_history()
     elif choice == "7":
         break
