@@ -16,6 +16,7 @@ class BankAccount:
     def show_history(self):
             print(transaction)
     def __init__(self):
+    def create_account(self, account_no, name, balance):
             print("Account already exists!")
         elif balance < 0:
             print("Invalid balance!")
