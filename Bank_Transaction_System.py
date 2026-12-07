@@ -13,6 +13,7 @@ class BankAccount:
         elif amount > self.balance:
         else:
             self.history.append("Withdrawn: " + str(amount))
+    def display(self):
         print("Account:", self.account_no)
         print("Name:", self.name)
         print("Balance:", self.balance)
