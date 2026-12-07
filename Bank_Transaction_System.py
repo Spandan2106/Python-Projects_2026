@@ -45,7 +45,6 @@ while True:
     if choice == "1":
         if acc not in bank.accounts:
         if choice == "2":
-            bank.accounts[acc].deposit(amount)
         receiver = input("Receiver account: ")
     elif choice == "5":
         acc = input("Account number: ")
