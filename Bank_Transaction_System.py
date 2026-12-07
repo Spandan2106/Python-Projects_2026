@@ -32,6 +32,7 @@ class Bank:
             print("Account already exists!")
         elif balance < 0:
             print("Invalid balance!")
+            self.accounts[account_no] = BankAccount(
     def transfer(self, sender, receiver, amount):
         if sender not in self.accounts or receiver not in self.accounts:
         if amount <= 0:
