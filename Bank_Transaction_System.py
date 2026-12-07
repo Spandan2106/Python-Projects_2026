@@ -32,8 +32,6 @@ class BankAccount:
             a.history.append("Transferred: " + str(amount))
             b.history.append("Received: " + str(amount))
             print("Transfer successful!")
-        else:
-bank = Bank()
     print("4. Transfer")
             bank.accounts[acc].show_history()
     elif choice == "7":
