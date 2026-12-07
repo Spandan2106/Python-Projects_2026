@@ -17,7 +17,6 @@ class BankAccount:
             self.history.append("Withdrawn: " + str(amount))
             print("Withdrawal successful!")
     def display(self):
-    def show_history(self):
             print(transaction)
 class Bank:
     def __init__(self):
