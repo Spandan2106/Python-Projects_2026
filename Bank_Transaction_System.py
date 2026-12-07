@@ -40,7 +40,6 @@ while True:
     print("3. Withdraw")
     print("4. Transfer")
     print("6. Transaction History")
-    if choice == "1":
         else:
     elif choice == "6":
             bank.accounts[acc].show_history()
