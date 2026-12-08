@@ -32,6 +32,5 @@ class APIGateway:
             "status": 404,
             "error": "Route not found"
         }
-        print(result)
     elif choice == "2":
         break
