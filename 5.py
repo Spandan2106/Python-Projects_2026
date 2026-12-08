@@ -1,4 +1,5 @@
     while decimal > 0:
+        octal = str(decimal % 8) + octal
         decimal //= 8
     return octal
 def binary_to_hexadecimal(binary):
