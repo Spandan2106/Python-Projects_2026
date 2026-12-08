@@ -21,6 +21,7 @@ class APIGateway:
     "GET", "/users", Service("UserService")
 )
     "POST", "/orders", Service("OrderService")
+while True:
     print("\n1. Send API Request")
     print("2. Exit")
     choice = input("Choice: ")
