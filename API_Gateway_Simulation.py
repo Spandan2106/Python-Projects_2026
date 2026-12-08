@@ -17,7 +17,6 @@ class APIGateway:
     def register_service(self, method, prefix, service):
     def dispatch(self, key, method, path, data=None):
         if key not in self.api_keys:
-            if (
             ):
     elif choice == "2":
         break
