@@ -19,6 +19,9 @@ class APIGateway:
         self.routes[(method.upper(), prefix)] = service
     def dispatch(self, key, method, path, data=None):
         if key not in self.api_keys:
+            return {
+                "status": 401,
+                "error": "Unauthorized"
             }
             if (
                 and path.startswith(prefix)
