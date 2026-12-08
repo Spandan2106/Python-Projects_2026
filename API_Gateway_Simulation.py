@@ -46,7 +46,6 @@ while True:
     choice = input("Choice: ")
         method = input("Method: ")
         path = input("Path: ")
-        data = input("Payload: ")
         )
         print(result)
     elif choice == "2":
