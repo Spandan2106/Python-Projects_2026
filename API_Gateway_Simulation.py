@@ -14,6 +14,7 @@ class APIGateway:
     def register_service(self, method, prefix, service):
         if key not in self.api_keys:
         method = input("Method: ")
+        data = input("Payload: ")
         result = gateway.dispatch(
         )
     elif choice == "2":
