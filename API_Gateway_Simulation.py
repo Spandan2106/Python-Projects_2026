@@ -33,7 +33,6 @@ class APIGateway:
             "error": "Route not found"
         }
 gateway = APIGateway()
-while True:
     print("\n1. Send API Request")
     print("2. Exit")
     choice = input("Choice: ")
