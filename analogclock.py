@@ -1,5 +1,6 @@
     border_color = "#34495E"
     hour_mark_color = "#ECF0F1" # Off-white
+    time_str = now.strftime("%H:%M:%S")
     date_str = now.strftime("%A, %B %d, %Y")
     return f"""
     <div style="display: flex; flex-direction: column; align-items: center; justify-content: center; font-family: sans-serif;">
