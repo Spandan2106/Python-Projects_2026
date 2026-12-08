@@ -1,5 +1,6 @@
     border_color = "#34495E"
     hour_mark_color = "#ECF0F1" # Off-white
+    <div style="display: flex; flex-direction: column; align-items: center; justify-content: center; font-family: sans-serif;">
             <!-- Hour Marks -->
             {''.join([f'<line x1="0" y1="-160" x2="0" y2="-190" transform="rotate({i * 30})" stroke="{hour_mark_color}" stroke-width="4"/>' for i in range(12)])}
             <!-- Hour Hand -->
