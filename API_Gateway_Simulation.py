@@ -23,6 +23,7 @@ class APIGateway:
     "POST", "/orders", Service("OrderService")
     print("\n1. Send API Request")
     if choice == "1":
+        key = input("API Key: ")
         method = input("Method: ")
         path = input("Path: ")
         data = input("Payload: ")
