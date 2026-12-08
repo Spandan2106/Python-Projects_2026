@@ -23,6 +23,7 @@ class APIGateway:
                 "status": 401,
                 "error": "Unauthorized"
             }
+        for (registered_method, prefix), service in self.routes.items():
             if (
                 and path.startswith(prefix)
             ):
