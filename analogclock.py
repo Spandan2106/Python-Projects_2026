@@ -1,5 +1,6 @@
     border_color = "#34495E"
     hour_mark_color = "#ECF0F1" # Off-white
+            <line x1="0" y1="0" x2="0" y2="-150" transform="rotate({minute_angle})" stroke="{minute_hand_color}" stroke-width="6" stroke-linecap="round" />
             <!-- Second Hand -->
             <line x1="0" y1="20" x2="0" y2="-160" transform="rotate({second_angle})" stroke="{second_hand_color}" stroke-width="2" stroke-linecap="round" />
             <!-- Center Pin -->
