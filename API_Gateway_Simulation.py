@@ -12,6 +12,7 @@ class Service:
 class APIGateway:
     def __init__(self):
         self.routes = {}
+        self.api_keys = set()
     def add_api_key(self, key):
     def register_service(self, method, prefix, service):
         if key not in self.api_keys:
