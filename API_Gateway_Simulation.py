@@ -44,7 +44,6 @@ while True:
     print("\n1. Send API Request")
     print("2. Exit")
     choice = input("Choice: ")
-        method = input("Method: ")
         path = input("Path: ")
         )
         print(result)
