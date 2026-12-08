@@ -3,3 +3,4 @@ print(f"Octal: {octal_output}")
 # by using built in functions
 decimal_output = int(binary_input, 2)
 hexadecimal_output = hex(decimal_output)[2:].upper()
+print(f"Octal: {octal_output}")
