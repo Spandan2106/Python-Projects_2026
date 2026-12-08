@@ -16,5 +16,4 @@ class APIGateway:
         self.api_keys.add(key)
     def register_service(self, method, prefix, service):
         if key not in self.api_keys:
-    elif choice == "2":
         break
