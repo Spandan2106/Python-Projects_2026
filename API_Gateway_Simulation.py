@@ -20,6 +20,7 @@ class APIGateway:
             "status": 404,
     "GET", "/users", Service("UserService")
 )
+    "POST", "/orders", Service("OrderService")
     print("\n1. Send API Request")
     if choice == "1":
         method = input("Method: ")
