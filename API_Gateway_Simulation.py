@@ -18,6 +18,7 @@ class APIGateway:
     def register_service(self, method, prefix, service):
         if key not in self.api_keys:
             "status": 404,
+            "error": "Route not found"
         }
 gateway = APIGateway()
 gateway.add_api_key("demo-key")
