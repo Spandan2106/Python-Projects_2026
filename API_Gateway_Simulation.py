@@ -33,7 +33,6 @@ class APIGateway:
             "error": "Route not found"
         }
 gateway = APIGateway()
-    "GET", "/users", Service("UserService")
 )
 gateway.register_service(
     "POST", "/orders", Service("OrderService")
