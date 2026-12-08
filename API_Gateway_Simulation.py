@@ -30,7 +30,6 @@ class APIGateway:
                 return service.handle(method, path, data)
         return {
             "status": 404,
-            "error": "Route not found"
         }
     elif choice == "2":
         break
