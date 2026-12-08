@@ -17,7 +17,6 @@ class APIGateway:
     def register_service(self, method, prefix, service):
     def dispatch(self, key, method, path, data=None):
         if key not in self.api_keys:
-            return {
                 "error": "Unauthorized"
             }
         for (registered_method, prefix), service in self.routes.items():
