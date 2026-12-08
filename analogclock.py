@@ -3,6 +3,7 @@
     <div style="display: flex; flex-direction: column; align-items: center; justify-content: center; font-family: sans-serif;">
         <svg width="400" height="400" viewBox="-200 -200 400 400">
             <!-- Clock Face -->
+            <circle cx="0" cy="0" r="190" fill="{face_color}" stroke="{border_color}" stroke-width="10"/>
             <!-- Hour Marks -->
             {''.join([f'<line x1="0" y1="-160" x2="0" y2="-190" transform="rotate({i * 30})" stroke="{hour_mark_color}" stroke-width="4"/>' for i in range(12)])}
             <!-- Hour Hand -->
