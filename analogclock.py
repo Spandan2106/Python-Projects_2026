@@ -19,6 +19,7 @@
             <circle cx="0" cy="0" r="8" fill="{hour_mark_color}" />
         </svg>
         <div style="margin-top: 20px; text-align: center;">
+    """
 def main():
     st.title("Analog Clock")
     # Create a placeholder for the clock
