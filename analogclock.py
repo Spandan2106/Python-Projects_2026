@@ -1,3 +1,15 @@
+# to create a python web application of a analog clock using the streamlit framework
+import streamlit as st
+import time
+from datetime import datetime
+def get_clock_html(now: datetime) -> str:
+    """Generates the HTML/SVG string for the analog clock, date, and time."""
+    # Calculate angles for hands
+    second_angle = now.second * 6
+    minute_angle = now.minute * 6 + now.second * 0.1
+    hour_angle = (now.hour % 12) * 30 + now.minute * 0.5
+    # Colors (Dark Theme)
+    face_color = "#2C3E50"  # Dark Blue-Grey
     border_color = "#34495E"
     hour_mark_color = "#ECF0F1" # Off-white
     hour_hand_color = "#E74C3C" # Red
@@ -34,3 +46,10 @@ def main():
     clock_placeholder = st.empty()
     # Run the clock loop
     while True:
+        html_code = get_clock_html(datetime.now())
+        # Render the SVG in the placeholder
+        clock_placeholder.markdown(html_code, unsafe_allow_html=True)
+        # Update every second
+        time.sleep(1)
+if __name__ == '__main__':
+    main()
