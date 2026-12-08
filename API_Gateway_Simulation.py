@@ -18,3 +18,4 @@ class APIGateway:
         result = gateway.dispatch(
         )
     elif choice == "2":
+        break
