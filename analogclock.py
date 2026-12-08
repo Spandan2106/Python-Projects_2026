@@ -1,5 +1,6 @@
     border_color = "#34495E"
     hour_mark_color = "#ECF0F1" # Off-white
+    second_hand_color = "#F1C40F" # Yellow
     # Date and Time strings
     time_str = now.strftime("%H:%M:%S")
     date_str = now.strftime("%A, %B %d, %Y")
