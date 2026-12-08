@@ -25,8 +25,10 @@ class APIGateway:
             }
         for (registered_method, prefix), service in self.routes.items():
             if (
+                method.upper() == registered_method
                 and path.startswith(prefix)
             ):
+                return service.handle(method, path, data)
         return {
             "status": 404,
             "error": "Route not found"
