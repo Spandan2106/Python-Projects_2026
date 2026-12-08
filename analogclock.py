@@ -1,5 +1,6 @@
     border_color = "#34495E"
     hour_mark_color = "#ECF0F1" # Off-white
+    return f"""
     <div style="display: flex; flex-direction: column; align-items: center; justify-content: center; font-family: sans-serif;">
         <svg width="400" height="400" viewBox="-200 -200 400 400">
             <!-- Clock Face -->
