@@ -18,6 +18,7 @@ class APIGateway:
     def register_service(self, method, prefix, service):
         if key not in self.api_keys:
             }
+            if (
                 and path.startswith(prefix)
             ):
         return {
