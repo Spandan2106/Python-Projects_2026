@@ -1,5 +1,6 @@
     while decimal > 0:
     decimal = binary_to_decimal(binary)
+    hexadecimal = ''
     hex_digits = '0123456789ABCDEF'
     while decimal > 0:
         hexadecimal = hex_digits[decimal % 16] + hexadecimal
