@@ -2,6 +2,7 @@ decimal_output = binary_to_decimal(binary_input)
 print(f"Octal: {octal_output}")
 # by using built in functions
 decimal_output = int(binary_input, 2)
+octal_output = oct(decimal_output)[2:]
 hexadecimal_output = hex(decimal_output)[2:].upper()
 print(f"Decimal: {decimal_output}")
 print(f"Octal: {octal_output}")
