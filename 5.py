@@ -4,6 +4,7 @@
     while decimal > 0:
         hexadecimal = hex_digits[decimal % 16] + hexadecimal
         decimal //= 16
+    return hexadecimal
 binary_input = input("Enter a binary number: ")
 decimal_output = binary_to_decimal(binary_input)
 print(f"Octal: {octal_output}")
