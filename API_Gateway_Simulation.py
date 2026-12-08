@@ -18,6 +18,7 @@ class APIGateway:
     def register_service(self, method, prefix, service):
         if key not in self.api_keys:
             "status": 404,
+    "GET", "/users", Service("UserService")
 )
     if choice == "1":
         method = input("Method: ")
