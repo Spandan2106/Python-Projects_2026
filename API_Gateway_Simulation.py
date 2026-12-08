@@ -19,6 +19,7 @@ class APIGateway:
         if key not in self.api_keys:
             }
                 and path.startswith(prefix)
+            ):
         return {
             "status": 404,
             "error": "Route not found"
