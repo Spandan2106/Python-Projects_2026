@@ -33,7 +33,6 @@ class APIGateway:
             "error": "Route not found"
         }
 gateway = APIGateway()
-gateway.register_service(
     "POST", "/orders", Service("OrderService")
 while True:
     print("\n1. Send API Request")
