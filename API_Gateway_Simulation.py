@@ -28,7 +28,6 @@ class APIGateway:
                 and path.startswith(prefix)
             ):
                 return service.handle(method, path, data)
-        return {
             "status": 404,
     elif choice == "2":
         break
