@@ -27,6 +27,5 @@ class APIGateway:
                 method.upper() == registered_method
                 and path.startswith(prefix)
             ):
-            "status": 404,
     elif choice == "2":
         break
