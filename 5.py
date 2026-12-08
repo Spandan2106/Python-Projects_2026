@@ -1,3 +1,4 @@
+def binary_to_decimal(binary):
         decimal += int(binary[-(i+1)]) * (2 ** i)
 def binary_to_octal(binary):
     decimal = binary_to_decimal(binary)
