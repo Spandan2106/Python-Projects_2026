@@ -1,4 +1,5 @@
     while decimal > 0:
+    decimal = binary_to_decimal(binary)
     hex_digits = '0123456789ABCDEF'
 decimal_output = binary_to_decimal(binary_input)
 print(f"Octal: {octal_output}")
