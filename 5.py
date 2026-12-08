@@ -16,6 +16,7 @@ def binary_to_hexadecimal(binary):
     return hexadecimal
 binary_input = input("Enter a binary number: ")
 decimal_output = binary_to_decimal(binary_input)
+hexadecimal_output = binary_to_hexadecimal(binary_input)
 print(f"Octal: {octal_output}")
 # by using built in functions
 binary_input = input("Enter a binary number: ")
