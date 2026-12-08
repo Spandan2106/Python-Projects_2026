@@ -33,7 +33,6 @@ class APIGateway:
             "error": "Route not found"
         }
 gateway = APIGateway()
-    choice = input("Choice: ")
         path = input("Path: ")
         )
         print(result)
