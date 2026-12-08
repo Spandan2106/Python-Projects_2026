@@ -17,5 +17,6 @@ class APIGateway:
         data = input("Payload: ")
         result = gateway.dispatch(
         )
+        print(result)
     elif choice == "2":
         break
