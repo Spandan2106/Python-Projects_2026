@@ -10,6 +10,7 @@ class Service:
             "status": 200
         }
 class APIGateway:
+    def __init__(self):
     def add_api_key(self, key):
     def register_service(self, method, prefix, service):
         if key not in self.api_keys:
