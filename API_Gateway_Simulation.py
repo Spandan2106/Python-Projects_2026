@@ -47,7 +47,6 @@ while True:
         method = input("Method: ")
         path = input("Path: ")
         data = input("Payload: ")
-        result = gateway.dispatch(
         )
         print(result)
     elif choice == "2":
