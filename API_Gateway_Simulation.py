@@ -20,6 +20,7 @@ class APIGateway:
             "status": 404,
     "GET", "/users", Service("UserService")
 )
+gateway.register_service(
     "POST", "/orders", Service("OrderService")
 )
 while True:
