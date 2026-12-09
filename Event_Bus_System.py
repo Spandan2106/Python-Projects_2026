@@ -52,7 +52,6 @@ while True:
             "email": "user@example.com"
         })
 
-    elif choice == "2":
         bus.publish("order.placed", {
             "amount": 799
         })
