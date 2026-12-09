@@ -42,7 +42,6 @@ class Inventory:
         print("Total Inventory Value:", total)
 while True:
     print("\n1. Add Product")
-        quantity = int(input("Quantity: "))
 
         if price < 0 or quantity < 0:
             print("Invalid values!")
