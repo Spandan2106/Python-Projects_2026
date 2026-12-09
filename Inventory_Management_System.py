@@ -18,7 +18,6 @@ class Inventory:
         self.products[product_id].quantity += quantity
         product = self.products.get(product_id)
         else:
-            print("Product not found!")
     def display_inventory(self):
     elif choice == "5":
         inventory.total_value()
