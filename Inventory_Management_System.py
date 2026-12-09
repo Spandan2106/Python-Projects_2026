@@ -17,7 +17,6 @@ class Inventory:
         self.products[product.product_id] = product
         print("Product added!")
     def update_stock(self, product_id, quantity):
-        if product_id not in self.products:
             print("Product not found!")
             return
         if self.products[product_id].quantity + quantity < 0:
