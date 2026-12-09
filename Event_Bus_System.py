@@ -16,7 +16,6 @@ class EventBus:
 
     print("Audit Log:", payload)
 
-    print("\n1. Publish User Created")
 
     choice = input("Choice: ")
         bus.publish("order.placed", {
