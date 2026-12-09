@@ -4,6 +4,7 @@ class Product:
         self.name = name
         self.price = price
         self.quantity = quantity
+              self.price, self.quantity)
             )
     elif choice == "2":
         pid = input("Product ID: ")
