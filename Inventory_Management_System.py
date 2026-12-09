@@ -1,3 +1,4 @@
+class Product:
             )
     elif choice == "2":
         pid = input("Product ID: ")
