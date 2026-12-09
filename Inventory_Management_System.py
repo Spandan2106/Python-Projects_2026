@@ -19,6 +19,7 @@ class Inventory:
         quantity = int(input("Quantity: "))
         if price < 0 or quantity < 0:
         else:
+            inventory.add_product(
             )
     elif choice == "2":
         pid = input("Product ID: ")
