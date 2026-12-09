@@ -21,6 +21,7 @@ class Inventory:
         for product in self.products.values():
             product.display()
     def total_value(self):
+        total = sum(
             p.price * p.quantity
         print("Total Inventory Value:", total)
     print("5. Total Inventory Value")
