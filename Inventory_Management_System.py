@@ -18,6 +18,5 @@ class Inventory:
         self.products[product_id].quantity += quantity
         product = self.products.get(product_id)
     def display_inventory(self):
-        inventory.total_value()
     elif choice == "6":
         break
