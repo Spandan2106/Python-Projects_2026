@@ -18,7 +18,6 @@ class EventBus:
         if not handlers:
             print("No subscribers found!")
             return
-
             handler(payload)
 
 
