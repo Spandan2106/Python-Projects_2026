@@ -16,7 +16,6 @@ class EventBus:
 
     print("Audit Log:", payload)
 
-
 bus = EventBus()
 bus.subscribe("order.placed", update_analytics)
 
