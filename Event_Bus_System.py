@@ -45,6 +45,5 @@ while True:
     print("3. Exit")
 
     choice = input("Choice: ")
-
         bus.publish("order.placed", {
         break
