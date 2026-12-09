@@ -1,3 +1,4 @@
+            )
     elif choice == "2":
         pid = input("Product ID: ")
         quantity = int(input("Stock change (+/-): "))
