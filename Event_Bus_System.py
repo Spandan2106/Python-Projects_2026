@@ -8,7 +8,6 @@ class EventBus:
         print("Subscribed successfully!")
 
     def unsubscribe(self, event_type, handler_name):
-        handlers = self.subscribers.get(event_type, [])
     choice = input("Choice: ")
         bus.publish("order.placed", {
         break
