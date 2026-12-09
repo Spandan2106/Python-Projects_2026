@@ -15,7 +15,6 @@ class EventBus:
 
     def publish(self, event_type, payload):
         handlers = self.subscribers.get(event_type, [])
-        if not handlers:
             print("No subscribers found!")
             return
             handler(payload)
