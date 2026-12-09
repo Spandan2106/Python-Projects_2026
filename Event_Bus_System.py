@@ -32,7 +32,6 @@ bus.subscribe("order.placed", update_analytics)
 
 while True:
     print("\n1. Publish User Created")
-    print("3. Exit")
 
     choice = input("Choice: ")
         bus.publish("order.placed", {
