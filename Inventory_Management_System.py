@@ -7,6 +7,7 @@ class Product:
     def display(self):
         print(self.product_id, self.name,
               self.price, self.quantity)
+class Inventory:
             )
     elif choice == "2":
         pid = input("Product ID: ")
