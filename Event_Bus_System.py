@@ -16,7 +16,6 @@ class EventBus:
             handler(payload)
 
 
-
 def audit_log(payload):
     print("Audit Log:", payload)
 
