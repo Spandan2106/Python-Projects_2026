@@ -30,7 +30,6 @@ bus = EventBus()
 bus.subscribe("user.created", send_email)
 bus.subscribe("order.placed", update_analytics)
 
-while True:
     print("\n1. Publish User Created")
 
     choice = input("Choice: ")
