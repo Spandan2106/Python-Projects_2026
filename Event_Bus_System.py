@@ -15,7 +15,6 @@ class EventBus:
         handlers = self.subscribers.get(event_type, [])
             handler(payload)
 
-    print("Email Service:", payload)
 
 def update_analytics(payload):
     print("Analytics Service:", payload)
