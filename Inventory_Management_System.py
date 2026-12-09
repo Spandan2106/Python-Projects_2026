@@ -16,6 +16,7 @@ class Inventory:
             return
             return
         self.products[product_id].quantity += quantity
+        product = self.products.get(product_id)
             product.display()
         for product in self.products.values():
     print("5. Total Inventory Value")
