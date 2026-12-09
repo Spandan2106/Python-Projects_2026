@@ -54,7 +54,6 @@ while True:
 
     elif choice == "2":
         bus.publish("order.placed", {
-            "order_id": 501,
             "amount": 799
         })
 
