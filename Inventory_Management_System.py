@@ -12,6 +12,7 @@ class Inventory:
         self.products = {}
     def add_product(self, product):
         if product.product_id in self.products:
+            print("Product already exists!")
             return
             )
     elif choice == "2":
