@@ -23,6 +23,7 @@ class Inventory:
     def total_value(self):
         total = sum(
             p.price * p.quantity
+            for p in self.products.values()
         print("Total Inventory Value:", total)
     print("5. Total Inventory Value")
     if choice == "1":
