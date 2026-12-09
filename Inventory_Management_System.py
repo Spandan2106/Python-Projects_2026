@@ -17,6 +17,7 @@ class Inventory:
     print("5. Total Inventory Value")
     if choice == "1":
         quantity = int(input("Quantity: "))
+        else:
             )
     elif choice == "2":
         pid = input("Product ID: ")
