@@ -49,6 +49,5 @@ while True:
     if choice == "1":
         bus.publish("user.created", {
             "user_id": 101,
-            "email": "user@example.com"
         bus.publish("order.placed", {
         break
