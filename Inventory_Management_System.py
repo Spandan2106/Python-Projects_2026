@@ -16,7 +16,6 @@ class Inventory:
             return
         self.products[product.product_id] = product
         self.products[product_id].quantity += quantity
-    def search_product(self, product_id):
         product = self.products.get(product_id)
             product.display()
         else:
