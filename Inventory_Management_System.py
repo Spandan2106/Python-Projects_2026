@@ -14,6 +14,7 @@ class Inventory:
         if product.product_id in self.products:
             print("Product already exists!")
             return
+    print("5. Total Inventory Value")
             )
     elif choice == "2":
         pid = input("Product ID: ")
