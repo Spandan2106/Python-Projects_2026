@@ -26,6 +26,7 @@ class Inventory:
             for p in self.products.values()
         )
         print("Total Inventory Value:", total)
+inventory = Inventory()
     print("5. Total Inventory Value")
     if choice == "1":
         quantity = int(input("Quantity: "))
