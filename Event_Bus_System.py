@@ -10,7 +10,6 @@ class EventBus:
     def unsubscribe(self, event_type, handler_name):
         handlers = self.subscribers.get(event_type, [])
         self.subscribers[event_type] = [
-            h for h in handlers if h.__name__ != handler_name
         ]
 
         handlers = self.subscribers.get(event_type, [])
