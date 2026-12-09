@@ -27,6 +27,7 @@ class Inventory:
         )
         print("Total Inventory Value:", total)
 inventory = Inventory()
+while True:
     print("5. Total Inventory Value")
     if choice == "1":
         quantity = int(input("Quantity: "))
