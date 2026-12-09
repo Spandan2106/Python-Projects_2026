@@ -1,3 +1,4 @@
+        inventory.update_stock(pid, quantity)
     elif choice == "3":
         inventory.search_product(input("Product ID: "))
     elif choice == "4":
