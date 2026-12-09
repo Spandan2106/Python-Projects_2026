@@ -13,7 +13,6 @@ class EventBus:
         ]
 
             handler(payload)
-    print("Audit Log:", payload)
 
     choice = input("Choice: ")
         bus.publish("order.placed", {
