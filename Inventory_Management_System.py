@@ -14,6 +14,7 @@ class Inventory:
         if product.product_id in self.products:
             print("Product already exists!")
             return
+        self.products[product_id].quantity += quantity
             product.display()
         for product in self.products.values():
     print("5. Total Inventory Value")
