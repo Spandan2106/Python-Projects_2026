@@ -42,7 +42,6 @@ class Inventory:
         print("Total Inventory Value:", total)
 while True:
     print("\n1. Add Product")
-        else:
             inventory.add_product(
                 Product(pid, name, price, quantity)
             )
