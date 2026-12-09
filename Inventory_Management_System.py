@@ -42,7 +42,6 @@ class Inventory:
         print("Total Inventory Value:", total)
 while True:
     print("\n1. Add Product")
-        pid = input("Product ID: ")
         name = input("Product Name: ")
         price = float(input("Price: "))
         quantity = int(input("Quantity: "))
