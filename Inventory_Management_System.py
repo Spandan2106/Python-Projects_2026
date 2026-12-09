@@ -42,7 +42,6 @@ class Inventory:
         print("Total Inventory Value:", total)
 while True:
     print("\n1. Add Product")
-    print("6. Exit")
     choice = input("Enter choice: ")
     if choice == "1":
         pid = input("Product ID: ")
