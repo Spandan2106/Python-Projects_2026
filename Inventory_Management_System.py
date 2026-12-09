@@ -15,6 +15,7 @@ class Inventory:
             print("Product already exists!")
             return
     print("5. Total Inventory Value")
+    if choice == "1":
         quantity = int(input("Quantity: "))
             )
     elif choice == "2":
