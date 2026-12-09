@@ -47,6 +47,5 @@ while True:
     choice = input("Choice: ")
 
     if choice == "1":
-        bus.publish("user.created", {
         bus.publish("order.placed", {
         break
