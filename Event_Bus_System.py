@@ -13,7 +13,6 @@ class EventBus:
             h for h in handlers if h.__name__ != handler_name
         ]
 
-    def publish(self, event_type, payload):
         handlers = self.subscribers.get(event_type, [])
             print("No subscribers found!")
             return
