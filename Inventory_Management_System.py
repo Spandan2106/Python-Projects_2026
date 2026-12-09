@@ -32,6 +32,7 @@ while True:
     if choice == "1":
         quantity = int(input("Quantity: "))
         if price < 0 or quantity < 0:
+            print("Invalid values!")
         else:
             inventory.add_product(
             )
