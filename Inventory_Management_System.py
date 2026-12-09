@@ -32,7 +32,6 @@ class Inventory:
         else:
             print("Product not found!")
     def display_inventory(self):
-        for product in self.products.values():
             product.display()
     def total_value(self):
         total = sum(
