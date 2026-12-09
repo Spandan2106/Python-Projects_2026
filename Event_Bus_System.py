@@ -17,7 +17,6 @@ class EventBus:
             handler(payload)
 
 
-def send_email(payload):
     print("Email Service:", payload)
 
 
