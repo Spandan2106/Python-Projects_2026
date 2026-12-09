@@ -1,3 +1,4 @@
+        pid = input("Product ID: ")
         quantity = int(input("Stock change (+/-): "))
         inventory.update_stock(pid, quantity)
     elif choice == "3":
