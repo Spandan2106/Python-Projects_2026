@@ -1,4 +1,5 @@
 class Product:
+    def __init__(self, product_id, name, price, quantity):
             )
     elif choice == "2":
         pid = input("Product ID: ")
