@@ -17,6 +17,7 @@ class Inventory:
     print("5. Total Inventory Value")
     if choice == "1":
         quantity = int(input("Quantity: "))
+        if price < 0 or quantity < 0:
         else:
             )
     elif choice == "2":
