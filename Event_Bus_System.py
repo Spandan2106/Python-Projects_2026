@@ -50,6 +50,5 @@ while True:
         bus.publish("user.created", {
             "user_id": 101,
             "email": "user@example.com"
-
         bus.publish("order.placed", {
         break
