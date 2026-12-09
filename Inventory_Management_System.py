@@ -43,7 +43,6 @@ class Inventory:
 while True:
     print("\n1. Add Product")
     print("2. Update Stock")
-    print("3. Search Product")
     print("4. Display Inventory")
     print("5. Total Inventory Value")
     print("6. Exit")
