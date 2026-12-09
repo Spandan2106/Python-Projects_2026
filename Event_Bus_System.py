@@ -53,6 +53,5 @@ while True:
 
         bus.publish("order.placed", {
             "amount": 799
-
     elif choice == "3":
         break
