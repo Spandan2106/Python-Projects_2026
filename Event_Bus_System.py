@@ -15,7 +15,6 @@ class EventBus:
         handlers = self.subscribers.get(event_type, [])
             handler(payload)
 
-    print("Analytics Service:", payload)
 
 
 def audit_log(payload):
