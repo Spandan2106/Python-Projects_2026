@@ -17,7 +17,6 @@ class Inventory:
         self.products[product.product_id] = product
         print("Product added!")
     def update_stock(self, product_id, quantity):
-            print("Insufficient stock!")
             return
         self.products[product_id].quantity += quantity
         print("Stock updated!")
