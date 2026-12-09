@@ -32,7 +32,6 @@ class Inventory:
         else:
             print("Product not found!")
     def display_inventory(self):
-                Product(pid, name, price, quantity)
             )
     elif choice == "2":
         pid = input("Product ID: ")
