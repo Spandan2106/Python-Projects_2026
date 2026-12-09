@@ -12,7 +12,6 @@ class EventBus:
         self.subscribers[event_type] = [
         ]
 
-        handlers = self.subscribers.get(event_type, [])
             handler(payload)
 
     print("Audit Log:", payload)
