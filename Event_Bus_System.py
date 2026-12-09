@@ -15,7 +15,6 @@ class EventBus:
 
         handlers = self.subscribers.get(event_type, [])
             print("No subscribers found!")
-            return
             handler(payload)
 
 
