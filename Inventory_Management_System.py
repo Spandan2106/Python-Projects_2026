@@ -1,4 +1,5 @@
         inventory.search_product(input("Product ID: "))
+    elif choice == "4":
         inventory.display_inventory()
     elif choice == "5":
         inventory.total_value()
