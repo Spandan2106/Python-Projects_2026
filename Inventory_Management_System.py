@@ -32,7 +32,6 @@ class Inventory:
         else:
             print("Product not found!")
     def display_inventory(self):
-        inventory.display_inventory()
     elif choice == "5":
         inventory.total_value()
     elif choice == "6":
