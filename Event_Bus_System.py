@@ -16,7 +16,6 @@ class EventBus:
 
     print("Audit Log:", payload)
 
-bus.subscribe("order.placed", update_analytics)
 
     print("\n1. Publish User Created")
 
