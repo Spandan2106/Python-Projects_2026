@@ -52,5 +52,4 @@ while True:
             "email": "user@example.com"
 
         bus.publish("order.placed", {
-    elif choice == "3":
         break
