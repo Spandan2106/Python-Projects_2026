@@ -32,7 +32,6 @@ class Inventory:
         else:
             print("Product not found!")
     def display_inventory(self):
-while True:
     print("\n1. Add Product")
                 Product(pid, name, price, quantity)
             )
