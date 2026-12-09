@@ -16,7 +16,6 @@ class Inventory:
             return
         self.products[product.product_id] = product
         print("Product added!")
-    def update_stock(self, product_id, quantity):
         self.products[product_id].quantity += quantity
         print("Stock updated!")
     def search_product(self, product_id):
