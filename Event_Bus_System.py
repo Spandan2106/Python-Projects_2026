@@ -18,7 +18,6 @@ class EventBus:
 
     print("Email Service:", payload)
 
-
 def update_analytics(payload):
     print("Analytics Service:", payload)
 
