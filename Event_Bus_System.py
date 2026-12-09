@@ -19,7 +19,6 @@ class EventBus:
             print("No subscribers found!")
             return
 
-        for handler in handlers:
             handler(payload)
 
 
