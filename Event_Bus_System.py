@@ -16,7 +16,6 @@ class EventBus:
         handlers = self.subscribers.get(event_type, [])
             handler(payload)
 
-
     print("Email Service:", payload)
 
 
