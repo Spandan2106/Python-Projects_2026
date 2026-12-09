@@ -12,6 +12,7 @@ class Inventory:
         self.products = {}
     def add_product(self, product):
         if product.product_id in self.products:
+            return
             )
     elif choice == "2":
         pid = input("Product ID: ")
