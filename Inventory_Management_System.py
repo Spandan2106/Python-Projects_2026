@@ -32,7 +32,6 @@ class Inventory:
         else:
             print("Product not found!")
     def display_inventory(self):
-    elif choice == "2":
         pid = input("Product ID: ")
         quantity = int(input("Stock change (+/-): "))
         inventory.update_stock(pid, quantity)
