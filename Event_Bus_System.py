@@ -16,7 +16,6 @@ class EventBus:
 
     print("Audit Log:", payload)
 
-
     choice = input("Choice: ")
         bus.publish("order.placed", {
         break
