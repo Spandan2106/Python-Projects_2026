@@ -15,7 +15,6 @@ class Inventory:
             print("Product already exists!")
             return
         self.products[product.product_id] = product
-        print("Product added!")
         self.products[product_id].quantity += quantity
     def search_product(self, product_id):
         product = self.products.get(product_id)
