@@ -4,6 +4,7 @@ class Product:
         self.name = name
         self.price = price
         self.quantity = quantity
+    def display(self):
               self.price, self.quantity)
             )
     elif choice == "2":
