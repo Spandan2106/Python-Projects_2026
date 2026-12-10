@@ -17,7 +17,6 @@ class ExpenseSplitter:
 
         if any(p not in self.balances for p in participants):
 
-        print("\nSuggested Settlements:")
 
         while i < len(debtors) and j < len(creditors):
 
