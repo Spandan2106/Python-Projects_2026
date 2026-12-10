@@ -17,7 +17,6 @@ class ExpenseSplitter:
 
         if any(p not in self.balances for p in participants):
 
-            self.balances[person] -= share
 
         print("Expense added!")
 
