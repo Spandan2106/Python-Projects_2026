@@ -6,3 +6,4 @@ class ExpenseSplitter:
             print("Participant not found!")
             return
 
+        share = amount / len(participants)
