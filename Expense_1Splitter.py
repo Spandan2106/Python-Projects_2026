@@ -92,6 +92,5 @@ while True:
 
     elif choice == "4":
         splitter.settle()
-
     elif choice == "5":
         break
