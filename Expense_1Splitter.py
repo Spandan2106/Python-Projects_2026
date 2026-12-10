@@ -17,7 +17,6 @@ class ExpenseSplitter:
 
         if any(p not in self.balances for p in participants):
 
-
             amount = min(debtors[i][1], creditors[j][1])
 
             print(debtors[i][0], "pays",
