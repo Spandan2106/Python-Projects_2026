@@ -26,3 +26,4 @@ class ExpenseSplitter:
 
         for person, balance in self.balances.items():
             if balance > 0.001:
+                creditors.append([person, balance])
