@@ -19,3 +19,4 @@ class ExpenseSplitter:
         for person, balance in self.balances.items():
             print(person, ":", round(balance, 2))
 
+    def settle(self):
