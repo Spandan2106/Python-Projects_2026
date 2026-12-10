@@ -17,7 +17,6 @@ class ExpenseSplitter:
 
         if any(p not in self.balances for p in participants):
 
-        self.balances[paid_by] += amount
 
         for person in participants:
             self.balances[person] -= share
