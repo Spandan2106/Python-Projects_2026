@@ -17,7 +17,6 @@ class ExpenseSplitter:
 
         if any(p not in self.balances for p in participants):
 
-        creditors = []
         debtors = []
 
         for person, balance in self.balances.items():
