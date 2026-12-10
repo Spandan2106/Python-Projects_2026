@@ -17,7 +17,6 @@ class ExpenseSplitter:
 
         if any(p not in self.balances for p in participants):
 
-            elif balance < -0.001:
                 debtors.append([person, -balance])
 
         i = 0
