@@ -12,3 +12,4 @@ class ExpenseSplitter:
 
         for person in participants:
             self.balances[person] -= share
+
