@@ -72,7 +72,6 @@ while True:
     print("5. Exit")
 
     choice = input("Enter choice: ")
-
     if choice == "1":
         splitter.add_person(input("Name: "))
     elif choice == "2":
