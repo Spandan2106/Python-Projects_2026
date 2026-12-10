@@ -14,3 +14,4 @@ class ExpenseSplitter:
             self.balances[person] -= share
 
         print("Expense added!")
+
