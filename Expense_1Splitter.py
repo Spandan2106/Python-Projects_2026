@@ -35,3 +35,4 @@ class ExpenseSplitter:
     print("4. Settle Expenses")
     print("5. Exit")
 
+        splitter.show_balances()
