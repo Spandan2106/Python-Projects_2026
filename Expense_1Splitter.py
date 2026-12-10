@@ -23,3 +23,4 @@ class ExpenseSplitter:
 
         creditors = []
         debtors = []
+
