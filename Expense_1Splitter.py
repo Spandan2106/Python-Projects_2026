@@ -89,7 +89,6 @@ while True:
 
     elif choice == "3":
         splitter.show_balances()
-
     elif choice == "4":
         splitter.settle()
     elif choice == "5":
