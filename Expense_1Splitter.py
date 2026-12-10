@@ -84,7 +84,6 @@ while True:
         ).split(",")
 
         participants = [p.strip() for p in participants]
-
         splitter.add_expense(payer, amount, participants)
     elif choice == "3":
         splitter.show_balances()
