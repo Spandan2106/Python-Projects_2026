@@ -2,3 +2,4 @@ class ExpenseSplitter:
             print("Payer not found!")
             return
 
+        if any(p not in self.balances for p in participants):
