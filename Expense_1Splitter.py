@@ -60,10 +60,7 @@ class ExpenseSplitter:
 
             if creditors[j][1] < 0.001:
                 j += 1
-
-
 splitter = ExpenseSplitter()
-
 while True:
     print("\n1. Add Person")
     print("2. Add Expense")
