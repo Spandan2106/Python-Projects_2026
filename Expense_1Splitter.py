@@ -25,3 +25,4 @@ class ExpenseSplitter:
         debtors = []
 
         for person, balance in self.balances.items():
+            if balance > 0.001:
