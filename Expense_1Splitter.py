@@ -16,3 +16,4 @@ class ExpenseSplitter:
         print("Expense added!")
 
     def show_balances(self):
+        for person, balance in self.balances.items():
