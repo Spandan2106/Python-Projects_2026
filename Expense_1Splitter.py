@@ -31,3 +31,4 @@ class ExpenseSplitter:
                 debtors.append([person, -balance])
 
         print("\nSuggested Settlements:")
+    print("3. Show Balances")
