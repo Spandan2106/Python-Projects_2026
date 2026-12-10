@@ -9,3 +9,4 @@ class ExpenseSplitter:
         share = amount / len(participants)
 
         self.balances[paid_by] += amount
+
