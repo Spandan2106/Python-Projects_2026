@@ -15,3 +15,4 @@ class ExpenseSplitter:
 
         print("Expense added!")
 
+    def show_balances(self):
