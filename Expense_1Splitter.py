@@ -7,57 +7,39 @@ class ExpenseSplitter:
         if amount <= 0 or not participants:
             print("Invalid expense!")
             return
-
         if paid_by not in self.balances:
             print("Payer not found!")
             return
-
         if any(p not in self.balances for p in participants):
             print("Participant not found!")
             return
-
         share = amount / len(participants)
-
         self.balances[paid_by] += amount
-
         for person in participants:
             self.balances[person] -= share
-
         print("Expense added!")
-
     def show_balances(self):
         for person, balance in self.balances.items():
             print(person, ":", round(balance, 2))
-
     def settle(self):
-
         creditors = []
         debtors = []
-
         for person, balance in self.balances.items():
             if balance > 0.001:
                 creditors.append([person, balance])
             elif balance < -0.001:
                 debtors.append([person, -balance])
-
         i = 0
         j = 0
-
         print("\nSuggested Settlements:")
-
         while i < len(debtors) and j < len(creditors):
-
             amount = min(debtors[i][1], creditors[j][1])
-
             print(debtors[i][0], "pays",
                   creditors[j][0], round(amount, 2))
-
             debtors[i][1] -= amount
             creditors[j][1] -= amount
-
             if debtors[i][1] < 0.001:
                 i += 1
-
             if creditors[j][1] < 0.001:
                 j += 1
 splitter = ExpenseSplitter()
