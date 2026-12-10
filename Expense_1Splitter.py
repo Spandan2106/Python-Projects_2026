@@ -75,7 +75,6 @@ while True:
 
     if choice == "1":
         splitter.add_person(input("Name: "))
-
     elif choice == "2":
         payer = input("Paid by: ")
         amount = float(input("Amount: "))
