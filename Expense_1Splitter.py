@@ -18,7 +18,6 @@ class ExpenseSplitter:
         if any(p not in self.balances for p in participants):
 
             print(person, ":", round(balance, 2))
-
     def settle(self):
 
         creditors = []
