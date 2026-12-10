@@ -17,7 +17,6 @@ class ExpenseSplitter:
 
         if any(p not in self.balances for p in participants):
 
-    def settle(self):
 
         creditors = []
         debtors = []
