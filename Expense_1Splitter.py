@@ -21,3 +21,4 @@ class ExpenseSplitter:
 
     def settle(self):
 
+        creditors = []
