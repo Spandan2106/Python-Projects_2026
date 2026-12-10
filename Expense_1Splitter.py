@@ -24,3 +24,4 @@ class ExpenseSplitter:
         creditors = []
         debtors = []
 
+        for person, balance in self.balances.items():
