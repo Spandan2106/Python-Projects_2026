@@ -17,7 +17,6 @@ class ExpenseSplitter:
 
         if any(p not in self.balances for p in participants):
             print("Participant not found!")
-            return
 
         share = amount / len(participants)
 
