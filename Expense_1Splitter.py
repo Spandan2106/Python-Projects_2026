@@ -11,7 +11,6 @@ class ExpenseSplitter:
         if amount <= 0 or not participants:
             print("Invalid expense!")
             return
-
         if paid_by not in self.balances:
             print("Payer not found!")
             return
