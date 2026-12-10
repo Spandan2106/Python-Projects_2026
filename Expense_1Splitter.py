@@ -70,7 +70,6 @@ while True:
     print("3. Show Balances")
     print("4. Settle Expenses")
     print("5. Exit")
-
     choice = input("Enter choice: ")
     if choice == "1":
         splitter.add_person(input("Name: "))
