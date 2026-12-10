@@ -18,3 +18,4 @@ class ExpenseSplitter:
     def show_balances(self):
         for person, balance in self.balances.items():
             print(person, ":", round(balance, 2))
+
