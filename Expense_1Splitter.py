@@ -10,3 +10,4 @@ class ExpenseSplitter:
 
         self.balances[paid_by] += amount
 
+        for person in participants:
