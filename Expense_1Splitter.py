@@ -30,3 +30,4 @@ class ExpenseSplitter:
             elif balance < -0.001:
                 debtors.append([person, -balance])
 
+        print("\nSuggested Settlements:")
