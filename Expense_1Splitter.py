@@ -33,4 +33,5 @@ class ExpenseSplitter:
         print("\nSuggested Settlements:")
     print("3. Show Balances")
     print("4. Settle Expenses")
+    print("5. Exit")
 
