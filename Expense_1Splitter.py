@@ -17,7 +17,6 @@ class ExpenseSplitter:
 
         if any(p not in self.balances for p in participants):
 
-
         i = 0
         j = 0
 
