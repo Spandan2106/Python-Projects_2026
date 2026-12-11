@@ -17,7 +17,6 @@ class MetricsAggregator:
         average = sum(values) / len(values)
         print("Average:", round(average, 2))
     def display_all(self):
-        except ValueError:
             print("Enter a valid number!")
     elif choice == "2":
         metrics.summary(input("Metric Name: "))
