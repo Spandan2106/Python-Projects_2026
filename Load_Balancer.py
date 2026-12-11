@@ -18,7 +18,6 @@ class LoadBalancer:
         if not self.servers:
             print("No servers available!")
                 if server.active_requests > 0:
-    print("3. Toggle Server Health")
     print("4. Display Servers")
     print("5. Exit")
     choice = input("Choice: ")
