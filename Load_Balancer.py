@@ -49,4 +49,3 @@ class LoadBalancer:
         name = input("Server Name: ")
         for server in lb.servers:
             if server.name == name:
-                server.healthy = not server.healthy
