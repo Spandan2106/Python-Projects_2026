@@ -17,6 +17,5 @@ class Logger:
         self.log("ERROR", message)
     def display_logs(self):
         for entry in self.logs:
-        logger.display_logs()
     elif choice == "5":
         break
