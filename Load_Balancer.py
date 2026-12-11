@@ -38,7 +38,6 @@ class LoadBalancer:
                 if server.active_requests > 0:
                     server.active_requests -= 1
                     print("Request completed!")
-                return
         print("Server not found!")
     def display(self):
         for server in self.servers:
