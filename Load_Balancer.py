@@ -18,7 +18,6 @@ class LoadBalancer:
         if not self.servers:
             print("No servers available!")
             return
-                self.pointer + 1
             ) % len(self.servers)
             if server.can_accept():
                 server.active_requests += 1
