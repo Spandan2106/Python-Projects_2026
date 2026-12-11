@@ -17,7 +17,6 @@ class MetricsAggregator:
         average = sum(values) / len(values)
         print("Average:", round(average, 2))
     def display_all(self):
-    print("3. Display All")
     print("4. Exit")
     choice = input("Choice: ")
     if choice == "1":
