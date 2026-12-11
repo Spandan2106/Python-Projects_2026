@@ -18,7 +18,6 @@ class LoadBalancer:
         if not self.servers:
             print("No servers available!")
                 if server.active_requests > 0:
-    elif choice == "2":
         lb.complete_request(input("Server Name: "))
     elif choice == "3":
         name = input("Server Name: ")
