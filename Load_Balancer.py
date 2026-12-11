@@ -1,3 +1,4 @@
+                    server.active_requests -= 1
         print("Server not found!")
             print(
                 break
