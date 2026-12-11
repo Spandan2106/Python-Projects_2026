@@ -17,7 +17,6 @@ class Logger:
         self.log("ERROR", message)
     def display_logs(self):
         for entry in self.logs:
-            print(entry)
 while True:
     print("2. WARNING")
     print("3. ERROR")
