@@ -12,4 +12,3 @@ class MetricsAggregator:
             return
         print("\nMetric:", name)
         print("Count:", len(values))
-        print("Minimum:", min(values))
