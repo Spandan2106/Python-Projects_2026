@@ -53,4 +53,3 @@ class LoadBalancer:
                 print("Health:", server.healthy)
                 break
         else:
-            print("Server not found!")
