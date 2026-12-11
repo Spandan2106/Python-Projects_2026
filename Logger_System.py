@@ -17,7 +17,6 @@ class Logger:
         self.log("ERROR", message)
     def display_logs(self):
         for entry in self.logs:
-            logger.warning(message)
         else:
             logger.error(message)
     elif choice == "4":
