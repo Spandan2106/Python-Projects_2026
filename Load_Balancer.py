@@ -18,7 +18,6 @@ class LoadBalancer:
         if not self.servers:
             print("No servers available!")
             return
-    def complete_request(self, name):
         for server in self.servers:
                 if server.active_requests > 0:
                     server.active_requests -= 1
