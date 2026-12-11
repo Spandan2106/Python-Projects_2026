@@ -10,4 +10,3 @@ class MetricsAggregator:
         if not values:
             print("No metrics found!")
             return
-        print("\nMetric:", name)
