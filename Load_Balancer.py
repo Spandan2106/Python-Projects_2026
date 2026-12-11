@@ -48,4 +48,3 @@ class LoadBalancer:
     elif choice == "3":
         name = input("Server Name: ")
         for server in lb.servers:
-            if server.name == name:
