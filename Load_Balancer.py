@@ -17,7 +17,6 @@ class LoadBalancer:
     def route_request(self, request_id):
         if not self.servers:
             print("No servers available!")
-            return
                 if server.active_requests > 0:
                     server.active_requests -= 1
     print("2. Complete Request")
