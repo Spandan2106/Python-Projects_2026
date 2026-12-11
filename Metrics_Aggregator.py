@@ -17,7 +17,6 @@ class MetricsAggregator:
         average = sum(values) / len(values)
         print("Average:", round(average, 2))
     def display_all(self):
-                name,
                 "Count:", len(values),
                 "Average:", round(average, 2)
             )
