@@ -38,7 +38,6 @@ class LoadBalancer:
                 if server.active_requests > 0:
                     server.active_requests -= 1
                     print("Request completed!")
-            print(
                 server.name,
                 "Active:", server.active_requests,
                 "Capacity:", server.capacity,
