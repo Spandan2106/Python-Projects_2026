@@ -1,3 +1,4 @@
+        print("Server not found!")
             print(
                 break
         else:
