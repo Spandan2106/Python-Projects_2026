@@ -15,4 +15,3 @@ class MetricsAggregator:
         print("Minimum:", min(values))
         print("Maximum:", max(values))
         average = sum(values) / len(values)
-    def display_all(self):
