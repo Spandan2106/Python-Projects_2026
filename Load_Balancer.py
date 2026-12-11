@@ -38,7 +38,6 @@ class LoadBalancer:
                 if server.active_requests > 0:
                     server.active_requests -= 1
                     print("Request completed!")
-lb = LoadBalancer()
 lb.add_server(Server("Server-A", 2))
 lb.add_server(Server("Server-B", 2))
 lb.add_server(Server("Server-C", 2))
