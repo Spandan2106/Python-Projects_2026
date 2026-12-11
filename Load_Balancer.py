@@ -52,4 +52,3 @@ class LoadBalancer:
                 server.healthy = not server.healthy
                 print("Health:", server.healthy)
                 break
-        else:
