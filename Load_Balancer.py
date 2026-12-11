@@ -57,4 +57,3 @@ class LoadBalancer:
     elif choice == "4":
         lb.display()
     elif choice == "5":
-        break
