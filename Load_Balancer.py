@@ -37,7 +37,6 @@ class LoadBalancer:
         for server in self.servers:
                 if server.active_requests > 0:
                     server.active_requests -= 1
-while True:
     print("\n1. Route Request")
     print("2. Complete Request")
     print("3. Toggle Server Health")
