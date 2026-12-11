@@ -17,7 +17,6 @@ class Logger:
         self.log("ERROR", message)
     def display_logs(self):
         for entry in self.logs:
-        message = input("Enter message: ")
         if choice == "1":
             logger.info(message)
         elif choice == "2":
