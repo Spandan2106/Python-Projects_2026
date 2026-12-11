@@ -17,5 +17,4 @@ class MetricsAggregator:
         average = sum(values) / len(values)
     def display_all(self):
         metrics.summary(input("Metric Name: "))
-    elif choice == "4":
         break
