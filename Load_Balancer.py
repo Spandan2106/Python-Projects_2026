@@ -37,7 +37,6 @@ class LoadBalancer:
         for server in self.servers:
                 if server.active_requests > 0:
                     server.active_requests -= 1
-lb.add_server(Server("Server-B", 2))
 lb.add_server(Server("Server-C", 2))
 while True:
     print("\n1. Route Request")
