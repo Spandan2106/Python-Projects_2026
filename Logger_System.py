@@ -19,7 +19,6 @@ class Logger:
         for entry in self.logs:
             print(entry)
 while True:
-    print("\n1. INFO")
     print("2. WARNING")
     print("3. ERROR")
     print("4. Display Logs")
