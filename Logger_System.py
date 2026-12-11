@@ -16,6 +16,7 @@ class Logger:
     def error(self, message):
         self.log("ERROR", message)
     def display_logs(self):
+        for entry in self.logs:
             print(entry)
 logger = Logger()
 while True:
