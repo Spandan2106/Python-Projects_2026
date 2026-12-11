@@ -18,7 +18,6 @@ class LoadBalancer:
         if not self.servers:
             print("No servers available!")
                 if server.active_requests > 0:
-    choice = input("Choice: ")
     if choice == "1":
         lb.route_request(input("Request ID: "))
     elif choice == "2":
