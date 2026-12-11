@@ -47,4 +47,3 @@ class LoadBalancer:
         lb.complete_request(input("Server Name: "))
     elif choice == "3":
         name = input("Server Name: ")
-        for server in lb.servers:
