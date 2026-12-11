@@ -18,7 +18,6 @@ class LoadBalancer:
         if not self.servers:
             print("No servers available!")
             return
-            server = self.servers[self.pointer]
             self.pointer = (
                 self.pointer + 1
             ) % len(self.servers)
