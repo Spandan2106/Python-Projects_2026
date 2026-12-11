@@ -8,7 +8,6 @@ class Logger:
     def log(self, level, message):
         entry = level + ": " + message
         self.logs.append(entry)
-        print(entry)
     def info(self, message):
         self.log("INFO", message)
     def warning(self, message):
