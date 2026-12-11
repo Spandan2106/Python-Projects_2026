@@ -50,4 +50,3 @@ class LoadBalancer:
         for server in lb.servers:
             if server.name == name:
                 server.healthy = not server.healthy
-                print("Health:", server.healthy)
