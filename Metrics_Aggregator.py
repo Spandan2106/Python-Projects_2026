@@ -1,3 +1,4 @@
+            print("No metrics found!")
             return
         print("\nMetric:", name)
         print("Count:", len(values))
