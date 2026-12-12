@@ -16,3 +16,4 @@
                 name,
                 "Count:", len(values),
                 "Average:", round(average, 2)
+            )
