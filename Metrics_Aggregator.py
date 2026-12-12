@@ -35,3 +35,4 @@ while True:
         metrics.summary(input("Metric Name: "))
 
     elif choice == "3":
+        metrics.display_all()
