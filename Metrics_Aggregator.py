@@ -18,3 +18,4 @@
                 "Average:", round(average, 2)
             )
 metrics = MetricsAggregator()
+while True:
