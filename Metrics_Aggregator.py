@@ -1,3 +1,4 @@
+    def summary(self, name):
         values = self.metrics.get(name, [])
         if not values:
             print("No metrics found!")
