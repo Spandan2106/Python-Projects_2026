@@ -17,3 +17,4 @@
                 "Count:", len(values),
                 "Average:", round(average, 2)
             )
+metrics = MetricsAggregator()
