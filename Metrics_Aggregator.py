@@ -14,3 +14,4 @@
             average = sum(values) / len(values)
             print(
                 name,
+                "Count:", len(values),
