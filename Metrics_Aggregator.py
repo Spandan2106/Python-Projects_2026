@@ -29,3 +29,4 @@ while True:
         try:
             value = float(input("Value: "))
             metrics.record(name, value)
+        except ValueError:
