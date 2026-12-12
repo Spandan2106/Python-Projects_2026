@@ -30,3 +30,4 @@ while True:
             value = float(input("Value: "))
             metrics.record(name, value)
         except ValueError:
+            print("Enter a valid number!")
