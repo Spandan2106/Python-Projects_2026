@@ -28,3 +28,4 @@ while True:
         name = input("Metric Name: ")
         try:
             value = float(input("Value: "))
+            metrics.record(name, value)
