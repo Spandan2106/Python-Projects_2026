@@ -24,3 +24,4 @@ while True:
     print("3. Display All")
     print("4. Exit")
     choice = input("Choice: ")
+    if choice == "1":
