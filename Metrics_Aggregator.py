@@ -20,3 +20,4 @@
 metrics = MetricsAggregator()
 while True:
     print("\n1. Record Metric")
+    print("2. Show Summary")
