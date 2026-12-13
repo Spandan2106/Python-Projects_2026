@@ -17,7 +17,6 @@ food = (
 score = 0
 high_score = 0
             if event.key == pygame.K_ESCAPE:
-                paused = not paused
             # Restart game
             if game_over and event.key == pygame.K_r:
                 snake = [(300, 200), (280, 200), (260, 200)]
