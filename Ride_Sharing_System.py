@@ -17,7 +17,6 @@ class RideSharingSystem:
     def register_driver(self, driver_id, name):
         if driver_id in self.drivers:
             print("Driver already registered!")
-        print("Ride ID:", ride.ride_id)
         print("Driver:", driver.name)
 
     def complete_ride(self, ride_id):
