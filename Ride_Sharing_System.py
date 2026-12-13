@@ -13,4 +13,3 @@ class RideSharingSystem:
     def __init__(self):
         self.drivers = {}
         self.rides = {}
-        self.ride_counter = 0
