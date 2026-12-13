@@ -15,7 +15,6 @@ food = (
     random.randrange(0, HEIGHT, CELL)
 )
 score = 0
-high_score = 0
             if event.key == pygame.K_ESCAPE:
                     direction = (-CELL, 0)
                 elif event.key in (pygame.K_RIGHT, pygame.K_d) and direction != (-CELL, 0):
