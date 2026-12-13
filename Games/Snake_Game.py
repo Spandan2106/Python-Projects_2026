@@ -17,7 +17,6 @@ food = (
 score = 0
             if event.key == pygame.K_ESCAPE:
             food = create_food()
-            or head in snake[1:]
         ):
             high_score = max(score, high_score)
             game_over = True
