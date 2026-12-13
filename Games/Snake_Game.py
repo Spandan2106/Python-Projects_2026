@@ -16,7 +16,6 @@ food = (
 )
 score = 0
             if event.key == pygame.K_ESCAPE:
-            if score % 50 == 0:
                 speed += 2
             food = create_food()
         else:
