@@ -3,6 +3,7 @@
     def request_ride(self, passenger):
         driver = next(
             (d for d in self.drivers.values() if d.available),
+while True:
     print("\n1. Register Driver")
     print("2. Request Ride")
     print("3. Complete Ride")
