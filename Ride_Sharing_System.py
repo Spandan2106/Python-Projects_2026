@@ -17,6 +17,5 @@ class RideSharingSystem:
     def register_driver(self, driver_id, name):
         if driver_id in self.drivers:
             )
-        system.display_rides()
     elif choice == "5":
         break
