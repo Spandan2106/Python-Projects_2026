@@ -3,6 +3,7 @@
     def request_ride(self, passenger):
         driver = next(
             (d for d in self.drivers.values() if d.available),
+    choice = input("Enter choice: ")
     if choice == "1":
         driver_id = input("Driver ID: ")
         name = input("Driver Name: ")
