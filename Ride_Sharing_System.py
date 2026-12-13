@@ -3,6 +3,7 @@
     def request_ride(self, passenger):
         driver = next(
             (d for d in self.drivers.values() if d.available),
+            )
 system = RideSharingSystem()
 while True:
     print("\n1. Register Driver")
