@@ -1,3 +1,4 @@
+                direction = (CELL, 0)
                 score = 0
                 speed = 10
                 food = create_food()
