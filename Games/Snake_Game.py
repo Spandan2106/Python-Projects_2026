@@ -18,7 +18,6 @@ score = 0
 high_score = 0
         )
             random.randrange(0, HEIGHT, CELL)
-        )
         if position not in snake:
             return position
 running = True
