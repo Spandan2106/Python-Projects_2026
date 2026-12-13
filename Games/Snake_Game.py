@@ -17,7 +17,6 @@ food = (
 score = 0
 high_score = 0
             if event.key == pygame.K_ESCAPE:
-                elif event.key in (pygame.K_DOWN, pygame.K_s) and direction != (0, -CELL):
                     direction = (0, CELL)
                 elif event.key in (pygame.K_LEFT, pygame.K_a) and direction != (CELL, 0):
                     direction = (-CELL, 0)
