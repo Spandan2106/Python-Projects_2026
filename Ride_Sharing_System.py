@@ -1,3 +1,23 @@
+class Driver:
+    def __init__(self, driver_id, name):
+        self.driver_id = driver_id
+        self.name = name
+        self.available = True
+class Ride:
+    def __init__(self, ride_id, passenger, driver):
+        self.ride_id = ride_id
+        self.passenger = passenger
+        self.driver = driver
+        self.status = "Assigned"
+class RideSharingSystem:
+    def __init__(self):
+        self.drivers = {}
+        self.rides = {}
+        self.ride_counter = 0
+    def register_driver(self, driver_id, name):
+        if driver_id in self.drivers:
+            print("Driver already registered!")
+            return
         self.drivers[driver_id] = Driver(driver_id, name)
         print("Driver registered!")
     def request_ride(self, passenger):
