@@ -1,6 +1,0 @@
-class Driver:
-    def __init__(self, driver_id, name):
-        self.driver_id = driver_id
-        self.name = name
-        self.available = True
-class Ride:
