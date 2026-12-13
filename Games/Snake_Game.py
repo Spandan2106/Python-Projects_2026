@@ -17,8 +17,6 @@ food = (
 score = 0
             if event.key == pygame.K_ESCAPE:
                     direction = (-CELL, 0)
-        )
-        snake.insert(0, head)
         # Check food collision
         if head == food:
             score += 10
