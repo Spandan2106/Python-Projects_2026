@@ -3,6 +3,18 @@
     def request_ride(self, passenger):
         driver = next(
             (d for d in self.drivers.values() if d.available),
+            None
+        )
+        if driver is None:
+            print("No drivers available!")
+            return
+        self.ride_counter += 1
+        ride = Ride(
+            self.ride_counter,
+            passenger,
+            driver
+        )
+        self.rides[self.ride_counter] = ride
         driver.available = False
         print("Ride assigned!")
         print("Ride ID:", ride.ride_id)
