@@ -1,3 +1,4 @@
+            random.randrange(0, HEIGHT, CELL)
         )
         if position not in snake:
             return position
