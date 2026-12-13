@@ -17,7 +17,6 @@ food = (
 score = 0
 high_score = 0
         )
-        if position not in snake:
             return position
 running = True
 while running:
