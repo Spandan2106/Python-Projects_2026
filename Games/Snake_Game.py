@@ -1,3 +1,4 @@
+                speed = 10
                 food = create_food()
                 game_over = False
                 paused = False
