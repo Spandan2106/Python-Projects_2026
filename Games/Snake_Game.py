@@ -1,3 +1,14 @@
+import pygame
+import random
+pygame.init()
+WIDTH = 600
+HEIGHT = 400
+CELL = 20
+screen = pygame.display.set_mode((WIDTH, HEIGHT))
+pygame.display.set_caption("Snake Game")
+clock = pygame.time.Clock()
+font = pygame.font.SysFont("Arial", 25)
+snake = [(300, 200), (280, 200), (260, 200)]
 direction = (CELL, 0)
 food = (
     random.randrange(0, WIDTH, CELL),
