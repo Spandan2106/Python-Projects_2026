@@ -1,3 +1,4 @@
+        )
         screen.blit(message, (150, 180))
     # Pause message
     elif paused:
