@@ -18,7 +18,6 @@ class SlidingWindowRateLimiter:
             return False, f"Rate limit exceeded. Try again later."
 if __name__ == "__main__":
     limiter = SlidingWindowRateLimiter(limit=3, window_size_seconds=5)
-    client = "user_abc"
     print(f"--- Simulating request bursts for '{client}' ---")
     for i in range(1, 6):
         allowed, msg = limiter.allow_request(client)
