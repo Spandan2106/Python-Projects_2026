@@ -1,3 +1,4 @@
+        message = font.render(
             "PAUSED - Press SPACE", True, (255, 255, 0)
         )
         screen.blit(message, (150, 180))
