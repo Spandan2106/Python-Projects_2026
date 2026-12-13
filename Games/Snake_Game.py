@@ -1,3 +1,4 @@
+            if event.key == pygame.K_ESCAPE:
                 running = False
             # Pause and resume
             if event.key == pygame.K_SPACE and not game_over:
