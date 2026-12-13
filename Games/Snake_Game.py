@@ -17,7 +17,6 @@ food = (
 score = 0
 high_score = 0
     )
-    # Pause message
     elif paused:
         message = font.render(
             "PAUSED - Press SPACE", True, (255, 255, 0)
