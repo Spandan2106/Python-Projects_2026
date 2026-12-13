@@ -18,7 +18,6 @@ class RideSharingSystem:
         if driver_id in self.drivers:
             print("Driver already registered!")
             return
-        print("Driver registered!")
     def request_ride(self, passenger):
         driver = next(
             (d for d in self.drivers.values() if d.available),
