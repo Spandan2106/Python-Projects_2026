@@ -1,3 +1,4 @@
+    )
     screen.blit(high_text, (400, 10))
     # Game over message
     if game_over:
