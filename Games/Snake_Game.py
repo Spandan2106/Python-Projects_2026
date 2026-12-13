@@ -1,3 +1,4 @@
+            or head[1] < 0 or head[1] >= HEIGHT
             or head in snake[1:]
         ):
             high_score = max(score, high_score)
