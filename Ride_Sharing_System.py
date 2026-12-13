@@ -3,6 +3,8 @@
     def request_ride(self, passenger):
         driver = next(
             (d for d in self.drivers.values() if d.available),
+        print("Driver:", driver.name)
+
     def complete_ride(self, ride_id):
         ride = self.rides.get(ride_id)
         if ride is None:
