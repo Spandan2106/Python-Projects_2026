@@ -1,3 +1,4 @@
+        # Check food collision
         if head == food:
             score += 10
             # Increase speed every 50 points
