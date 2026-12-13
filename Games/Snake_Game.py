@@ -1,3 +1,4 @@
+        else:
             snake.pop()
         # Check wall and self collision
         if (
