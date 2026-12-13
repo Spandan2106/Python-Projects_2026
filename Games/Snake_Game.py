@@ -1,3 +1,4 @@
+                    direction = (CELL, 0)
     # Game movement and logic
     if not game_over and not paused:
         # Calculate new head position
