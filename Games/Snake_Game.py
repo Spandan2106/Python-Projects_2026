@@ -1,3 +1,4 @@
+        )
     # Draw food
     pygame.draw.rect(
         screen, (255, 0, 0),
