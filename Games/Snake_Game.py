@@ -17,7 +17,6 @@ food = (
 score = 0
 high_score = 0
 speed = 10
-        screen, (255, 0, 0),
         (food[0], food[1], CELL, CELL)
     )
     # Display score
