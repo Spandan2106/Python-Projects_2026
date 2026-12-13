@@ -10,4 +10,3 @@ class Ride:
         self.driver = driver
         self.status = "Assigned"
 class RideSharingSystem:
-    def __init__(self):
