@@ -1,3 +1,4 @@
+        if head == food:
             score += 10
             # Increase speed every 50 points
             if score % 50 == 0:
