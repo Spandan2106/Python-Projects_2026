@@ -17,7 +17,6 @@ food = (
 score = 0
 high_score = 0
             if event.key == pygame.K_ESCAPE:
-                game_over = False
                 paused = False
             # Snake direction
             if not game_over and not paused:
