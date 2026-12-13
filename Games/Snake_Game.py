@@ -1,3 +1,4 @@
+    for part in snake:
         pygame.draw.rect(
             screen, (0, 100, 255),
             (part[0], part[1], CELL, CELL)
