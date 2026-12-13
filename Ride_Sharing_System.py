@@ -9,4 +9,3 @@ class Ride:
         self.passenger = passenger
         self.driver = driver
         self.status = "Assigned"
-class RideSharingSystem:
