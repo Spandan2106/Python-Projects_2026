@@ -17,7 +17,6 @@ food = (
 score = 0
 high_score = 0
         )
-            return position
 while running:
     # Event handling
     for event in pygame.event.get():
