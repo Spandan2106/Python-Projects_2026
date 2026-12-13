@@ -17,7 +17,6 @@ food = (
 score = 0
             if event.key == pygame.K_ESCAPE:
             food = create_food()
-            head[0] < 0 or head[0] >= WIDTH
             or head[1] < 0 or head[1] >= HEIGHT
             or head in snake[1:]
         ):
