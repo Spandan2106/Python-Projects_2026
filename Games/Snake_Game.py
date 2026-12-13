@@ -17,7 +17,6 @@ food = (
 score = 0
 high_score = 0
         )
-    while True:
         position = (
             random.randrange(0, WIDTH, CELL),
             random.randrange(0, HEIGHT, CELL)
