@@ -17,7 +17,6 @@ class RideSharingSystem:
     def register_driver(self, driver_id, name):
         if driver_id in self.drivers:
             )
-        driver_id = input("Driver ID: ")
         name = input("Driver Name: ")
         system.register_driver(driver_id, name)
     elif choice == "2":
