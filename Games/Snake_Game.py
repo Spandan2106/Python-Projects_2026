@@ -1,3 +1,4 @@
+            game_over = True
     # Draw game
     draw_game()
     # Control game speed
