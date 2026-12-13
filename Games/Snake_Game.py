@@ -1,3 +1,4 @@
+        # Calculate new head position
         head = (
             snake[0][0] + direction[0],
             snake[0][1] + direction[1]
