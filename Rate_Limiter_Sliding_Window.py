@@ -17,5 +17,4 @@ class SlidingWindowRateLimiter:
         else:
             return False, f"Rate limit exceeded. Try again later."
 if __name__ == "__main__":
-    allowed, msg = limiter.allow_request(client)
     print(f"Request after waiting: {msg}")
