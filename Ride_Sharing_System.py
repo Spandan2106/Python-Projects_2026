@@ -17,7 +17,6 @@ class RideSharingSystem:
     def register_driver(self, driver_id, name):
         if driver_id in self.drivers:
             )
-    elif choice == "2":
         passenger = input("Passenger Name: ")
         system.request_ride(passenger)
     elif choice == "3":
