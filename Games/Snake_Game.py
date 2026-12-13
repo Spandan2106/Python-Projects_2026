@@ -1,3 +1,4 @@
+score = 0
 high_score = 0
 speed = 10
 game_over = False
