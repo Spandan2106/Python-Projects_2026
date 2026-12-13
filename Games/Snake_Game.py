@@ -1,3 +1,4 @@
+            # Pause and resume
             if event.key == pygame.K_SPACE and not game_over:
                 paused = not paused
             # Restart game
