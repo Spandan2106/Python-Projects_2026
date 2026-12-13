@@ -1,3 +1,4 @@
+            (part[0], part[1], CELL, CELL)
         )
     # Draw food
     pygame.draw.rect(
