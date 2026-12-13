@@ -17,7 +17,6 @@ food = (
 score = 0
 high_score = 0
             if event.key == pygame.K_ESCAPE:
-                speed = 10
                 food = create_food()
                 game_over = False
                 paused = False
