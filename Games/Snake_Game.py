@@ -1,3 +1,4 @@
+            return position
 running = True
 while running:
     # Event handling
