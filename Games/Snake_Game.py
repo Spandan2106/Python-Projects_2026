@@ -17,7 +17,6 @@ food = (
 score = 0
 high_score = 0
         )
-    for event in pygame.event.get():
         if event.type == pygame.QUIT:
             running = False
         if event.type == pygame.KEYDOWN:
