@@ -1,3 +1,4 @@
+        position = (
             random.randrange(0, WIDTH, CELL),
             random.randrange(0, HEIGHT, CELL)
         )
