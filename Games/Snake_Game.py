@@ -17,7 +17,6 @@ food = (
 score = 0
 high_score = 0
 speed = 10
-    text = font.render(f"Score: {score}", True, (255, 255, 255))
     screen.blit(text, (10, 10))
     # Display high score
     high_text = font.render(
