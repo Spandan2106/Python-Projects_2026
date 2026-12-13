@@ -1,3 +1,4 @@
+        f"High Score: {high_score}", True, (255, 255, 255)
     )
     screen.blit(high_text, (400, 10))
     # Game over message
