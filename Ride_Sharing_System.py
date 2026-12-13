@@ -17,7 +17,6 @@ class RideSharingSystem:
     def register_driver(self, driver_id, name):
         if driver_id in self.drivers:
             print("Driver already registered!")
-        ride = self.rides.get(ride_id)
         if ride is None:
             print("Ride not found!")
             return
