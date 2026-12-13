@@ -1,3 +1,4 @@
+def create_food():
     while True:
         position = (
             random.randrange(0, WIDTH, CELL),
