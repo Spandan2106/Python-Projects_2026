@@ -17,7 +17,6 @@ class RideSharingSystem:
     def register_driver(self, driver_id, name):
         if driver_id in self.drivers:
             )
-    print("5. Exit")
     choice = input("Enter choice: ")
     if choice == "1":
         driver_id = input("Driver ID: ")
