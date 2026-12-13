@@ -1,3 +1,4 @@
+        snake.insert(0, head)
         # Check food collision
         if head == food:
             score += 10
