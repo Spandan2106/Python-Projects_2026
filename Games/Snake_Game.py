@@ -17,7 +17,6 @@ food = (
 score = 0
             if event.key == pygame.K_ESCAPE:
             food = create_food()
-    draw_game()
     # Control game speed
     clock.tick(speed)
 pygame.quit()
