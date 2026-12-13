@@ -1,3 +1,4 @@
+                game_over = False
                 paused = False
             # Snake direction
             if not game_over and not paused:
