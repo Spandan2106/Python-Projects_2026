@@ -7,5 +7,4 @@ class Ride:
     def __init__(self, ride_id, passenger, driver):
         self.ride_id = ride_id
         self.passenger = passenger
-        self.driver = driver
         self.status = "Assigned"
