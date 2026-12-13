@@ -1,3 +1,4 @@
+        screen, (255, 0, 0),
         (food[0], food[1], CELL, CELL)
     )
     # Display score
