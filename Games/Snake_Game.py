@@ -17,7 +17,6 @@ food = (
 score = 0
 high_score = 0
     )
-        screen.blit(message, (150, 180))
     # Pause message
     elif paused:
         message = font.render(
