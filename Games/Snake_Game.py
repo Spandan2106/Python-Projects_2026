@@ -1,3 +1,4 @@
+                speed += 2
             food = create_food()
         else:
             snake.pop()
