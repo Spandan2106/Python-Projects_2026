@@ -3,6 +3,7 @@
     def request_ride(self, passenger):
         driver = next(
             (d for d in self.drivers.values() if d.available),
+        system.request_ride(passenger)
     elif choice == "3":
         ride_id = int(input("Ride ID: "))
         system.complete_ride(ride_id)
