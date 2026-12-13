@@ -3,6 +3,7 @@
     def request_ride(self, passenger):
         driver = next(
             (d for d in self.drivers.values() if d.available),
+        ride = self.rides.get(ride_id)
         if ride is None:
             print("Ride not found!")
             return
