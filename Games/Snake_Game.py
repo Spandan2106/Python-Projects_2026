@@ -1,3 +1,4 @@
+    # Pause message
     elif paused:
         message = font.render(
             "PAUSED - Press SPACE", True, (255, 255, 0)
