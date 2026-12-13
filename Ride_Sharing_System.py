@@ -3,6 +3,7 @@
     def request_ride(self, passenger):
         driver = next(
             (d for d in self.drivers.values() if d.available),
+        system.register_driver(driver_id, name)
     elif choice == "2":
         passenger = input("Passenger Name: ")
         system.request_ride(passenger)
