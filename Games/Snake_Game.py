@@ -1,3 +1,4 @@
+                food = create_food()
                 game_over = False
                 paused = False
             # Snake direction
