@@ -4,6 +4,7 @@
         driver = next(
             (d for d in self.drivers.values() if d.available),
     elif choice == "3":
+        ride_id = int(input("Ride ID: "))
         system.complete_ride(ride_id)
     elif choice == "4":
         system.display_rides()
