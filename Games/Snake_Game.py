@@ -1,3 +1,4 @@
+            screen, (0, 100, 255),
             (part[0], part[1], CELL, CELL)
         )
     # Draw food
