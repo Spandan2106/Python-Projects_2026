@@ -1,3 +1,4 @@
+    # Game over message
     if game_over:
         message = font.render(
             "GAME OVER - Press R", True, (255, 255, 0)
