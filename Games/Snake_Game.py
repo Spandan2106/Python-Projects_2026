@@ -1,3 +1,4 @@
+                if event.key in (pygame.K_UP, pygame.K_w) and direction != (0, CELL):
                     direction = (0, -CELL)
                 elif event.key in (pygame.K_DOWN, pygame.K_s) and direction != (0, -CELL):
                     direction = (0, CELL)
