@@ -17,7 +17,6 @@ food = (
 score = 0
 high_score = 0
             if event.key == pygame.K_ESCAPE:
-                snake = [(300, 200), (280, 200), (260, 200)]
                 direction = (CELL, 0)
                 score = 0
                 speed = 10
