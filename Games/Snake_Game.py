@@ -18,7 +18,6 @@ score = 0
             if event.key == pygame.K_ESCAPE:
             food = create_food()
         else:
-            snake.pop()
         # Check wall and self collision
         if (
             head[0] < 0 or head[0] >= WIDTH
