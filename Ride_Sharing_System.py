@@ -3,4 +3,5 @@
     def request_ride(self, passenger):
         driver = next(
             (d for d in self.drivers.values() if d.available),
+    elif choice == "5":
         break
