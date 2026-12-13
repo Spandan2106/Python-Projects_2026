@@ -18,7 +18,6 @@ score = 0
 high_score = 0
         )
 while running:
-    # Event handling
     for event in pygame.event.get():
         if event.type == pygame.QUIT:
             running = False
