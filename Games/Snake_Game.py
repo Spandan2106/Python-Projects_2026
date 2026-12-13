@@ -17,7 +17,6 @@ food = (
 score = 0
 high_score = 0
         )
-    pygame.display.update()
 def create_food():
     while True:
         position = (
