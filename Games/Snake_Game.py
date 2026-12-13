@@ -17,7 +17,6 @@ food = (
 score = 0
             if event.key == pygame.K_ESCAPE:
                     direction = (-CELL, 0)
-        # Calculate new head position
         head = (
             snake[0][0] + direction[0],
             snake[0][1] + direction[1]
