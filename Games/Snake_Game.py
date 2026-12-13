@@ -1,3 +1,4 @@
+            snake[0][1] + direction[1]
         )
         snake.insert(0, head)
         # Check food collision
