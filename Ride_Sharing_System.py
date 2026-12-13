@@ -14,4 +14,3 @@ class RideSharingSystem:
         self.drivers = {}
         self.rides = {}
         self.ride_counter = 0
-    def register_driver(self, driver_id, name):
