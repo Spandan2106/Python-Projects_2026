@@ -1,3 +1,4 @@
+            "GAME OVER - Press R", True, (255, 255, 0)
         )
         screen.blit(message, (150, 180))
     # Pause message
