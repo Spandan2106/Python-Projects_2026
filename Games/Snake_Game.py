@@ -17,7 +17,6 @@ food = (
 score = 0
 high_score = 0
 speed = 10
-        (food[0], food[1], CELL, CELL)
     )
     # Display score
     text = font.render(f"Score: {score}", True, (255, 255, 255))
