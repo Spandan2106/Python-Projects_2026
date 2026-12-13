@@ -1,3 +1,4 @@
+        )
         if position not in snake:
             return position
 running = True
