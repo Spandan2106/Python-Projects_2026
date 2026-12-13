@@ -1,3 +1,4 @@
+        ):
             high_score = max(score, high_score)
             game_over = True
     # Draw game
