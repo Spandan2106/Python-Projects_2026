@@ -1,3 +1,4 @@
+            if score % 50 == 0:
                 speed += 2
             food = create_food()
         else:
