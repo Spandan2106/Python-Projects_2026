@@ -12,4 +12,3 @@ class Ride:
 class RideSharingSystem:
     def __init__(self):
         self.drivers = {}
-        self.rides = {}
