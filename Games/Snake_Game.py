@@ -17,7 +17,6 @@ food = (
 score = 0
             if event.key == pygame.K_ESCAPE:
             food = create_food()
-            high_score = max(score, high_score)
             game_over = True
     # Draw game
     draw_game()
