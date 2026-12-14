@@ -1,5 +1,6 @@
 PADDLE_WIDTH = 15
 PADDLE_HEIGHT = 100
+            start_countdown()
         # Ball goes outside right side
         elif ball.left > WIDTH:
             left_score += 1
