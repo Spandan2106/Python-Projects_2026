@@ -17,7 +17,6 @@ GRAY = (120, 120, 120)
 # Fonts
 font = pygame.font.SysFont("Arial", 35)
 small_font = pygame.font.SysFont("Arial", 22)
-# Countdown settings
 countdown_start = 0
 COUNTDOWN_DURATION = 3000
 # Create paddles
