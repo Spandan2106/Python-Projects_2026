@@ -17,7 +17,6 @@ GRAY = (120, 120, 120)
 # Fonts
 font = pygame.font.SysFont("Arial", 35)
 right_paddle = pygame.Rect(
-    global ball_dx, ball_dy
     ball.center = (WIDTH // 2, HEIGHT // 2)
     ball_dx = random.choice([-1, 1]) * BALL_SPEED
     ball_dy = random.choice([-1, 1]) * BALL_SPEED
