@@ -17,7 +17,6 @@ GRAY = (120, 120, 120)
 # Fonts
 font = pygame.font.SysFont("Arial", 35)
 small_font = pygame.font.SysFont("Arial", 22)
-    HEIGHT // 2 - PADDLE_HEIGHT // 2,
     PADDLE_WIDTH,
     PADDLE_HEIGHT
 )
