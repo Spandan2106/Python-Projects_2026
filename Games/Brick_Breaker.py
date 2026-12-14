@@ -17,7 +17,6 @@ RED = (255, 70, 70)
 GREEN = (50, 220, 100)
 YELLOW = (255, 220, 50)
 PURPLE = (170, 80, 220)
-        ball_dy = ball_dy / current_speed * target_speed
 # Reset ball position
 def reset_ball():
     global ball_dx, ball_dy
