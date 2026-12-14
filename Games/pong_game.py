@@ -17,7 +17,6 @@ GRAY = (120, 120, 120)
 # Fonts
 font = pygame.font.SysFont("Arial", 35)
 right_paddle = pygame.Rect(
-    reset_ball()
     countdown_start = pygame.time.get_ticks()
     game_state = "countdown"
 def reset_game():
