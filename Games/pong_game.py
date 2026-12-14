@@ -17,7 +17,6 @@ GRAY = (120, 120, 120)
 # Fonts
 font = pygame.font.SysFont("Arial", 35)
 small_font = pygame.font.SysFont("Arial", 22)
-# Create paddles
 left_paddle = pygame.Rect(
     30,
     HEIGHT // 2 - PADDLE_HEIGHT // 2,
