@@ -17,7 +17,6 @@ GRAY = (120, 120, 120)
 # Fonts
 font = pygame.font.SysFont("Arial", 35)
 small_font = pygame.font.SysFont("Arial", 22)
-PADDLE_HEIGHT = 100
 PADDLE_SPEED = 7
 # Ball settings
 BALL_SIZE = 15
