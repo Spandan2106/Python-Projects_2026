@@ -17,8 +17,6 @@ RED = (255, 70, 70)
 GREEN = (50, 220, 100)
 YELLOW = (255, 220, 50)
 PURPLE = (170, 80, 220)
-    score = 0
-    lives = 3
     level = 1
     create_bricks()
     reset_ball()
