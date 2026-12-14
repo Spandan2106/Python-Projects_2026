@@ -17,7 +17,6 @@ GRAY = (120, 120, 120)
 # Fonts
 font = pygame.font.SysFont("Arial", 35)
 right_paddle = pygame.Rect(
-ball = pygame.Rect(
     WIDTH // 2 - BALL_SIZE // 2,
     HEIGHT // 2 - BALL_SIZE // 2,
     BALL_SIZE,
