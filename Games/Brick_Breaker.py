@@ -17,7 +17,6 @@ RED = (255, 70, 70)
 GREEN = (50, 220, 100)
 YELLOW = (255, 220, 50)
 PURPLE = (170, 80, 220)
-                    continue
             # Level 3: Diamond-like arrangement
             elif level == 3:
                 if abs(col - 4.5) > row + 1:
