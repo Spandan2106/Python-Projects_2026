@@ -1,5 +1,6 @@
 PADDLE_WIDTH = 15
 PADDLE_HEIGHT = 100
+        elif ball.left > WIDTH:
             left_score += 1
             start_countdown()
         # Check winner
