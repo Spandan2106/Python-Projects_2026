@@ -1,5 +1,6 @@
 PADDLE_WIDTH = 15
 PADDLE_HEIGHT = 100
+        if left_score >= WINNING_SCORE or right_score >= WINNING_SCORE:
             game_state = "game_over"
     # Draw everything
     draw_game()
