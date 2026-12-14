@@ -17,7 +17,6 @@ RED = (255, 70, 70)
 GREEN = (50, 220, 100)
 YELLOW = (255, 220, 50)
 PURPLE = (170, 80, 220)
-        ball_dx ** 2 + ball_dy ** 2
     )
     target_speed = get_ball_speed()
     if current_speed > 0:
