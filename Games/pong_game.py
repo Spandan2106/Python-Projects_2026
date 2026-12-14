@@ -17,7 +17,6 @@ GRAY = (120, 120, 120)
 # Fonts
 font = pygame.font.SysFont("Arial", 35)
 small_font = pygame.font.SysFont("Arial", 22)
-COUNTDOWN_DURATION = 3000
 # Create paddles
 left_paddle = pygame.Rect(
     30,
