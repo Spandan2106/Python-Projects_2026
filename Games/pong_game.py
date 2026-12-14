@@ -17,7 +17,6 @@ GRAY = (120, 120, 120)
 # Fonts
 font = pygame.font.SysFont("Arial", 35)
 right_paddle = pygame.Rect(
-    global left_score, right_score, game_state
     left_score = 0
     right_score = 0
     left_paddle.centery = HEIGHT // 2
