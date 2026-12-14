@@ -17,7 +17,6 @@ RED = (255, 70, 70)
 GREEN = (50, 220, 100)
 YELLOW = (255, 220, 50)
 PURPLE = (170, 80, 220)
-    speed = BASE_SPEED + (score // 50) * 0.5
     return min(speed, MAX_SPEED)
 # Update ball speed
 def update_ball_speed():
