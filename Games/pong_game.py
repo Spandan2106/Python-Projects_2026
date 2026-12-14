@@ -17,7 +17,6 @@ GRAY = (120, 120, 120)
 # Fonts
 font = pygame.font.SysFont("Arial", 35)
 right_paddle = pygame.Rect(
-ball_dy = BALL_SPEED
 # Scores
 left_score = 0
 right_score = 0
