@@ -17,7 +17,6 @@ RED = (255, 70, 70)
 GREEN = (50, 220, 100)
 YELLOW = (255, 220, 50)
 PURPLE = (170, 80, 220)
-def update_ball_speed():
     global ball_dx, ball_dy
     current_speed = math.sqrt(
         ball_dx ** 2 + ball_dy ** 2
