@@ -17,8 +17,6 @@ RED = (255, 70, 70)
 GREEN = (50, 220, 100)
 YELLOW = (255, 220, 50)
 PURPLE = (170, 80, 220)
-    create_bricks()
-    reset_ball()
     game_state = "ready"
     # high_score is intentionally not reset
 # Initialize bricks
