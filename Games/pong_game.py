@@ -17,7 +17,6 @@ GRAY = (120, 120, 120)
 # Fonts
 font = pygame.font.SysFont("Arial", 35)
 small_font = pygame.font.SysFont("Arial", 22)
-WINNING_SCORE = 5
 # Game states
 game_state = "ready"
 # Countdown settings
