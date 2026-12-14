@@ -17,7 +17,6 @@ GRAY = (120, 120, 120)
 # Fonts
 font = pygame.font.SysFont("Arial", 35)
 small_font = pygame.font.SysFont("Arial", 22)
-# Ball settings
 BALL_SIZE = 15
 BALL_SPEED = 5
 MAX_BALL_SPEED = 12
