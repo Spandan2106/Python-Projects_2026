@@ -1,3 +1,24 @@
+import pygame
+import random
+pygame.init()
+# Window settings
+WIDTH = 800
+HEIGHT = 500
+screen = pygame.display.set_mode((WIDTH, HEIGHT))
+pygame.display.set_caption("Advanced Pong Game")
+clock = pygame.time.Clock()
+# Colors
+BLACK = (15, 15, 20)
+WHITE = (255, 255, 255)
+BLUE = (40, 130, 255)
+RED = (255, 70, 70)
+YELLOW = (255, 220, 50)
+GRAY = (120, 120, 120)
+# Fonts
+font = pygame.font.SysFont("Arial", 35)
+small_font = pygame.font.SysFont("Arial", 22)
+big_font = pygame.font.SysFont("Arial", 65)
+# Paddle settings
 PADDLE_WIDTH = 15
 PADDLE_HEIGHT = 100
 PADDLE_SPEED = 7
