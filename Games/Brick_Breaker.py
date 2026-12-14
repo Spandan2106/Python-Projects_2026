@@ -17,7 +17,6 @@ RED = (255, 70, 70)
 GREEN = (50, 220, 100)
 YELLOW = (255, 220, 50)
 PURPLE = (170, 80, 220)
-# Reset ball position
 def reset_ball():
     global ball_dx, ball_dy
     ball.center = (WIDTH // 2, HEIGHT // 2)
