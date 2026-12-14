@@ -17,7 +17,6 @@ GRAY = (120, 120, 120)
 # Fonts
 font = pygame.font.SysFont("Arial", 35)
 right_paddle = pygame.Rect(
-    BALL_SIZE
 )
 # Ball velocity
 ball_dx = BALL_SPEED
