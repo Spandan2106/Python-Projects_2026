@@ -16,7 +16,6 @@ YELLOW = (255, 220, 50)
 GRAY = (120, 120, 120)
 # Fonts
 font = pygame.font.SysFont("Arial", 35)
-right_paddle = pygame.Rect(
         right_paddle.y -= PADDLE_SPEED
     if keys[pygame.K_DOWN]:
         right_paddle.y += PADDLE_SPEED
