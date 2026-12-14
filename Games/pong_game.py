@@ -1,5 +1,6 @@
 PADDLE_WIDTH = 15
 PADDLE_HEIGHT = 100
+            left_score += 1
             start_countdown()
         # Check winner
         if left_score >= WINNING_SCORE or right_score >= WINNING_SCORE:
