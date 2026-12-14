@@ -1,2 +1,3 @@
 PADDLE_WIDTH = 15
 PADDLE_HEIGHT = 100
+pygame.quit()
