@@ -17,7 +17,6 @@ GRAY = (120, 120, 120)
 # Fonts
 font = pygame.font.SysFont("Arial", 35)
 right_paddle = pygame.Rect(
-    right_score = 0
     left_paddle.centery = HEIGHT // 2
     right_paddle.centery = HEIGHT // 2
     start_countdown()
