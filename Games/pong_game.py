@@ -17,7 +17,6 @@ GRAY = (120, 120, 120)
 # Fonts
 font = pygame.font.SysFont("Arial", 35)
 small_font = pygame.font.SysFont("Arial", 22)
-BALL_SPEED = 5
 MAX_BALL_SPEED = 12
 MAX_BALL_ANGLE = 7
 # Winning score
