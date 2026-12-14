@@ -17,7 +17,6 @@ GRAY = (120, 120, 120)
 # Fonts
 font = pygame.font.SysFont("Arial", 35)
 right_paddle = pygame.Rect(
-right_score = 0
 def reset_ball():
     global ball_dx, ball_dy
     ball.center = (WIDTH // 2, HEIGHT // 2)
