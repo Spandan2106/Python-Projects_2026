@@ -271,6 +271,5 @@ while running:
              HEIGHT // 2 + 50)
         )
     elif game_state == "won":
-        text = font.render(
         screen.blit(
             text,
