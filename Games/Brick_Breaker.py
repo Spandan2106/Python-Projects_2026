@@ -18,7 +18,6 @@ GREEN = (50, 220, 100)
 YELLOW = (255, 220, 50)
 PURPLE = (170, 80, 220)
 ball = pygame.Rect(
-    WIDTH // 2,
     HEIGHT // 2,
     BALL_SIZE,
     BALL_SIZE
