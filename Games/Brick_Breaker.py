@@ -258,6 +258,5 @@ while running:
             "GAME OVER", True, RED
         )
         instruction = small_font.render(
-            "Press SPACE to restart", True, WHITE
         screen.blit(
             text,
