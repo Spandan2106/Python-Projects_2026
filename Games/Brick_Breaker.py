@@ -288,4 +288,3 @@ while running:
              HEIGHT // 2 + 50)
         )
     pygame.display.update()
-    clock.tick(60)
