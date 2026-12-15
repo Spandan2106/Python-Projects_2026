@@ -1,3 +1,23 @@
+class Product:
+    def __init__(self, product_id, name, price, quantity):
+        self.product_id = product_id
+        self.name = name
+        self.price = price
+        self.quantity = quantity
+    def display(self):
+        print(self.product_id, self.name,
+              self.price, self.quantity)
+class Inventory:
+    def __init__(self):
+        self.products = {}
+    def add_product(self, product):
+        if product.product_id in self.products:
+            print("Product already exists!")
+            return
+        self.products[product.product_id] = product
+        print("Product added!")
+    def update_stock(self, product_id, quantity):
+        if product_id not in self.products:
             print("Product not found!")
             return
         if self.products[product_id].quantity + quantity < 0:
