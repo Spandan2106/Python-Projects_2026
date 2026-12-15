@@ -281,4 +281,3 @@ while running:
             text,
             (WIDTH // 2 - text.get_width() // 2,
              HEIGHT // 2)
-        )
