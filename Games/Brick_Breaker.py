@@ -17,7 +17,6 @@ RED = (255, 70, 70)
 GREEN = (50, 220, 100)
 YELLOW = (255, 220, 50)
 PURPLE = (170, 80, 220)
-            })
 # Get ball speed based on score
 def get_ball_speed():
     speed = BASE_SPEED + (score // 50) * 0.5
