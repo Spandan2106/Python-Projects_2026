@@ -270,6 +270,5 @@ while running:
             (WIDTH // 2 - instruction.get_width() // 2,
              HEIGHT // 2 + 50)
         )
-    elif game_state == "won":
         screen.blit(
             text,
