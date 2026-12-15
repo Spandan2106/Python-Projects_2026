@@ -261,6 +261,5 @@ while running:
             "Press SPACE to restart", True, WHITE
         )
         screen.blit(
-            text,
         screen.blit(
             text,
