@@ -275,6 +275,5 @@ while running:
             "YOU WIN!", True, GREEN
         )
         instruction = small_font.render(
-            "Press SPACE to play again", True, WHITE
         screen.blit(
             text,
