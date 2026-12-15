@@ -276,6 +276,5 @@ while running:
         )
         instruction = small_font.render(
             "Press SPACE to play again", True, WHITE
-        )
         screen.blit(
             text,
