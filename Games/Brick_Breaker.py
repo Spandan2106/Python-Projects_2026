@@ -262,6 +262,5 @@ while running:
         )
         screen.blit(
             text,
-            (WIDTH // 2 - text.get_width() // 2,
         screen.blit(
             text,
