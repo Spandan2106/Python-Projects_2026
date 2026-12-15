@@ -269,6 +269,5 @@ while running:
             instruction,
             (WIDTH // 2 - instruction.get_width() // 2,
              HEIGHT // 2 + 50)
-        )
         screen.blit(
             text,
