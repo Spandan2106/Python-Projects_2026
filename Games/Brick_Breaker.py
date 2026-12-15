@@ -17,7 +17,6 @@ RED = (255, 70, 70)
 GREEN = (50, 220, 100)
 YELLOW = (255, 220, 50)
 PURPLE = (170, 80, 220)
-ball_dy = -4
 # Brick settings
 BRICK_WIDTH = 70
 BRICK_HEIGHT = 25
