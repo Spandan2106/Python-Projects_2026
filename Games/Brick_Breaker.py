@@ -17,7 +17,6 @@ RED = (255, 70, 70)
 GREEN = (50, 220, 100)
 YELLOW = (255, 220, 50)
 PURPLE = (170, 80, 220)
-            total_width = cols * (BRICK_WIDTH + BRICK_GAP) - BRICK_GAP
             start_x = (WIDTH - total_width) // 2
             x = start_x + col * (BRICK_WIDTH + BRICK_GAP)
             y = 80 + row * (BRICK_HEIGHT + BRICK_GAP)
