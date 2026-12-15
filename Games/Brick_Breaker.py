@@ -17,7 +17,6 @@ RED = (255, 70, 70)
 GREEN = (50, 220, 100)
 YELLOW = (255, 220, 50)
 PURPLE = (170, 80, 220)
-    for row in range(rows):
         for col in range(cols):
             # Level 1: Full rectangular arrangement
             if level == 1:
