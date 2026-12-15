@@ -17,7 +17,6 @@ RED = (255, 70, 70)
 GREEN = (50, 220, 100)
 YELLOW = (255, 220, 50)
 PURPLE = (170, 80, 220)
-PADDLE_SPEED = 7
 paddle = pygame.Rect(
     WIDTH // 2 - PADDLE_WIDTH // 2,
     HEIGHT - 50,
