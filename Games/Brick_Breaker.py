@@ -254,6 +254,5 @@ while running:
              HEIGHT // 2 + 45)
         )
     elif game_state == "game_over":
-        text = font.render(
         screen.blit(
             text,
