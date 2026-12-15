@@ -17,7 +17,6 @@ RED = (255, 70, 70)
 GREEN = (50, 220, 100)
 YELLOW = (255, 220, 50)
 PURPLE = (170, 80, 220)
-            y = 80 + row * (BRICK_HEIGHT + BRICK_GAP)
             brick = pygame.Rect(
                 x, y, BRICK_WIDTH, BRICK_HEIGHT
             )
