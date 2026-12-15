@@ -267,6 +267,5 @@ while running:
         )
         screen.blit(
             instruction,
-             HEIGHT // 2 + 50)
         screen.blit(
             text,
