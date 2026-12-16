@@ -8,4 +8,3 @@ for i in num:
 l = num[0:c]
 m = num[c+1:]
 print("Integer part: ", l)
-print("Decimal part: ", m)
