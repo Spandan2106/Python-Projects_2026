@@ -17,7 +17,6 @@ def get_clock_html(now: datetime) -> str:
     second_hand_color = "#F1C40F" # Yellow
     # Date and Time strings
     return f"""
-            <p style="margin: 0; font-size: 1.5em; color: gray;">{date_str}</p>
     </div>
     """
 def main():
