@@ -18,7 +18,6 @@ def get_clock_html(now: datetime) -> str:
     # Date and Time strings
     return f"""
     # Create a placeholder for the clock
-    clock_placeholder = st.empty()
     # Run the clock loop
     while True:
         html_code = get_clock_html(datetime.now())
