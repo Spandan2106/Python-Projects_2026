@@ -4,4 +4,3 @@ c = 0
 for i in num:
     if i == '.':
         break
-    c += 1
