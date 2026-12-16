@@ -17,7 +17,6 @@ class APIGateway:
         self.api_keys.add(key)
     def register_service(self, method, prefix, service):
         if key not in self.api_keys:
-                "status": 401,
                 "error": "Unauthorized"
             }
         for (registered_method, prefix), service in self.routes.items():
