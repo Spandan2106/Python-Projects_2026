@@ -17,7 +17,6 @@ def get_clock_html(now: datetime) -> str:
     second_hand_color = "#F1C40F" # Yellow
     # Date and Time strings
     return f"""
-            <circle cx="0" cy="0" r="8" fill="{hour_mark_color}" />
         </svg>
         <div style="margin-top: 20px; text-align: center;">
             <h1 style="margin: 0; font-size: 3em;">{time_str}</h1>
