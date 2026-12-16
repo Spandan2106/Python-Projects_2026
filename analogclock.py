@@ -16,7 +16,6 @@ def get_clock_html(now: datetime) -> str:
     minute_hand_color = "#3498DB" # Blue
     second_hand_color = "#F1C40F" # Yellow
     # Date and Time strings
-    date_str = now.strftime("%A, %B %d, %Y")
     return f"""
     <div style="display: flex; flex-direction: column; align-items: center; justify-content: center; font-family: sans-serif;">
         <svg width="400" height="400" viewBox="-200 -200 400 400">
