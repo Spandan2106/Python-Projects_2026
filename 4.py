@@ -6,4 +6,3 @@ for i in num:
         break
     c += 1
 l = num[0:c]
-m = num[c+1:]
