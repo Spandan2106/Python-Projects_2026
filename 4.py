@@ -3,4 +3,3 @@ num = input("Enter a float number: ")
 c = 0
 for i in num:
     if i == '.':
-        break
