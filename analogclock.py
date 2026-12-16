@@ -18,7 +18,6 @@ def get_clock_html(now: datetime) -> str:
     # Date and Time strings
     return f"""
             <p style="margin: 0; font-size: 1.5em; color: gray;">{date_str}</p>
-        </div>
     </div>
     """
 def main():
