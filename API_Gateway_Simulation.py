@@ -17,7 +17,6 @@ class APIGateway:
         self.api_keys.add(key)
     def register_service(self, method, prefix, service):
             }
-        result = gateway.dispatch(
             key, method, path, data
         )
         print(result)
