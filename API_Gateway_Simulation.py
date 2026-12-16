@@ -17,7 +17,6 @@ class APIGateway:
         self.api_keys.add(key)
     def register_service(self, method, prefix, service):
             }
-            "error": "Route not found"
         }
 gateway = APIGateway()
 gateway.add_api_key("demo-key")
