@@ -17,7 +17,6 @@ class Autocomplete:
         prefix = prefix.lower()
         for char in prefix:
             if char not in current.children:
-        return results[:10]
 autocomplete = Autocomplete()
 words = [
     "python", "pytorch", "programming",
