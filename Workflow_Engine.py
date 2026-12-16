@@ -17,7 +17,6 @@ class Workflow:
             print("Workflow is not running!")
             return
         if self.current_step >= len(self.steps):
-            self.status = "COMPLETED"
         step = self.steps[self.current_step]
         self.history.append("Completed: " + step)
         self.current_step += 1
