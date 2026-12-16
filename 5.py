@@ -6,4 +6,3 @@ def binary_to_decimal(binary):
     return decimal
 def binary_to_octal(binary):
     decimal = binary_to_decimal(binary)
-    octal = ''
