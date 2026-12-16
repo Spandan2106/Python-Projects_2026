@@ -17,7 +17,6 @@ class ExpenseSplitter:
         self.balances[paid_by] += amount
             self.balances[person] -= share
     def show_balances(self):
-        i = 0
         j = 0
         print("\nSuggested Settlements:")
         while i < len(debtors) and j < len(creditors):
