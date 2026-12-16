@@ -15,4 +15,3 @@ def binary_to_hexadecimal(binary):
     decimal = binary_to_decimal(binary)
     hexadecimal = ''
     hex_digits = '0123456789ABCDEF'
-    while decimal > 0:
