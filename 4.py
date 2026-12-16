@@ -5,4 +5,3 @@ for i in num:
     if i == '.':
         break
     c += 1
-l = num[0:c]
