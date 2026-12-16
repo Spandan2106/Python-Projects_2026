@@ -17,7 +17,6 @@ def binary_to_hexadecimal(binary):
     hex_digits = '0123456789ABCDEF'
     while decimal > 0:
         hexadecimal = hex_digits[decimal % 16] + hexadecimal
-binary_input = input("Enter a binary number: ")
 decimal_output = int(binary_input, 2)
 octal_output = oct(decimal_output)[2:]
 hexadecimal_output = hex(decimal_output)[2:].upper()
