@@ -12,4 +12,3 @@ def binary_to_octal(binary):
         decimal //= 8
     return octal
 def binary_to_hexadecimal(binary):
-    decimal = binary_to_decimal(binary)
