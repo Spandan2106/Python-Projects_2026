@@ -17,5 +17,4 @@ def binary_to_hexadecimal(binary):
     hex_digits = '0123456789ABCDEF'
     while decimal > 0:
         hexadecimal = hex_digits[decimal % 16] + hexadecimal
-print(f"Octal: {octal_output}")
 print(f"Hexadecimal: {hexadecimal_output}")
