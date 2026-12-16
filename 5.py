@@ -10,4 +10,3 @@ def binary_to_octal(binary):
     while decimal > 0:
         octal = str(decimal % 8) + octal
         decimal //= 8
-    return octal
