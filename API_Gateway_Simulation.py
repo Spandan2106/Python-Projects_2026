@@ -17,7 +17,6 @@ class APIGateway:
         self.api_keys.add(key)
     def register_service(self, method, prefix, service):
             }
-gateway.register_service(
     "POST", "/orders", Service("OrderService")
 )
 while True:
