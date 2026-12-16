@@ -7,4 +7,3 @@ def binary_to_decimal(binary):
 def binary_to_octal(binary):
     decimal = binary_to_decimal(binary)
     octal = ''
-    while decimal > 0:
