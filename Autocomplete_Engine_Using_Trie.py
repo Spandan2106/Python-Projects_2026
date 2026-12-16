@@ -17,7 +17,6 @@ class Autocomplete:
         prefix = prefix.lower()
         for char in prefix:
             if char not in current.children:
-        results = []
         def collect(node, word):
             if node.is_word:
                 results.append(word)
