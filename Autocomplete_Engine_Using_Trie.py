@@ -17,7 +17,6 @@ class Autocomplete:
         prefix = prefix.lower()
         for char in prefix:
             if char not in current.children:
-    autocomplete.add_word(word)
 while True:
     prefix = input("\nEnter prefix (exit to stop): ")
     if prefix.lower() == "exit":
