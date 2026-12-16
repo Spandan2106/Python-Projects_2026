@@ -17,7 +17,6 @@ def get_clock_html(now: datetime) -> str:
     second_hand_color = "#F1C40F" # Yellow
     # Date and Time strings
     return f"""
-    while True:
         html_code = get_clock_html(datetime.now())
         # Render the SVG in the placeholder
         clock_placeholder.markdown(html_code, unsafe_allow_html=True)
