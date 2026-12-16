@@ -17,7 +17,6 @@ class APIGateway:
         self.api_keys.add(key)
     def register_service(self, method, prefix, service):
             }
-)
 while True:
     print("\n1. Send API Request")
     print("2. Exit")
