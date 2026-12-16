@@ -17,7 +17,6 @@ class ExpenseSplitter:
         self.balances[paid_by] += amount
             self.balances[person] -= share
     def show_balances(self):
-            if balance > 0.001:
                 creditors.append([person, balance])
             elif balance < -0.001:
                 debtors.append([person, -balance])
