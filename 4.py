@@ -7,4 +7,3 @@ for i in num:
     c += 1
 l = num[0:c]
 m = num[c+1:]
-print("Integer part: ", l)
