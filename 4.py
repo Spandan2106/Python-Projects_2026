@@ -1,3 +1,2 @@
 # to take float as string then print the int and decimal part separately
 num = input("Enter a float number: ")
-c = 0
