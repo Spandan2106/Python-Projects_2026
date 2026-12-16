@@ -17,7 +17,6 @@ class APIGateway:
         self.api_keys.add(key)
     def register_service(self, method, prefix, service):
             }
-        return {
             "status": 404,
             "error": "Route not found"
         }
