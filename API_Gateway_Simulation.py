@@ -17,7 +17,6 @@ class APIGateway:
         self.api_keys.add(key)
     def register_service(self, method, prefix, service):
             }
-    print("2. Exit")
     choice = input("Choice: ")
     if choice == "1":
         key = input("API Key: ")
