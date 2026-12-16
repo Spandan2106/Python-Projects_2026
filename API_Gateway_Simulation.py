@@ -17,7 +17,6 @@ class APIGateway:
         self.api_keys.add(key)
     def register_service(self, method, prefix, service):
             }
-    "POST", "/orders", Service("OrderService")
 )
 while True:
     print("\n1. Send API Request")
