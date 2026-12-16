@@ -16,7 +16,6 @@ class ExpenseSplitter:
         share = amount / len(participants)
         self.balances[paid_by] += amount
             self.balances[person] -= share
-        print("Expense added!")
     def show_balances(self):
         for person, balance in self.balances.items():
             print(person, ":", round(balance, 2))
