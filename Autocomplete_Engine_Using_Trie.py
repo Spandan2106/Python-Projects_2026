@@ -17,7 +17,6 @@ class Autocomplete:
         prefix = prefix.lower()
         for char in prefix:
             if char not in current.children:
-    prefix = input("\nEnter prefix (exit to stop): ")
     if prefix.lower() == "exit":
         break
     print("Suggestions:", autocomplete.search(prefix))
