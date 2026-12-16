@@ -17,7 +17,6 @@ class APIGateway:
         self.api_keys.add(key)
     def register_service(self, method, prefix, service):
             }
-        }
 gateway = APIGateway()
 gateway.add_api_key("demo-key")
 gateway.register_service(
