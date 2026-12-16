@@ -17,7 +17,6 @@ def get_clock_html(now: datetime) -> str:
     second_hand_color = "#F1C40F" # Yellow
     # Date and Time strings
     return f"""
-    st.title("Analog Clock")
     # Create a placeholder for the clock
     clock_placeholder = st.empty()
     # Run the clock loop
