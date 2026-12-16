@@ -17,7 +17,6 @@ class APIGateway:
         self.api_keys.add(key)
     def register_service(self, method, prefix, service):
             }
-                and path.startswith(prefix)
             ):
                 return service.handle(method, path, data)
         return {
