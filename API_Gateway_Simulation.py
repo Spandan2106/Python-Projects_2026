@@ -16,7 +16,6 @@ class APIGateway:
     def add_api_key(self, key):
         self.api_keys.add(key)
     def register_service(self, method, prefix, service):
-        if key not in self.api_keys:
             }
         for (registered_method, prefix), service in self.routes.items():
             if (
