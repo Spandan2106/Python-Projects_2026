@@ -28,6 +28,7 @@ score = 0
 high_score = 0
 lives = 3
 level = 1
+game_started = False
 game_over = False
 paused = False
 powerup_timer = 0
@@ -48,12 +49,56 @@ def update_hud():
         font=("Arial", 13, "bold"),
     )
 
-# Status message pen
+# Status / Start Screen message pen
 msg_pen = turtle.Turtle()
 msg_pen.speed(0)
 msg_pen.color("yellow")
 msg_pen.penup()
 msg_pen.hideturtle()
+
+def show_start_screen():
+    msg_pen.clear()
+    
+    # Title
+    msg_pen.color("cyan")
+    msg_pen.setposition(0, 175)
+    msg_pen.write("SPACE INVADERS PRO", align="center", font=("Arial", 24, "bold"))
+
+    # Controls Section
+    msg_pen.color("yellow")
+    msg_pen.setposition(0, 115)
+    msg_pen.write("--- CONTROLS ---", align="center", font=("Arial", 15, "bold"))
+
+    msg_pen.color("white")
+    controls = [
+        "Move Left / Right :  Left / Right Arrow Keys",
+        "Fire Laser        :  Spacebar",
+        "Pause / Resume    :  P Key",
+        "Restart Game      :  R Key (on Game Over)"
+    ]
+    for i, line in enumerate(controls):
+        msg_pen.setposition(0, 80 - (i * 26))
+        msg_pen.write(line, align="center", font=("Arial", 12, "normal"))
+
+    # Rules Section
+    msg_pen.color("yellow")
+    msg_pen.setposition(0, -45)
+    msg_pen.write("--- HOW TO PLAY ---", align="center", font=("Arial", 15, "bold"))
+
+    msg_pen.color("white")
+    rules = [
+        "• Destroy all alien waves before they reach the bottom.",
+        "• Dodge orange enemy lasers (you have 3 lives).",
+        "• Catch green drops for 7s of Triple-Shot power!"
+    ]
+    for i, line in enumerate(rules):
+        msg_pen.setposition(0, -80 - (i * 26))
+        msg_pen.write(line, align="center", font=("Arial", 12, "normal"))
+
+    # Start Prompt
+    msg_pen.color("lime")
+    msg_pen.setposition(0, -195)
+    msg_pen.write("Press SPACE or ENTER to Start", align="center", font=("Arial", 16, "bold"))
 
 # Player setup
 player = turtle.Turtle()
@@ -63,9 +108,10 @@ player.penup()
 player.speed(0)
 player.setposition(0, -245)
 player.setheading(90)
+player.hideturtle()
 player_speed = 22
 
-# Player bullets pool (supports multiple bullets on screen for smoother performance)
+# Player bullets pool
 bullets = []
 for _ in range(6):
     b = turtle.Turtle()
@@ -131,19 +177,35 @@ def spawn_wave(wave_level):
             enemies.append(enemy)
 
 # Movement and action controls
+def start_game():
+    global game_started, last_shot_time
+    if not game_started:
+        game_started = True
+        last_shot_time = time.time()  # Prevent instant shot when pressing Space to start
+        msg_pen.clear()
+        player.showturtle()
+        spawn_wave(level)
+        update_hud()
+
+def handle_space():
+    if not game_started:
+        start_game()
+    else:
+        fire_bullet()
+
 def move_left():
-    if not paused and not game_over:
+    if game_started and not paused and not game_over:
         x = max(-260, player.xcor() - player_speed)
         player.setx(x)
 
 def move_right():
-    if not paused and not game_over:
+    if game_started and not paused and not game_over:
         x = min(260, player.xcor() + player_speed)
         player.setx(x)
 
 def fire_bullet():
     global last_shot_time
-    if paused or game_over:
+    if not game_started or paused or game_over:
         return
 
     now = time.time()
@@ -153,7 +215,6 @@ def fire_bullet():
     last_shot_time = now
 
     if powerup_timer > 0:
-        # Triple-shot when powerup is active
         offsets = [-15, 0, 15]
         fired = 0
         for b in bullets:
@@ -172,17 +233,18 @@ def fire_bullet():
 
 def toggle_pause():
     global paused
-    if game_over:
+    if not game_started or game_over:
         return
     paused = not paused
     msg_pen.clear()
     if paused:
+        msg_pen.color("yellow")
         msg_pen.setposition(0, 0)
         msg_pen.write("PAUSED (Press P to Resume)", align="center", font=("Arial", 18, "bold"))
 
 def restart_game():
     global score, lives, level, game_over, paused, enemy_speed, powerup_timer, powerup_active
-    if not game_over:
+    if not game_started or not game_over:
         return
     score = 0
     lives = 3
@@ -200,6 +262,7 @@ def restart_game():
     for eb in enemy_bullets:
         eb.hideturtle()
 
+    player.color("cyan")
     player.setposition(0, -245)
     player.showturtle()
     spawn_wave(level)
@@ -212,15 +275,15 @@ def is_collision(t1, t2, threshold=22):
 screen.listen()
 screen.onkeypress(move_left, "Left")
 screen.onkeypress(move_right, "Right")
-screen.onkeypress(fire_bullet, "space")
+screen.onkeypress(handle_space, "space")
+screen.onkeypress(start_game, "Return")
 screen.onkeypress(toggle_pause, "p")
 screen.onkeypress(toggle_pause, "P")
 screen.onkeypress(restart_game, "r")
 screen.onkeypress(restart_game, "R")
 
-# Start first wave
-spawn_wave(level)
-update_hud()
+# Show Start Screen initially
+show_start_screen()
 
 # Main 60 FPS game loop
 FPS = 60
@@ -230,14 +293,14 @@ while True:
     frame_start = time.time()
     screen.update()
 
-    if not paused and not game_over:
+    if game_started and not paused and not game_over:
         # Handle active power-up countdown
         if powerup_timer > 0:
             powerup_timer -= FRAME_TIME
             if powerup_timer <= 0:
                 player.color("cyan")
 
-        # Move enemies and check wall hit once per frame (prevents double-reversing)
+        # Move enemies and check wall hit once per frame
         hit_wall = False
         for enemy in enemies:
             enemy.setx(enemy.xcor() + enemy_speed)
@@ -306,7 +369,7 @@ while True:
             elif is_collision(powerup, player, threshold=25):
                 powerup.hideturtle()
                 powerup_active = False
-                powerup_timer = 7.0  # 7 seconds of triple-shot
+                powerup_timer = 7.0
                 player.color("lime")
 
         # Check if enemies reached bottom or collided with player
@@ -326,12 +389,14 @@ while True:
         if game_over:
             player.hideturtle()
             msg_pen.clear()
+            msg_pen.color("red")
             msg_pen.setposition(0, 10)
             msg_pen.write("GAME OVER", align="center", font=("Arial", 26, "bold"))
+            msg_pen.color("white")
             msg_pen.setposition(0, -25)
             msg_pen.write("Press 'R' to Restart", align="center", font=("Arial", 14, "normal"))
 
-    # Cap frame rate for consistent speed across all PCs
+    # Cap frame rate
     elapsed = time.time() - frame_start
     if elapsed < FRAME_TIME:
         time.sleep(FRAME_TIME - elapsed)
