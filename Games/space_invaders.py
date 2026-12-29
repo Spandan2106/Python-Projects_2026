@@ -17,7 +17,6 @@ border_pen.penup()
 border_pen.setposition(-280, -280)
 border_pen.pendown()
 border_pen.pensize(3)
-score = 0
 score_pen = turtle.Turtle()
 score_pen.speed(0)
 score_pen.color("white")
