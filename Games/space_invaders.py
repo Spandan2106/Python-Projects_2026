@@ -17,7 +17,6 @@ border_pen.penup()
 border_pen.setposition(-280, -280)
 border_pen.pendown()
 border_pen.pensize(3)
-bullet_state = "ready"  # "ready" or "fire"
 
 # Create enemies
 num_of_enemies = 6
