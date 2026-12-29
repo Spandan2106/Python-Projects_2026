@@ -17,7 +17,6 @@ border_pen.penup()
 border_pen.setposition(-280, -280)
 border_pen.pendown()
 border_pen.pensize(3)
-player.speed(0)
 player.setposition(0, -240)
 player.setheading(90)
 player_speed = 20
