@@ -17,7 +17,6 @@ border_pen.penup()
 border_pen.setposition(-280, -280)
 border_pen.pendown()
 border_pen.pensize(3)
-for i in range(num_of_enemies):
     enemy = turtle.Turtle()
     enemy.color("red")
     enemy.shape("circle")
