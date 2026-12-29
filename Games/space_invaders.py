@@ -17,7 +17,6 @@ border_pen.penup()
 border_pen.setposition(-280, -280)
 border_pen.pendown()
 border_pen.pensize(3)
-    enemy.setposition(x, y)
     enemies.append(enemy)
 
 enemy_speed = 2
