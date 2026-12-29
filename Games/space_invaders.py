@@ -17,7 +17,6 @@ border_pen.penup()
 border_pen.setposition(-280, -280)
 border_pen.pendown()
 border_pen.pensize(3)
-bullet.shapesize(0.2, 0.8)
 bullet.hideturtle()
 bullet_speed = 15
 bullet_state = "ready"  # "ready" or "fire"
