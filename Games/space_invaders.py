@@ -17,7 +17,6 @@ border_pen.penup()
 border_pen.setposition(-280, -280)
 border_pen.pendown()
 border_pen.pensize(3)
-    enemy.penup()
     enemy.speed(0)
     x = -200 + (i * 80)
     y = 200
