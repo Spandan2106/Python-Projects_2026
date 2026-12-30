@@ -17,7 +17,6 @@ border_pen.speed(0)
 border_pen.color("white")
 border_pen.penup()
 paused = False
-    lives = 3
     level = 1
     game_over = False
     paused = False
