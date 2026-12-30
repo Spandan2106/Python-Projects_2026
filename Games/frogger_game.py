@@ -17,7 +17,6 @@ border_pen.speed(0)
 border_pen.color("white")
 border_pen.penup()
 paused = False
-player.shape("turtle")
 player.penup()
 player.speed(0)
 player.setheading(90)
