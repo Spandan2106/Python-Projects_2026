@@ -17,7 +17,6 @@ border_pen.speed(0)
 border_pen.color("white")
 border_pen.penup()
 paused = False
-def spawn_traffic(current_level):
     for c in cars:
         c.hideturtle()
     cars.clear()
