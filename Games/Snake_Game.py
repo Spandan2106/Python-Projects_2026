@@ -17,7 +17,6 @@ food = (
 score = 0
 high_score = 0
     # Display high score
-            snake.pop()
         # Check wall and self collision
         if (
             head[0] < 0 or head[0] >= WIDTH
