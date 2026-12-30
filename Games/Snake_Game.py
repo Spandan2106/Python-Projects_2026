@@ -17,7 +17,6 @@ food = (
 score = 0
 high_score = 0
     # Display high score
-            or head[1] < 0 or head[1] >= HEIGHT
             or head in snake[1:]
         ):
             high_score = max(score, high_score)
