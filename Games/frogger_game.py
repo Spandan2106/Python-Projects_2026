@@ -17,7 +17,6 @@ border_pen.speed(0)
 border_pen.color("white")
 border_pen.penup()
 paused = False
-
     msg_pen.color("lime")
     msg_pen.setposition(0, 175)
     msg_pen.write("FROGGER PRO", align="center", font=("Arial", 24, "bold"))
