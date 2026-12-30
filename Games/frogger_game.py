@@ -71,7 +71,6 @@ try:
 
             # Check if frog reached top Goal Zone
             if not game_over and player.ycor() >= 225:
-                score += 100 * level
                 if score > high_score:
                     high_score = score
                 level += 1
