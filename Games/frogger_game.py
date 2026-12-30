@@ -17,7 +17,6 @@ border_pen.speed(0)
 border_pen.color("white")
 border_pen.penup()
 paused = False
-        player.setx(max(-255, player.xcor() - STEP))
 
 def move_right():
     if game_started and not paused and not game_over:
