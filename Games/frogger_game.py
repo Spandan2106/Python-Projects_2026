@@ -17,7 +17,6 @@ border_pen.speed(0)
 border_pen.color("white")
 border_pen.penup()
 paused = False
-def move_left():
     if game_started and not paused and not game_over:
         player.setheading(180)
         player.setx(max(-255, player.xcor() - STEP))
