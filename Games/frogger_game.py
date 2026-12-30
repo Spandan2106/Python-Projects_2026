@@ -17,8 +17,6 @@ border_pen.speed(0)
 border_pen.color("white")
 border_pen.penup()
 paused = False
-        player.sety(min(250, player.ycor() + STEP))
-
 def move_down():
     if game_started and not paused and not game_over:
         player.setheading(270)
