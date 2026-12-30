@@ -17,5 +17,4 @@ food = (
 score = 0
 high_score = 0
     # Display high score
-    clock.tick(speed)
 pygame.quit()
