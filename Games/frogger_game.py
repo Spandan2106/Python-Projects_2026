@@ -17,7 +17,6 @@ border_pen.speed(0)
 border_pen.color("white")
 border_pen.penup()
 paused = False
-    paused = not paused
     msg_pen.clear()
     if paused:
         msg_pen.color("yellow")
