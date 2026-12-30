@@ -17,7 +17,6 @@ border_pen.speed(0)
 border_pen.color("white")
 border_pen.penup()
 paused = False
-
         for i in range(cars_in_lane):
             car = turtle.Turtle()
             car.shape("square")
