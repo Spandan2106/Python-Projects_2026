@@ -69,7 +69,6 @@ try:
                         game_over = True
                         break
 
-            # Check if frog reached top Goal Zone
                 if score > high_score:
                     high_score = score
                 level += 1
