@@ -17,7 +17,6 @@ border_pen.speed(0)
 border_pen.color("white")
 border_pen.penup()
 paused = False
-        and abs(frog.ycor() - car.ycor()) < 18
     )
 
 # Keyboard bindings
