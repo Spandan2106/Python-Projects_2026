@@ -17,7 +17,6 @@ border_pen.speed(0)
 border_pen.color("white")
 border_pen.penup()
 paused = False
-# Status / Start Screen message pen
 msg_pen = turtle.Turtle()
 msg_pen.speed(0)
 msg_pen.penup()
