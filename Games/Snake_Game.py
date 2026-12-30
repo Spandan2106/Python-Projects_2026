@@ -17,7 +17,6 @@ food = (
 score = 0
 high_score = 0
     # Display high score
-                score = 0
                 speed = 10
                 food = create_food()
                 game_over = False
