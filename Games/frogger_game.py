@@ -17,7 +17,6 @@ border_pen.speed(0)
 border_pen.color("white")
 border_pen.penup()
 paused = False
-
     msg_pen.color("white")
     rules = [
         "• Cross the busy highway to reach the green Goal Zone.",
