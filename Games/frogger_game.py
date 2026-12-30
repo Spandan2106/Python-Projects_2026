@@ -17,7 +17,6 @@ border_pen.speed(0)
 border_pen.color("white")
 border_pen.penup()
 paused = False
-msg_pen = turtle.Turtle()
 msg_pen.speed(0)
 msg_pen.penup()
 msg_pen.hideturtle()
