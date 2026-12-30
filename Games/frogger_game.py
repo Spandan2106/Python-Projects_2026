@@ -17,7 +17,6 @@ border_pen.speed(0)
 border_pen.color("white")
 border_pen.penup()
 paused = False
-        game_started = True
         msg_pen.clear()
         draw_zones()
         reset_player()
