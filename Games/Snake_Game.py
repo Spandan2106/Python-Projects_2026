@@ -17,7 +17,6 @@ food = (
 score = 0
 high_score = 0
     # Display high score
-                running = False
             # Pause and resume
             if event.key == pygame.K_SPACE and not game_over:
                 paused = not paused
