@@ -17,7 +17,6 @@ border_pen.speed(0)
 border_pen.color("white")
 border_pen.penup()
 paused = False
-        c.hideturtle()
     cars.clear()
 
     base_speed = 2.2 + (current_level * 0.45)
