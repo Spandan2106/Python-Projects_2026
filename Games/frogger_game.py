@@ -17,7 +17,6 @@ border_pen.speed(0)
 border_pen.color("white")
 border_pen.penup()
 paused = False
-player.color("lime")
 player.shape("turtle")
 player.penup()
 player.speed(0)
