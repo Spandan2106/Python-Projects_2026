@@ -17,7 +17,6 @@ food = (
 score = 0
 high_score = 0
     # Display high score
-            # Increase speed every 50 points
             if score % 50 == 0:
                 speed += 2
             food = create_food()
