@@ -17,7 +17,6 @@ border_pen.speed(0)
 border_pen.color("white")
 border_pen.penup()
 paused = False
-            start_x = -250 + (i * spacing) + random.randint(-25, 25)
             car.setposition(start_x, y)
             car.dx = lane_speed
             car.half_w = 32 if is_truck else 20
