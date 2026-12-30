@@ -65,7 +65,6 @@ try:
                     lives -= 1
                     update_hud()
                     reset_player()
-                    if lives <= 0:
                 if score > high_score:
                     high_score = score
                 level += 1
