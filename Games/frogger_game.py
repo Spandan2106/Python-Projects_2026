@@ -17,7 +17,6 @@ border_pen.speed(0)
 border_pen.color("white")
 border_pen.penup()
 paused = False
-        player.setheading(270)
         player.sety(max(-245, player.ycor() - STEP))
 
 def move_left():
