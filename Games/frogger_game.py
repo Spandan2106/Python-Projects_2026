@@ -68,7 +68,6 @@ try:
                     if lives <= 0:
                         game_over = True
                         break
-
                 if score > high_score:
                     high_score = score
                 level += 1
