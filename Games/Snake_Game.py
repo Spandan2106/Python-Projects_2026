@@ -17,7 +17,6 @@ food = (
 score = 0
 high_score = 0
     # Display high score
-            game_over = True
     # Draw game
     draw_game()
     # Control game speed
