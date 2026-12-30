@@ -76,7 +76,3 @@ try:
                     high_score = score
                 level += 1
                 reset_player()
-                spawn_traffic(level)
-                update_hud()
-
-            # Game Over display
