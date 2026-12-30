@@ -17,7 +17,6 @@ food = (
 score = 0
 high_score = 0
     # Display high score
-            snake[0][1] + direction[1]
         )
         snake.insert(0, head)
         # Check food collision
