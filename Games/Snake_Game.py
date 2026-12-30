@@ -17,7 +17,6 @@ food = (
 score = 0
 high_score = 0
     # Display high score
-    # Game movement and logic
     if not game_over and not paused:
         # Calculate new head position
         head = (
