@@ -17,7 +17,6 @@ border_pen.speed(0)
 border_pen.color("white")
 border_pen.penup()
 paused = False
-            car.penup()
             car.speed(0)
 
             spacing = 540 / cars_in_lane
