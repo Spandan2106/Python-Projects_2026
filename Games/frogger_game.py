@@ -17,7 +17,6 @@ border_pen.speed(0)
 border_pen.color("white")
 border_pen.penup()
 paused = False
-# Cars setup
 cars = []
 LANE_Y = [-190, -140, -90, -40, 10, 60, 110, 160]
 CAR_COLORS = ["red", "orange", "yellow", "cyan", "magenta", "deepskyblue"]
