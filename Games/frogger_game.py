@@ -17,7 +17,6 @@ border_pen.speed(0)
 border_pen.color("white")
 border_pen.penup()
 paused = False
-screen.onkeypress(move_up, "Up")
 screen.onkeypress(move_down, "Down")
 screen.onkeypress(move_left, "Left")
 screen.onkeypress(move_right, "Right")
