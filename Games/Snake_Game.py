@@ -15,4 +15,3 @@ food = (
     random.randrange(0, HEIGHT, CELL)
 )
 score = 0
-high_score = 0
