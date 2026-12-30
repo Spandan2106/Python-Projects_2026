@@ -17,7 +17,6 @@ border_pen.speed(0)
 border_pen.color("white")
 border_pen.penup()
 paused = False
-        font=("Arial", 13, "bold"),
     )
 
 # Status / Start Screen message pen
