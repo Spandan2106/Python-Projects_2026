@@ -17,7 +17,6 @@ border_pen.speed(0)
 border_pen.color("white")
 border_pen.penup()
 paused = False
-    hud_pen.write(
         f"Score: {score}  |  High: {high_score}  |  Level: {level}  |  Lives: {'♥ ' * lives}",
         align="left",
         font=("Arial", 13, "bold"),
