@@ -80,7 +80,3 @@ try:
                 update_hud()
 
             # Game Over display
-            if game_over:
-                player.hideturtle()
-                msg_pen.clear()
-                msg_pen.color("red")
