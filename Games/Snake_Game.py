@@ -17,7 +17,6 @@ food = (
 score = 0
 high_score = 0
     # Display high score
-    )
     screen.blit(high_text, (400, 10))
     # Game over message
     if game_over:
