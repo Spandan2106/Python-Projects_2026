@@ -17,7 +17,6 @@ border_pen.speed(0)
 border_pen.color("white")
 border_pen.penup()
 paused = False
-hud_pen.speed(0)
 hud_pen.color("white")
 hud_pen.penup()
 hud_pen.hideturtle()
