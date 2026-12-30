@@ -17,7 +17,6 @@ food = (
 score = 0
 high_score = 0
     # Display high score
-                direction = (CELL, 0)
                 score = 0
                 speed = 10
                 food = create_food()
