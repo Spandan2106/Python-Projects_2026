@@ -17,7 +17,6 @@ border_pen.speed(0)
 border_pen.color("white")
 border_pen.penup()
 paused = False
-        player.setx(min(255, player.xcor() + STEP))
 
 def toggle_pause():
     global paused
