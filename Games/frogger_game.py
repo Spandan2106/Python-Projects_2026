@@ -17,7 +17,6 @@ border_pen.speed(0)
 border_pen.color("white")
 border_pen.penup()
 paused = False
-CAR_COLORS = ["red", "orange", "yellow", "cyan", "magenta", "deepskyblue"]
 
 def spawn_traffic(current_level):
     for c in cars:
