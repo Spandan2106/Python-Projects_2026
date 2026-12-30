@@ -17,7 +17,6 @@ border_pen.speed(0)
 border_pen.color("white")
 border_pen.penup()
 paused = False
-            spacing = 540 / cars_in_lane
             start_x = -250 + (i * spacing) + random.randint(-25, 25)
             car.setposition(start_x, y)
             car.dx = lane_speed
