@@ -17,7 +17,6 @@ border_pen.speed(0)
 border_pen.color("white")
 border_pen.penup()
 paused = False
-hud_pen.penup()
 hud_pen.hideturtle()
 
 def update_hud():
