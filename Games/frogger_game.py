@@ -84,7 +84,3 @@ try:
                 player.hideturtle()
                 msg_pen.clear()
                 msg_pen.color("red")
-                msg_pen.setposition(0, 10)
-                msg_pen.write("GAME OVER", align="center", font=("Arial", 26, "bold"))
-                msg_pen.color("white")
-                msg_pen.setposition(0, -25)
