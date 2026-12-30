@@ -17,7 +17,6 @@ food = (
 score = 0
 high_score = 0
     # Display high score
-        snake.insert(0, head)
         # Check food collision
         if head == food:
             score += 10
