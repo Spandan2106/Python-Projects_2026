@@ -17,7 +17,6 @@ border_pen.speed(0)
 border_pen.color("white")
 border_pen.penup()
 paused = False
-    update_hud()
 
 def check_car_collision(frog, car):
     return (
