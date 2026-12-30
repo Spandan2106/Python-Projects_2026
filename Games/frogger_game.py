@@ -17,7 +17,6 @@ border_pen.speed(0)
 border_pen.color("white")
 border_pen.penup()
 paused = False
-            car = turtle.Turtle()
             car.shape("square")
             is_truck = (idx % 3 == 0 and i == 0)
             car.shapesize(stretch_wid=1.1, stretch_len=3.2 if is_truck else 2.0)
