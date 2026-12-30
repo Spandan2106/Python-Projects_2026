@@ -17,8 +17,6 @@ border_pen.speed(0)
 border_pen.color("white")
 border_pen.penup()
 paused = False
-    rules = [
-        "• Cross the busy highway to reach the green Goal Zone.",
         "• Avoid fast cars and trucks (you have 3 lives).",
         "• Each crossing increases Level, traffic speed, and points!",
     ]
