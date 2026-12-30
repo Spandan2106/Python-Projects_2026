@@ -17,7 +17,6 @@ food = (
 score = 0
 high_score = 0
     # Display high score
-    if not game_over and not paused:
         # Calculate new head position
         head = (
             snake[0][0] + direction[0],
