@@ -17,7 +17,6 @@ border_pen.speed(0)
 border_pen.color("white")
 border_pen.penup()
 paused = False
-    for idx, y in enumerate(LANE_Y):
         direction = 1 if idx % 2 == 0 else -1
         lane_speed = (base_speed + random.uniform(0.2, 1.4)) * direction
         cars_in_lane = 2 if current_level < 3 else 3
