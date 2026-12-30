@@ -17,8 +17,6 @@ border_pen.speed(0)
 border_pen.color("white")
 border_pen.penup()
 paused = False
-        "• Avoid fast cars and trucks (you have 3 lives).",
-        "• Each crossing increases Level, traffic speed, and points!",
     ]
     for i, line in enumerate(rules):
         msg_pen.setposition(0, -80 - (i * 26))
