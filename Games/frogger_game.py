@@ -17,7 +17,6 @@ border_pen.speed(0)
 border_pen.color("white")
 border_pen.penup()
 paused = False
-    if game_started and not paused and not game_over:
         player.setheading(0)
         player.setx(min(255, player.xcor() + STEP))
 
