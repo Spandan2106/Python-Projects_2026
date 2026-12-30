@@ -17,7 +17,6 @@ border_pen.speed(0)
 border_pen.color("white")
 border_pen.penup()
 paused = False
-STEP = 35
 
 def reset_player():
     player.setposition(0, -245)
