@@ -64,7 +64,6 @@ try:
                 if check_car_collision(player, car):
                     lives -= 1
                     update_hud()
-                    reset_player()
                 if score > high_score:
                     high_score = score
                 level += 1
