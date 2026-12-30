@@ -17,7 +17,6 @@ border_pen.speed(0)
 border_pen.color("white")
 border_pen.penup()
 paused = False
-    game_over = False
     paused = False
 
     msg_pen.clear()
