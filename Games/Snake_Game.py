@@ -17,7 +17,6 @@ food = (
 score = 0
 high_score = 0
     # Display high score
-            return position
 running = True
 while running:
     # Event handling
