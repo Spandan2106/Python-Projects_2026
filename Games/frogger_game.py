@@ -95,4 +95,3 @@ try:
             time.sleep(FRAME_TIME - elapsed)
 
 except (turtle.Terminator, tkinter.TclError):
-    pass
