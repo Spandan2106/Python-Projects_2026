@@ -17,7 +17,6 @@ food = (
 score = 0
 high_score = 0
 speed = 10
-def draw_game():
     screen.fill((20, 20, 20))
     # Draw snake
     for part in snake:
