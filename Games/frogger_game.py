@@ -17,7 +17,6 @@ border_pen.speed(0)
 border_pen.color("white")
 border_pen.penup()
 paused = False
-
 def check_car_collision(frog, car):
     return (
         abs(frog.xcor() - car.xcor()) < (car.half_w + 10)
