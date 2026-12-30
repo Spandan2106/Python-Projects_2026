@@ -17,7 +17,6 @@ border_pen.speed(0)
 border_pen.color("white")
 border_pen.penup()
 paused = False
-    player.setheading(90)
 
 # Cars setup
 cars = []
