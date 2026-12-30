@@ -17,7 +17,6 @@ border_pen.speed(0)
 border_pen.color("white")
 border_pen.penup()
 paused = False
-    draw_zones()
     reset_player()
     player.showturtle()
     spawn_traffic(level)
