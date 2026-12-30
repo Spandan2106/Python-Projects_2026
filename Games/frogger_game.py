@@ -17,7 +17,6 @@ border_pen.speed(0)
 border_pen.color("white")
 border_pen.penup()
 paused = False
-        "Start Game       :  Spacebar or Enter",
         "Pause / Resume   :  P Key",
         "Restart Game     :  R Key (on Game Over)",
     ]
