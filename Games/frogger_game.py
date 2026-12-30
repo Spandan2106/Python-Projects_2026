@@ -17,7 +17,6 @@ border_pen.speed(0)
 border_pen.color("white")
 border_pen.penup()
 paused = False
-        msg_pen.write("PAUSED (Press P to Resume)", align="center", font=("Arial", 18, "bold"))
 
 def restart_game():
     global score, lives, level, game_over, paused
