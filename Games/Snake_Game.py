@@ -17,7 +17,6 @@ food = (
 score = 0
 high_score = 0
     # Display high score
-        head = (
             snake[0][0] + direction[0],
             snake[0][1] + direction[1]
         )
