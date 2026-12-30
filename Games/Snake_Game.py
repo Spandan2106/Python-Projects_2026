@@ -17,7 +17,6 @@ food = (
 score = 0
 high_score = 0
     # Display high score
-                    direction = (-CELL, 0)
                 elif event.key in (pygame.K_RIGHT, pygame.K_d) and direction != (-CELL, 0):
                     direction = (CELL, 0)
     # Game movement and logic
