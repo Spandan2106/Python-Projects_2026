@@ -17,7 +17,6 @@ food = (
 score = 0
 high_score = 0
 speed = 10
-            (part[0], part[1], CELL, CELL)
         )
     # Draw food
     pygame.draw.rect(
