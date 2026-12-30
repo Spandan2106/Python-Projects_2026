@@ -17,8 +17,6 @@ border_pen.speed(0)
 border_pen.color("white")
 border_pen.penup()
 paused = False
-        msg_pen.setposition(0, 80 - (i * 26))
-        msg_pen.write(line, align="center", font=("Arial", 12, "normal"))
 
     msg_pen.color("yellow")
     msg_pen.setposition(0, -45)
