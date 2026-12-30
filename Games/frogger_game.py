@@ -94,4 +94,3 @@ try:
         if elapsed < FRAME_TIME:
             time.sleep(FRAME_TIME - elapsed)
 
-except (turtle.Terminator, tkinter.TclError):
