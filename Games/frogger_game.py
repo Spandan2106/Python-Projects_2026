@@ -17,7 +17,6 @@ border_pen.speed(0)
 border_pen.color("white")
 border_pen.penup()
 paused = False
-        abs(frog.xcor() - car.xcor()) < (car.half_w + 10)
         and abs(frog.ycor() - car.ycor()) < 18
     )
 
