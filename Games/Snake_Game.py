@@ -17,7 +17,6 @@ food = (
 score = 0
 high_score = 0
     # Display high score
-        if head == food:
             score += 10
             # Increase speed every 50 points
             if score % 50 == 0:
