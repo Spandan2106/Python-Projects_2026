@@ -75,4 +75,3 @@ try:
                 if score > high_score:
                     high_score = score
                 level += 1
-                reset_player()
