@@ -17,7 +17,6 @@ food = (
 score = 0
 high_score = 0
     # Display high score
-            random.randrange(0, HEIGHT, CELL)
         )
         if position not in snake:
             return position
