@@ -17,7 +17,6 @@ border_pen.speed(0)
 border_pen.color("white")
 border_pen.penup()
 border_pen.setposition(-280, -280)
-
 def show_start_screen():
     msg_pen.clear()
     
