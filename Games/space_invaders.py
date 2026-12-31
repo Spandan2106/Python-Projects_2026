@@ -17,7 +17,6 @@ border_pen.speed(0)
 border_pen.color("white")
 
     player.color("cyan")
-FRAME_TIME = 1.0 / FPS
 
 while True:
     frame_start = time.time()
