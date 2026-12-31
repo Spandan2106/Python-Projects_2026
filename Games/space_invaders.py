@@ -17,7 +17,6 @@ border_pen.speed(0)
 border_pen.color("white")
                 # Check hit on enemies
                 for enemy in enemies[:]:
-        if powerup_active:
             powerup.sety(powerup.ycor() - 4)
             if powerup.ycor() < -270:
                 powerup.hideturtle()
