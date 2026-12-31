@@ -17,7 +17,6 @@ border_pen.speed(0)
 border_pen.color("white")
                 # Check hit on enemies
                 for enemy in enemies[:]:
-                elif is_collision(eb, player, threshold=20):
                     eb.hideturtle()
                     lives -= 1
                     update_hud()
