@@ -13,4 +13,3 @@ screen.tracer(0)
 
 # Draw border
 border_pen = turtle.Turtle()
-border_pen.speed(0)
