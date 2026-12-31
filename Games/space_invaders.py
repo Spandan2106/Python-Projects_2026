@@ -17,7 +17,6 @@ border_pen.speed(0)
 border_pen.color("white")
 border_pen.penup()
         for c in range(cols):
-    global paused
     if not game_started or game_over:
         return
     paused = not paused
