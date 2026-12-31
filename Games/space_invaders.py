@@ -17,7 +17,6 @@ border_pen.speed(0)
 border_pen.color("white")
                 # Check hit on enemies
                 for enemy in enemies[:]:
-        if game_over:
             player.hideturtle()
             msg_pen.clear()
             msg_pen.color("red")
