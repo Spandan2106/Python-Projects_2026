@@ -17,7 +17,6 @@ border_pen.speed(0)
 border_pen.color("white")
                 # Check hit on enemies
                 for enemy in enemies[:]:
-                        update_hud()
 
                         # 20% chance to drop triple-shot power-up
                         if not powerup_active and random.random() < 0.20:
