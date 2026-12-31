@@ -15,11 +15,6 @@ screen.tracer(0)
 border_pen = turtle.Turtle()
 border_pen.speed(0)
 border_pen.color("white")
-border_pen.penup()
-        for c in range(cols):
-        b.hideturtle()
-    for eb in enemy_bullets:
-        eb.hideturtle()
 
     player.color("cyan")
     player.setposition(0, -245)
