@@ -17,7 +17,6 @@ border_pen.speed(0)
 border_pen.color("white")
 
     player.color("cyan")
-            shooter = random.choice(enemies)
             for eb in enemy_bullets:
                 if not eb.isvisible():
                     eb.setposition(shooter.xcor(), shooter.ycor() - 15)
