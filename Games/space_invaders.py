@@ -17,7 +17,6 @@ border_pen.speed(0)
 border_pen.color("white")
 border_pen.penup()
 border_pen.setposition(-280, -280)
-# Game state variables
 score = 0
 high_score = 0
 lives = 3
