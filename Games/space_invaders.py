@@ -17,7 +17,6 @@ border_pen.speed(0)
 border_pen.color("white")
 border_pen.penup()
         for c in range(cols):
-        return
 
     now = time.time()
     cooldown = 0.18 if powerup_timer > 0 else 0.35
