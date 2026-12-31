@@ -17,7 +17,6 @@ border_pen.speed(0)
 border_pen.color("white")
                 # Check hit on enemies
                 for enemy in enemies[:]:
-                eb.sety(eb.ycor() - enemy_bullet_speed)
                 if eb.ycor() < -270:
                     eb.hideturtle()
                 elif is_collision(eb, player, threshold=20):
