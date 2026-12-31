@@ -17,7 +17,6 @@ border_pen.speed(0)
 border_pen.color("white")
 
     player.color("cyan")
-screen.onkeypress(toggle_pause, "P")
 screen.onkeypress(restart_game, "r")
 screen.onkeypress(restart_game, "R")
 
