@@ -17,7 +17,6 @@ border_pen.speed(0)
 border_pen.color("white")
 border_pen.penup()
         for c in range(cols):
-    score = 0
     lives = 3
     level = 1
     enemy_speed = 2.5
