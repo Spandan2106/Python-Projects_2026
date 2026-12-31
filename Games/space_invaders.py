@@ -17,7 +17,6 @@ border_pen.speed(0)
 border_pen.color("white")
 
     player.color("cyan")
-    if game_started and not paused and not game_over:
         # Handle active power-up countdown
         if powerup_timer > 0:
             powerup_timer -= FRAME_TIME
