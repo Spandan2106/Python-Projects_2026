@@ -17,7 +17,6 @@ border_pen.speed(0)
 border_pen.color("white")
 
     player.color("cyan")
-    player.setposition(0, -245)
     player.showturtle()
     spawn_wave(level)
     update_hud()
