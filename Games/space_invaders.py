@@ -17,7 +17,6 @@ border_pen.speed(0)
 border_pen.color("white")
 
     player.color("cyan")
-    return math.hypot(t1.xcor() - t2.xcor(), t1.ycor() - t2.ycor()) < threshold
 
 # Keyboard bindings
 screen.listen()
