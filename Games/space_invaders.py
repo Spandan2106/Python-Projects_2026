@@ -17,7 +17,6 @@ border_pen.speed(0)
 border_pen.color("white")
 border_pen.penup()
 border_pen.setposition(-280, -280)
-    eb.shapesize(0.2, 0.7)
     eb.hideturtle()
     enemy_bullets.append(eb)
 
