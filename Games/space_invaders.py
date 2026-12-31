@@ -17,7 +17,6 @@ border_pen.speed(0)
 border_pen.color("white")
 border_pen.penup()
 border_pen.setposition(-280, -280)
-    cols = 6
     colors = ["red", "magenta", "orange", "pink"]
 
     for r in range(rows):
