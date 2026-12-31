@@ -19,7 +19,6 @@ border_pen.penup()
 border_pen.setposition(-280, -280)
 border_pen.pendown()
 border_pen.pensize(3)
-for _ in range(4):
     border_pen.fd(560)
     border_pen.lt(90)
 border_pen.hideturtle()
