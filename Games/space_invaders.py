@@ -17,7 +17,6 @@ border_pen.speed(0)
 border_pen.color("white")
                 # Check hit on enemies
                 for enemy in enemies[:]:
-        # Check if enemies reached bottom or collided with player
         for enemy in enemies:
             if is_collision(player, enemy) or enemy.ycor() < -230:
                 game_over = True
