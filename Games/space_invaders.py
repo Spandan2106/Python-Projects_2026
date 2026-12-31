@@ -17,7 +17,6 @@ border_pen.speed(0)
 border_pen.color("white")
 
     player.color("cyan")
-    update_hud()
 
 def is_collision(t1, t2, threshold=22):
     return math.hypot(t1.xcor() - t2.xcor(), t1.ycor() - t2.ycor()) < threshold
