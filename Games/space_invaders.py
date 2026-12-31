@@ -17,7 +17,6 @@ border_pen.speed(0)
 border_pen.color("white")
                 # Check hit on enemies
                 for enemy in enemies[:]:
-            elif is_collision(powerup, player, threshold=25):
                 powerup.hideturtle()
                 powerup_active = False
                 powerup_timer = 7.0
