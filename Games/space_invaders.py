@@ -17,7 +17,6 @@ border_pen.speed(0)
 border_pen.color("white")
 
     player.color("cyan")
-        for enemy in enemies:
             enemy.setx(enemy.xcor() + enemy_speed)
             if enemy.xcor() > 260 or enemy.xcor() < -260:
                 hit_wall = True
