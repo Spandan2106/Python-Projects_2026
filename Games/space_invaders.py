@@ -17,7 +17,6 @@ border_pen.speed(0)
 border_pen.color("white")
 
     player.color("cyan")
-        for b in bullets:
             if b.isvisible():
                 b.sety(b.ycor() + bullet_speed)
                 if b.ycor() > 270:
