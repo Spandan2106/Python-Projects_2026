@@ -17,7 +17,6 @@ border_pen.speed(0)
 border_pen.color("white")
 border_pen.penup()
         for c in range(cols):
-        last_shot_time = time.time()  # Prevent instant shot when pressing Space to start
         msg_pen.clear()
         player.showturtle()
         spawn_wave(level)
