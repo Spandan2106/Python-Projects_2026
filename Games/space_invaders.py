@@ -17,7 +17,6 @@ border_pen.speed(0)
 border_pen.color("white")
 border_pen.penup()
         for c in range(cols):
-        for b in bullets:
             if not b.isvisible() and fired < 3:
                 b.color("lime")
                 b.setposition(player.xcor() + offsets[fired], player.ycor() + 15)
