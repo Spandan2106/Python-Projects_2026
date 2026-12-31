@@ -17,7 +17,6 @@ border_pen.speed(0)
 border_pen.color("white")
                 # Check hit on enemies
                 for enemy in enemies[:]:
-                            high_score = score
                         update_hud()
 
                         # 20% chance to drop triple-shot power-up
