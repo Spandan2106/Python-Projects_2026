@@ -17,7 +17,6 @@ border_pen.speed(0)
 border_pen.color("white")
 border_pen.penup()
 border_pen.setposition(-280, -280)
-
     for r in range(rows):
         for c in range(cols):
             enemy = turtle.Turtle()
