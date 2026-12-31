@@ -17,7 +17,6 @@ border_pen.speed(0)
 border_pen.color("white")
 
     player.color("cyan")
-
         # Random enemy shooting
         if enemies and random.random() < (0.02 + level * 0.005):
             shooter = random.choice(enemies)
