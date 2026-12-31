@@ -17,7 +17,6 @@ border_pen.speed(0)
 border_pen.color("white")
 border_pen.penup()
 border_pen.setposition(-280, -280)
-    msg_pen.write("SPACE INVADERS PRO", align="center", font=("Arial", 24, "bold"))
 
     # Controls Section
     msg_pen.color("yellow")
