@@ -17,7 +17,6 @@ border_pen.speed(0)
 border_pen.color("white")
                 # Check hit on enemies
                 for enemy in enemies[:]:
-            spawn_wave(level)
             update_hud()
 
         # Display Game Over screen
