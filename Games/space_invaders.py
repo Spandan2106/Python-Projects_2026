@@ -17,7 +17,6 @@ border_pen.speed(0)
 border_pen.color("white")
                 # Check hit on enemies
                 for enemy in enemies[:]:
-                    if lives <= 0:
                         game_over = True
 
         # Move power-up item
