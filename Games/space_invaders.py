@@ -17,7 +17,6 @@ border_pen.speed(0)
 border_pen.color("white")
 border_pen.penup()
 border_pen.setposition(-280, -280)
-    msg_pen.write("Press SPACE or ENTER to Start", align="center", font=("Arial", 16, "bold"))
 
 # Player setup
 player = turtle.Turtle()
