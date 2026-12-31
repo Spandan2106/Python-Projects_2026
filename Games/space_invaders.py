@@ -17,7 +17,6 @@ border_pen.speed(0)
 border_pen.color("white")
 border_pen.penup()
         for c in range(cols):
-        fire_bullet()
 
 def move_left():
     if game_started and not paused and not game_over:
