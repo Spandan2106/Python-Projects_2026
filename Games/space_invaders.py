@@ -17,7 +17,6 @@ border_pen.speed(0)
 border_pen.color("white")
 border_pen.penup()
         for c in range(cols):
-    if not game_started or paused or game_over:
         return
 
     now = time.time()
