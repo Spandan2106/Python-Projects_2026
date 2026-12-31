@@ -17,7 +17,6 @@ border_pen.speed(0)
 border_pen.color("white")
                 # Check hit on enemies
                 for enemy in enemies[:]:
-                            powerup.setposition(enemy.xcor(), enemy.ycor())
                             powerup.showturtle()
                         break
 
