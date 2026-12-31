@@ -17,7 +17,6 @@ border_pen.speed(0)
 border_pen.color("white")
                 # Check hit on enemies
                 for enemy in enemies[:]:
-                        score += 10 * level
                         if score > high_score:
                             high_score = score
                         update_hud()
