@@ -17,7 +17,6 @@ border_pen.speed(0)
 border_pen.color("white")
 border_pen.penup()
 border_pen.setposition(-280, -280)
-# Power-up item
 powerup = turtle.Turtle()
 powerup.color("lime")
 powerup.shape("turtle")
