@@ -17,7 +17,6 @@ border_pen.speed(0)
 border_pen.color("white")
 
     player.color("cyan")
-screen.onkeypress(restart_game, "R")
 
 # Show Start Screen initially
 show_start_screen()
