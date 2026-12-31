@@ -17,7 +17,6 @@ border_pen.speed(0)
 border_pen.color("white")
 border_pen.penup()
         for c in range(cols):
-    global game_started, last_shot_time
     if not game_started:
         game_started = True
         last_shot_time = time.time()  # Prevent instant shot when pressing Space to start
