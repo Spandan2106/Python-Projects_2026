@@ -17,7 +17,6 @@ border_pen.speed(0)
 border_pen.color("white")
 border_pen.penup()
 border_pen.setposition(-280, -280)
-
 def update_hud():
     hud_pen.clear()
     hud_pen.setposition(-270, 290)
