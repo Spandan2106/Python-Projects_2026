@@ -8,4 +8,3 @@ import tkinter
 screen = turtle.Screen()
 screen.bgcolor("black")
 screen.title("Space Invaders Pro")
-screen.setup(width=600, height=650)
