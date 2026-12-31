@@ -17,7 +17,6 @@ border_pen.speed(0)
 border_pen.color("white")
 border_pen.penup()
 border_pen.setposition(-280, -280)
-    for i, line in enumerate(controls):
         msg_pen.setposition(0, 80 - (i * 26))
         msg_pen.write(line, align="center", font=("Arial", 12, "normal"))
 
