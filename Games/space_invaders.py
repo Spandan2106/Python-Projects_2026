@@ -17,7 +17,6 @@ border_pen.speed(0)
 border_pen.color("white")
 border_pen.penup()
 border_pen.setposition(-280, -280)
-        "• Catch green drops for 7s of Triple-Shot power!"
     ]
     for i, line in enumerate(rules):
         msg_pen.setposition(0, -80 - (i * 26))
