@@ -17,7 +17,6 @@ border_pen.speed(0)
 border_pen.color("white")
 border_pen.penup()
         for c in range(cols):
-            enemy.shape("circle")
             enemy.penup()
             enemy.speed(0)
             x = -200 + (c * 80)
