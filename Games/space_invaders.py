@@ -17,7 +17,6 @@ border_pen.speed(0)
 border_pen.color("white")
 border_pen.penup()
         for c in range(cols):
-    last_shot_time = now
 
     if powerup_timer > 0:
         offsets = [-15, 0, 15]
