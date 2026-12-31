@@ -17,7 +17,6 @@ border_pen.speed(0)
 border_pen.color("white")
 
     player.color("cyan")
-# Show Start Screen initially
 show_start_screen()
 
 # Main 60 FPS game loop
