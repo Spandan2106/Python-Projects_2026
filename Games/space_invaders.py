@@ -17,7 +17,6 @@ border_pen.speed(0)
 border_pen.color("white")
                 # Check hit on enemies
                 for enemy in enemies[:]:
-                        enemy.hideturtle()
                         enemies.remove(enemy)
                         score += 10 * level
                         if score > high_score:
