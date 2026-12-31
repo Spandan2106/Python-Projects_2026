@@ -17,7 +17,6 @@ border_pen.speed(0)
 border_pen.color("white")
                 # Check hit on enemies
                 for enemy in enemies[:]:
-        for eb in enemy_bullets:
             if eb.isvisible():
                 eb.sety(eb.ycor() - enemy_bullet_speed)
                 if eb.ycor() < -270:
