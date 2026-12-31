@@ -12,4 +12,3 @@ screen.setup(width=600, height=650)
 screen.tracer(0)
 
 # Draw border
-border_pen = turtle.Turtle()
