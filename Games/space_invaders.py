@@ -17,7 +17,6 @@ border_pen.speed(0)
 border_pen.color("white")
                 # Check hit on enemies
                 for enemy in enemies[:]:
-                        if not powerup_active and random.random() < 0.20:
                             powerup_active = True
                             powerup.setposition(enemy.xcor(), enemy.ycor())
                             powerup.showturtle()
