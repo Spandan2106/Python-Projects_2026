@@ -17,7 +17,6 @@ border_pen.speed(0)
 border_pen.color("white")
                 # Check hit on enemies
                 for enemy in enemies[:]:
-            level += 1
             enemy_speed = (2.5 + level * 0.4) * (1 if enemy_speed > 0 else -1)
             spawn_wave(level)
             update_hud()
