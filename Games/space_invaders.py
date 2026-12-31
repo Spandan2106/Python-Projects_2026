@@ -17,7 +17,6 @@ border_pen.speed(0)
 border_pen.color("white")
 border_pen.penup()
         for c in range(cols):
-        x = max(-260, player.xcor() - player_speed)
         player.setx(x)
 
 def move_right():
