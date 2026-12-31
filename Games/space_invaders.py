@@ -17,7 +17,6 @@ border_pen.speed(0)
 border_pen.color("white")
                 # Check hit on enemies
                 for enemy in enemies[:]:
-                player.color("lime")
 
         # Check if enemies reached bottom or collided with player
         for enemy in enemies:
