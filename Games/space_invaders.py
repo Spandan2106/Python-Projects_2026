@@ -17,7 +17,6 @@ border_pen.speed(0)
 border_pen.color("white")
 border_pen.penup()
         for c in range(cols):
-                b.showturtle()
                 break
 
 def toggle_pause():
