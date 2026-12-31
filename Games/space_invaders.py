@@ -17,7 +17,6 @@ border_pen.speed(0)
 border_pen.color("white")
 border_pen.penup()
         for c in range(cols):
-    if game_started and not paused and not game_over:
         x = min(260, player.xcor() + player_speed)
         player.setx(x)
 
