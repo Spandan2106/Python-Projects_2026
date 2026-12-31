@@ -17,7 +17,6 @@ border_pen.speed(0)
 border_pen.color("white")
 border_pen.penup()
         for c in range(cols):
-        for b in bullets:
             if not b.isvisible():
                 b.color("yellow")
                 b.setposition(player.xcor(), player.ycor() + 15)
