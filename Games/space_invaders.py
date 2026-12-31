@@ -10,4 +10,3 @@ screen.bgcolor("black")
 screen.title("Space Invaders Pro")
 screen.setup(width=600, height=650)
 screen.tracer(0)
-
