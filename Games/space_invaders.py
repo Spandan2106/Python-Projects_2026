@@ -17,6 +17,5 @@ border_pen.speed(0)
 border_pen.color("white")
                 # Check hit on enemies
                 for enemy in enemies[:]:
-            msg_pen.write("Press 'R' to Restart", align="center", font=("Arial", 14, "normal"))
 
     # Cap frame rate
