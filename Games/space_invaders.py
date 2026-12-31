@@ -17,7 +17,6 @@ border_pen.speed(0)
 border_pen.color("white")
 
     player.color("cyan")
-                hit_wall = True
 
         if hit_wall:
             enemy_speed *= -1
