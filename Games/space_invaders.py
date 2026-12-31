@@ -17,7 +17,6 @@ border_pen.speed(0)
 border_pen.color("white")
                 # Check hit on enemies
                 for enemy in enemies[:]:
-            msg_pen.write("GAME OVER", align="center", font=("Arial", 26, "bold"))
             msg_pen.color("white")
             msg_pen.setposition(0, -25)
             msg_pen.write("Press 'R' to Restart", align="center", font=("Arial", 14, "normal"))
