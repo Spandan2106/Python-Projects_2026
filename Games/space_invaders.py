@@ -17,7 +17,6 @@ border_pen.speed(0)
 border_pen.color("white")
 border_pen.penup()
 border_pen.setposition(-280, -280)
-for _ in range(6):
     b = turtle.Turtle()
     b.color("yellow")
     b.shape("square")
