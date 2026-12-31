@@ -17,7 +17,6 @@ border_pen.speed(0)
 border_pen.color("white")
 
     player.color("cyan")
-
         # Move enemies and check wall hit once per frame
         hit_wall = False
         for enemy in enemies:
