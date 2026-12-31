@@ -17,7 +17,6 @@ border_pen.speed(0)
 border_pen.color("white")
 
     player.color("cyan")
-                enemy.sety(enemy.ycor() - 22)
 
         # Random enemy shooting
         if enemies and random.random() < (0.02 + level * 0.005):
