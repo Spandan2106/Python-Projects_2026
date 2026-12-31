@@ -17,7 +17,6 @@ border_pen.speed(0)
 border_pen.color("white")
 border_pen.penup()
         for c in range(cols):
-        fired = 0
         for b in bullets:
             if not b.isvisible() and fired < 3:
                 b.color("lime")
