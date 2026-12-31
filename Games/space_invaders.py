@@ -59,4 +59,3 @@ border_pen.color("white")
             msg_pen.write("Press 'R' to Restart", align="center", font=("Arial", 14, "normal"))
 
     # Cap frame rate
-    elapsed = time.time() - frame_start
