@@ -17,7 +17,6 @@ border_pen.speed(0)
 border_pen.color("white")
 border_pen.penup()
 border_pen.setposition(-280, -280)
-        "Restart Game      :  R Key (on Game Over)"
     ]
     for i, line in enumerate(controls):
         msg_pen.setposition(0, 80 - (i * 26))
