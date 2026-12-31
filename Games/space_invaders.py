@@ -16,7 +16,6 @@ border_pen = turtle.Turtle()
 border_pen.speed(0)
 border_pen.color("white")
 
-    player.color("cyan")
                 if b.ycor() > 270:
                     b.hideturtle()
                     continue
