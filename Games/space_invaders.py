@@ -294,4 +294,3 @@ while True:
 
     # Cap frame rate
     elapsed = time.time() - frame_start
-    if elapsed < FRAME_TIME:
