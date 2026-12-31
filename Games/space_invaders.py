@@ -17,7 +17,6 @@ border_pen.speed(0)
 border_pen.color("white")
 border_pen.penup()
         for c in range(cols):
-    powerup.hideturtle()
     for b in bullets:
         b.hideturtle()
     for eb in enemy_bullets:
