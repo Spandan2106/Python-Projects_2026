@@ -17,7 +17,6 @@ border_pen.speed(0)
 border_pen.color("white")
 
     player.color("cyan")
-                    break
 
         # Move player bullets
         for b in bullets:
