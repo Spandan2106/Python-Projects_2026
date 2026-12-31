@@ -17,8 +17,6 @@ border_pen.speed(0)
 border_pen.color("white")
 
     player.color("cyan")
-
-        # Move player bullets
         for b in bullets:
             if b.isvisible():
                 b.sety(b.ycor() + bullet_speed)
