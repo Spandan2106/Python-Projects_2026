@@ -7,4 +7,3 @@ import tkinter
 # Screen setup
 screen = turtle.Screen()
 screen.bgcolor("black")
-screen.title("Space Invaders Pro")
